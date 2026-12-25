@@ -1,1 +1,62 @@
-{}
+{
+ "paysoff1": {
+  "followers": null,
+  "scheduled": [],
+  "recent": [],
+  "syncedAt": null,
+  "error": null,
+  "tokenStatus": {
+   "ok": true,
+   "account": "paysoff1",
+   "kind": "PAGE",
+   "expiresAt": null,
+   "permissions": [
+    "read_insights",
+    "pages_show_list",
+    "business_management",
+    "instagram_basic",
+    "instagram_manage_insights",
+    "instagram_content_publish",
+    "pages_read_engagement",
+    "pages_manage_posts",
+    "public_profile"
+   ],
+   "missing": [],
+   "songs": false,
+   "error": null,
+   "checkedAt": "2026-12-25T18:23:59.137Z",
+   "dataAccessExpiresAt": "2027-03-25T18:21:23.000Z"
+  }
+ },
+ "paysoff1-fb": {
+  "followers": null,
+  "scheduled": [],
+  "recent": [],
+  "syncedAt": null,
+  "error": null,
+  "tokenStatus": {
+   "ok": false,
+   "account": "Paysoff1",
+   "kind": "PAGE",
+   "expiresAt": null,
+   "permissions": [
+    "read_insights",
+    "pages_show_list",
+    "business_management",
+    "instagram_basic",
+    "instagram_manage_insights",
+    "instagram_content_publish",
+    "pages_read_engagement",
+    "pages_manage_posts",
+    "public_profile"
+   ],
+   "missing": [
+    "pages_manage_engagement"
+   ],
+   "songs": null,
+   "error": "Missing permissions: pages_manage_engagement",
+   "checkedAt": "2026-12-25T18:24:00.866Z",
+   "dataAccessExpiresAt": "2027-03-25T18:21:23.000Z"
+  }
+ }
+}
