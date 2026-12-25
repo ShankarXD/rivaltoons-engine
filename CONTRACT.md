@@ -14,7 +14,7 @@ pipeline/*.mjs · dashboard/ (static, no build step) · data/*.json (state, comm
 ## data/pages.json
 [{id:"main-ig",name,type:"instagram"|"facebook",mode:"engine"|"monitor",metaId,tokenSecret:"TOKEN_MAIN",enabled,reelsPerDay:8,timezone:"Asia/Kathmandu",slots:["06:30",...],themes:[]|null,accent:"#hex"}]
 mode engine = this system makes+posts reels there. monitor = only track another FB page/IG account (its scheduled posts, recent posts, insights).
-Tokens live ONLY in GitHub Actions secrets named tokenSecret; workflows pass `ALL_SECRETS: ${{ toJSON(secrets) }}`.
+Tokens live ONLY in GitHub Actions secrets named tokenSecret; workflows pass named secrets TOKEN_PAGE_1..12 and GEMINI_API_KEY only.
 ## data/settings.json
 {paused:false, planDaysAhead:2, musicMoods:[...], songMode:"auto"|"synth", aiKeySecret:"GEMINI_API_KEY", exploreRate:0.25, minHoursBeforeScoring:20}
 ## data/queue.json

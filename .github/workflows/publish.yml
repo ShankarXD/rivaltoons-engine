@@ -45,7 +45,18 @@ jobs:
         if: steps.check.outputs.due == 'true'
         run: node pipeline/publish.mjs
         env:
-          ALL_SECRETS: ${{ toJSON(secrets) }}
+          TOKEN_PAGE_1: ${{ secrets.TOKEN_PAGE_1 }}
+          TOKEN_PAGE_2: ${{ secrets.TOKEN_PAGE_2 }}
+          TOKEN_PAGE_3: ${{ secrets.TOKEN_PAGE_3 }}
+          TOKEN_PAGE_4: ${{ secrets.TOKEN_PAGE_4 }}
+          TOKEN_PAGE_5: ${{ secrets.TOKEN_PAGE_5 }}
+          TOKEN_PAGE_6: ${{ secrets.TOKEN_PAGE_6 }}
+          TOKEN_PAGE_7: ${{ secrets.TOKEN_PAGE_7 }}
+          TOKEN_PAGE_8: ${{ secrets.TOKEN_PAGE_8 }}
+          TOKEN_PAGE_9: ${{ secrets.TOKEN_PAGE_9 }}
+          TOKEN_PAGE_10: ${{ secrets.TOKEN_PAGE_10 }}
+          TOKEN_PAGE_11: ${{ secrets.TOKEN_PAGE_11 }}
+          TOKEN_PAGE_12: ${{ secrets.TOKEN_PAGE_12 }}
       - name: Refresh dashboard
         if: ${{ !cancelled() && steps.check.outputs.due == 'true' }}
         continue-on-error: true

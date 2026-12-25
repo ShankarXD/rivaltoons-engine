@@ -31,7 +31,7 @@ key,igid=p['access_token'],p['instagram_business_account']['id']
 exp=api('debug_token',{'input_token':key,'access_token':t}).get('data',{}).get('expires_at')
 if exp:sys.exit('This key would expire soon because Step 2 was not done with the NEW long token. Run this again.')
 songs=api('ig_audio',{'audio_type':'music','user_id':igid,'search_query':'phonk','access_token':key})
-if gh('secret','set','TOKEN_PAYSOFF1','-R',R,input=key).returncode:sys.exit('GitHub did not accept the key.')
+if gh('secret','set','TOKEN_PAGE_1','-R',R,input=key).returncode:sys.exit('GitHub did not accept the key.')
 for _ in range(5):
     f=json.loads(gh('api',f'repos/{R}/contents/data/pages.json').stdout);d=json.loads(base64.b64decode(f['content']))
     for x in d:

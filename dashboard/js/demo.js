@@ -9,9 +9,9 @@ export function makeDemo(stories) {
   let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647, of = a => a[rnd() * a.length | 0];
   const tz = 'Asia/Kathmandu', today = dayKey(Date.now(), tz), now = Date.now();
   const pages = [
-    { id: 'main-ig', name: 'RivalToons', type: 'instagram', mode: 'engine', metaId: '', tokenSecret: 'TOKEN_MAIN_IG', enabled: true, reelsPerDay: 8, timezone: tz, slots: SLOTS, themes: null, accent: '#FFBC2E' },
-    { id: 'main-fb', name: 'RivalToons on Facebook', type: 'facebook', mode: 'engine', metaId: '', tokenSecret: 'TOKEN_MAIN_FB', enabled: true, reelsPerDay: 7, timezone: tz, slots: SLOTS.slice(0, 7).map(x => x.replace(/:(\d\d)/, (_, m) => ':' + String((+m + 10) % 60).padStart(2, '0'))), themes: null, accent: '#4FA3C7' },
-    { id: 'other-fb', name: 'My other Facebook page', type: 'facebook', mode: 'monitor', metaId: '', tokenSecret: 'TOKEN_OTHER_FB', enabled: true, reelsPerDay: 0, timezone: tz, slots: [], themes: null, accent: '#5DB58E' },
+    { id: 'main-ig', name: 'RivalToons', type: 'instagram', mode: 'engine', metaId: '', tokenSecret: 'TOKEN_PAGE_1', enabled: true, reelsPerDay: 8, timezone: tz, slots: SLOTS, themes: null, accent: '#FFBC2E' },
+    { id: 'main-fb', name: 'RivalToons on Facebook', type: 'facebook', mode: 'engine', metaId: '', tokenSecret: 'TOKEN_PAGE_2', enabled: true, reelsPerDay: 7, timezone: tz, slots: SLOTS.slice(0, 7).map(x => x.replace(/:(\d\d)/, (_, m) => ':' + String((+m + 10) % 60).padStart(2, '0'))), themes: null, accent: '#4FA3C7' },
+    { id: 'other-fb', name: 'My other Facebook page', type: 'facebook', mode: 'monitor', metaId: '', tokenSecret: 'TOKEN_PAGE_3', enabled: true, reelsPerDay: 0, timezone: tz, slots: [], themes: null, accent: '#5DB58E' },
   ];
   const songs = [['Night Drive', 'Example Artist'], ['Last Round', 'Example Artist'], ['Iron Heart', 'Example Artist'], ['Red Corner', 'Example Artist']];
   const whys = ['Money stories kept people watching longer this week.', 'New idea test: this pair has not been tried yet.', 'Evening posts got more shares, so a strong story goes here.', 'Same story type as your best reel, with new characters.'];

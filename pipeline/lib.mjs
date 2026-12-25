@@ -22,6 +22,7 @@ export function secret(name) {
   if (!name) return '';
   let all = {};
   try { all = JSON.parse(process.env.ALL_SECRETS || '{}') || {}; } catch { /* malformed: treat as none, never echo it */ }
+  for (const [k, v] of Object.entries(process.env)) if (v && /^(TOKEN_PAGE_\d+|GEMINI_API_KEY)$/.test(k)) all[k] ||= v;
   for (const v of Object.values(all)) noteSecret(v);
   return typeof all[name] === 'string' ? all[name].trim() && noteSecret(all[name].trim()) : '';
 }
@@ -52,7 +53,7 @@ export const getSettings = () => ({ ...SETTINGS, ...readJson('settings') });
 
 export const git = (args, opt = {}) => execFileSync('git', args, {
   cwd: process.env.REEL_REPO || ROOT, encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'], maxBuffer: 1 << 26, ...opt,
-  env: { ...process.env, ALL_SECRETS: '', ...opt.env },
+  env: { ...cleanEnv(), ...opt.env },
 }).trim();
 
 /**
@@ -193,3 +194,6 @@ export function hookKind(h) {
   if (/\b(you|your)\b/.test(s)) return 'you';
   return 'statement';
 }
+
+/** Child processes never receive the page tokens. */
+export function cleanEnv() { const e = { ...process.env }; for (const k of Object.keys(e)) if (/^(ALL_SECRETS|TOKEN_PAGE_\d+|GEMINI_API_KEY|GITHUB_TOKEN|GH_TOKEN)$/.test(k)) delete e[k]; return e; }

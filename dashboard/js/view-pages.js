@@ -56,7 +56,7 @@ export function editPage(old) {
     if (v.metaId && !/^\d{5,25}$/.test(v.metaId)) throw new Error('The ID must be a long number with no letters.');
     if (v.mode === 'engine' && !v.slots.length) throw new Error('Add at least one post time.');
     if (!v.id) { const b = slug(v.name); let n = b, i = 2; while (page(n)) n = `${b}-${i++}`; v.id = n; }
-    v.tokenSecret ||= 'TOKEN_' + v.id.toUpperCase().replace(/-/g, '_'); v.slots = [...new Set(v.slots)].sort();
+    if (!v.tokenSecret) { const n = Array.from({ length: 12 }, (_, i) => `TOKEN_PAGE_${i + 1}`).find(k => !S.data.pages.some(p => p.tokenSecret === k)); if (!n) throw new Error('12 separate tokens is the limit.'); v.tokenSecret = n; } v.slots = [...new Set(v.slots)].sort();
     const t = tok.value.trim(); if (t) { await setSecret(v.tokenSecret, t); tok.value = ''; S.secrets = [...S.secrets.filter(s => s.name !== v.tokenSecret), { name: v.tokenSecret, updated_at: new Date().toISOString() }]; }
     await save('pages', a => { const i = a.findIndex(x => x.id === v.id); i < 0 ? a.push(v) : a[i] = { ...a[i], ...v }; return a; }, old ? 'Edit page' : 'Add page', old ? 'Page saved.' : `${v.name} added.`);
     d.close();

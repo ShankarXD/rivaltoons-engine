@@ -1,0 +1,25 @@
+name: Clock
+# GitHub's own timer often runs late. This job waits 15 minutes (the "clock" environment timer, no machine is used while
+# waiting), asks the publisher to check for due reels, then starts the next wait. The schedule only revives it.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '11 */2 * * *'
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: clock
+  cancel-in-progress: false
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: clock
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          n=0; until gh workflow run clock.yml --ref main; do n=$((n+1)); [ $n -ge 5 ] && exit 1; sleep 10; done
+          gh workflow run publish.yml --ref main

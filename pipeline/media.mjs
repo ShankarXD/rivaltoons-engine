@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
-import { ROOT, git, sleep, redact, DAY } from './lib.mjs';
+import { ROOT, cleanEnv, git, sleep, redact, DAY } from './lib.mjs';
 
 const KEEP_VIDEO_DAYS = 3, KEEP_COVER_DAYS = 30;
 
@@ -14,7 +14,7 @@ export function render(item, outBase) {
   if (item.style) args.push('--style', item.style);
   if (item.coverText) args.push('--cover', item.coverText);
   args.push('--out', outBase);
-  const env = { ...process.env }; for (const k of ['ALL_SECRETS', 'GITHUB_TOKEN', 'GH_TOKEN']) delete env[k];
+  const env = cleanEnv();
   return new Promise((ok, bad) => {
     const p = spawn(process.execPath, args, { cwd: ROOT, env, stdio: ['ignore', 'inherit', 'pipe'], timeout: 25 * 60e3, killSignal: 'SIGKILL' });
     let err = ''; p.stderr.on('data', d => { err = (err + d).slice(-1500); });
