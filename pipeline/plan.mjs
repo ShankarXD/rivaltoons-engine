@@ -84,6 +84,8 @@ export function planPage({ page, stories, styles, settings, queue, history, lear
   const window = [...pool.filter(s => !s.auto), ...autoFree.slice(0, 60)];
   const all = (window.length ? window : pool).flatMap(s => (s.auto ? s.cast.left : wideL).flatMap(left => (s.auto ? s.cast.right : wideR).filter(x => x !== left).map(right => ({ story: s, own: !!(s.cast.left.includes(left) && s.cast.right.includes(right)), cast: { left, right }, key: comboKey({ storyId: s.id, cast: { left, right }, labels: s.labels }) }))));
   const { n, slots } = slotsFor(page), items = [];
+  // Two hooks with the same shape (same first or last words) should not sit close together.
+  const shapes = h => { const w = norm(h).split(' '); return [w.slice(0, 2).join(' '), w.slice(-2).join(' ')]; };
   const dayOf = i => (i.slotKey || '').slice(0, 10) || localParts(time(i), tz).date;
 
   const today = Date.parse(`${localParts(now, tz).date}T12:00:00Z`);
@@ -122,7 +124,8 @@ export function planPage({ page, stories, styles, settings, queue, history, lear
       const { story, cast } = best, labels = [...story.labels];
       const top1 = (list, key) => list.map(x => [sampleArm(arms, key(x), r), x]).sort((a, b) => b[0] - a[0])[0][1];
       const hooks = (story.hooks?.length ? story.hooks : ['Same start. Very different ending.']).map(h => fill(h, story, cast, labels)).filter(h => !BAIT.test(h));
-      const hook = top1(hooks.length ? hooks : ['Same start. Very different ending.'], h => `hook:${hookKind(h)}`);
+      const near = new Set(line.slice(-14).flatMap(i => shapes(i.hook || ''))), fresh = hooks.filter(h => !shapes(h).some(x => near.has(x)));
+      const hook = top1(fresh.length ? fresh : hooks.length ? hooks : ['Same start. Very different ending.'], h => `hook:${hookKind(h)}`);
       const caption = buildCaption(story, cast, labels, hook, usedCaption, r);
       const item = {
         id: `${page.id}-${date.replaceAll('-', '')}-${slot.replace(':', '')}-${Math.floor(r() * 46656).toString(36).padStart(3, '0')}`,

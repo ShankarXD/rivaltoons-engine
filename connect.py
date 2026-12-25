@@ -40,5 +40,5 @@ for _ in range(5):
     body=json.dumps({'message':'connect @paysoff1','sha':f['sha'],'content':base64.b64encode(json.dumps(d,indent=1).encode()).decode()})
     if not gh('api','-X','PUT',f'repos/{R}/contents/data/pages.json','--input','-',input=body).returncode:break
 else:sys.exit('Could not save the account settings. Run this again.')
-print('\nConnected. Instagram songs:','available' if songs.get('data') else 'not available yet ('+str(songs.get('error',{}).get('message','no results'))[:120]+'), Reels will use the engine beat')
+print('\nConnected. Instagram songs:','available' if songs.get('audio') or songs.get('data') else 'not available yet ('+str(songs.get('error',{}).get('message','no results'))[:120]+'), Reels will use the engine beat')
 gh('workflow','run','plan.yml','-R',R);print('The engine is planning your first Reels now. You can close this window.')

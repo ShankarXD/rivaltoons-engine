@@ -2,7 +2,7 @@
 import { graph, commitState, readJson, secret, tokenFor, isIgLogin, log, redact, isMain } from './lib.mjs';
 
 export const NEEDED = {
-  facebook: { engine: ['pages_show_list', 'pages_read_engagement', 'pages_manage_posts', 'pages_manage_engagement', 'read_insights'], monitor: ['pages_show_list', 'pages_read_engagement', 'pages_manage_engagement', 'read_insights'] },
+  facebook: { engine: ['pages_show_list', 'pages_read_engagement', 'pages_manage_posts', 'read_insights'], monitor: ['pages_show_list', 'pages_read_engagement', 'pages_manage_engagement', 'read_insights'] },
   instagram: { engine: ['instagram_basic', 'instagram_content_publish', 'instagram_manage_insights', 'pages_show_list', 'pages_read_engagement'], monitor: ['instagram_basic', 'instagram_manage_insights', 'pages_show_list', 'pages_read_engagement'] },
 };
 async function checkPage(page) {
@@ -20,7 +20,7 @@ async function checkPage(page) {
       if (d.is_valid === false) throw new Error(`Token is not valid: ${d.error?.message || 'expired or revoked'}`);
       s.missing = (NEEDED[page.type]?.[page.mode] || []).filter(x => !s.permissions.includes(x));
     } catch (e) { if (/not valid/.test(e.message)) throw e; s.error = `Permissions could not be read: ${redact(e)}`; }
-    if (page.type !== 'facebook' && page.mode === 'engine') s.songs = await graph(token, 'GET', 'ig_audio', { audio_type: 'music', user_id: page.metaId, search_query: 'phonk' }, { retries: 1 }).then(r => (r.data || []).length > 0, () => false);
+    if (page.type !== 'facebook' && page.mode === 'engine') s.songs = await graph(token, 'GET', 'ig_audio', { audio_type: 'music', user_id: page.metaId, search_query: 'phonk' }, { retries: 1 }).then(r => (r.audio || r.data || []).length > 0, () => false);
     s.ok = !s.missing.length;
     if (s.missing.length) s.error = `Missing permissions: ${s.missing.join(', ')}`;
   } catch (e) { s.ok = false; s.error = redact(e); }

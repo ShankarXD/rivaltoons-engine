@@ -44,7 +44,8 @@ const TH={meteor:'meteor',snowball:'snowball',boulder:'boulder',clock:'giant clo
 const cap=s=>s[0].toUpperCase()+s.slice(1);
 const HOOKS=[
  (l,w,t)=>`One ${l.past}. One ${w.past}.`,(l,w,t)=>`The ${t} did not wait.`,(l,w,t)=>`He saw the ${t} and ${l.past}.`,(l,w,t)=>`Same ${t}. Two very different plans.`,
- (l,w,t)=>`Nobody clapped when he ${w.past}.`,(l,w,t)=>`${cap(l.ing)}. Bold strategy.`,(l,w,t,p)=>p(l.less),(l,w,t)=>w.line,(l,w,t)=>`He laughed. Then the ${t} got bigger.`,
+ (l,w,t)=>`Nobody clapped when he ${w.past}.`,(l,w,t)=>`A ${t} is coming and he is ${l.ing}.`,(l,w,t)=>`Who survives the ${t}?`,(l,w,t)=>`This is what ${l.ing} costs.`,(l,w,t)=>`He ${w.past} while everyone laughed.`,(l,w,t)=>`Don't blink when the ${t} lands.`,
+ (l,w,t)=>`One bad habit. One ${t}.`,(l,w,t)=>`He ${l.past}. Look at him now.`,(l,w,t)=>`Would you have ${w.past}?`,(l,w,t)=>`The ${t} picks a loser in 3, 2, 1...`,(l,w,t)=>`Pick a side before the ${t} does.`,(l,w,t)=>`Everyone sees the ${t}. Only one gets ready.`,(l,w,t)=>`It looked like a joke until the ${t}.`,(l,w,t,p)=>p(l.less),(l,w,t)=>w.line,(l,w,t)=>`He laughed. Then the ${t} got bigger.`,
  (l,w,t)=>`${cap(w.a)} against a ${t}. Watch.`,(l,w,t)=>`Seven seconds until the ${t}.`,(l,w,t)=>`Watch who is still smiling after the ${t}.`,(l,w,t)=>`The ${t} was always coming.`,(l,w,t)=>`He had time. He spent it ${l.ing}.`];
 const art=s=>s.replace(/\ba (UFO|lava)/g,(m,x)=>x=='lava'?'lava':'a UFO');
 const parse=id=>{const p=String(id).split('-');if(p.length!==5||p[0]!=='auto')return null;const[,world,threat,work,lazy]=p;return comboOk(world,threat,work,lazy)?{world,threat,work,lazy}:null};

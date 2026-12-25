@@ -11,7 +11,7 @@ export async function mockMeta() {
     const err = (message, code = 100, c = 400) => send({ error: { message, code } }, c);
     if (p.startsWith('/media-host/')) return send({});
     if (s.expired) return err(`Bad token access_token=${(q.headers.authorization || '').split(' ')[1]}`, 190, 401);
-    if (p === '/ig_audio') return s.fail.search ? err('no permission', 10) : send({ data: s.songs });
+    if (p === '/ig_audio') return s.fail.search ? err('no permission', 10) : send({ audio: s.songs });
     if (p === '/debug_token') return send({ data: { is_valid: true, type: 'USER', scopes: ['instagram_basic'], expires_at: 0 } });
     if (/^\/ig\/up\//.test(p) || p.startsWith('/video-upload/')) return s.fail.rupload ? err('upload broke') : send({ success: true });
     if (p === '/1/media' && q.method === 'POST') {

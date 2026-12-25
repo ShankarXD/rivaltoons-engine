@@ -1,17 +1,21 @@
-name: Song check
+name: Rehearsal
+# Runs every posting step except the final publish.
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
-  songs:
+  rehearse:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 30
+    env:
+      REEL_GIT: '1'
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - run: node pipeline/songcheck.mjs
+      - run: bash pipeline/setup.sh
+      - run: node pipeline/dryrun.mjs
         env:
           TOKEN_PAGE_1: ${{ secrets.TOKEN_PAGE_1 }}

@@ -1,29 +1,52 @@
 // Posting to Instagram and Facebook Pages.
 import fs from 'node:fs';
+import { spawnSync } from 'node:child_process';
 import { graph, rupload, ruploadBase, GRAPH_VERSION, isIgLogin, sampleArm, sleep, log, redact } from './lib.mjs';
 
 export const fullCaption = i => `${i.caption}\n\n${(i.hashtags || []).map(t => `#${String(t).replace(/^#/, '')}`).join(' ')}`.trim().slice(0, 2200);
 
+/** How hard a song hits in its first seconds, 0..1. Instagram always plays a song from its start, so a slow intro is a bad pick. */
+export async function openingPower(url, seconds = 12) {
+  try {
+    const u = new URL(url); if (u.protocol !== 'https:' || !/(^|\.)(fbcdn\.net|cdninstagram\.com)$/.test(u.hostname)) return null;
+    const r = await fetch(u, { signal: AbortSignal.timeout(20000) }); if (!r.ok) return null;
+    const buf = Buffer.from(await r.arrayBuffer()); if (buf.length > 25e6) return null;
+    const f = `${process.env.RUNNER_TEMP || '/tmp'}/song-${process.pid}-${Math.random().toString(36).slice(2)}`; fs.writeFileSync(f, buf);
+    const o = spawnSync('ffmpeg', ['-v', 'error', '-i', f, '-t', String(seconds), '-ac', '1', '-ar', '11025', '-f', 'f32le', '-'], { maxBuffer: 1 << 26 }); fs.rmSync(f, { force: true });
+    if (o.status !== 0 || o.stdout.length < 4e4) return null;
+    const x = new Float32Array(o.stdout.buffer.slice(o.stdout.byteOffset, o.stdout.byteOffset + (o.stdout.length & ~3)));
+    const W = 512, e = []; for (let i = 0; i + W <= x.length; i += W) { let v = 0; for (let j = 0; j < W; j++) v += x[i + j] ** 2; e.push(Math.sqrt(v / W)); }
+    const mean = a => a.reduce((p, c) => p + c, 0) / Math.max(1, a.length), n15 = Math.round(1.5 * 11025 / W), clamp = v => Math.max(0, Math.min(1, v));
+    let hits = 0; for (let i = 3; i < e.length; i++) if (e[i] > 1.35 * mean(e.slice(i - 3, i)) && e[i] > 0.08) hits++;
+    return clamp(mean(e) / 0.28) * 0.45 + clamp(mean(e.slice(0, n15)) / 0.22) * 0.35 + clamp(hits / (e.length * W / 11025) / 2.5) * 0.2;
+  } catch { return null; }
+}
+
 /** Pick a licensed track. Returns null when search is not available (for example with an Instagram-Login token). */
 export async function pickSong({ token, igId, item, settings, history, learn, random = Math.random }) {
   if (settings.songMode !== 'auto' || isIgLogin(token)) return null;
-  const moods = [...new Set([item.musicMood, settings.musicMoods?.[Math.floor(random() * settings.musicMoods.length)]].filter(Boolean))];
+  const all = [...new Set([item.musicMood, ...(settings.musicMoods || [])].filter(Boolean))], moods = [all.shift(), ...all.sort(() => random() - 0.5).slice(0, 3)].filter(Boolean);
   const found = new Map();
   for (const q of [...moods, null]) {
     try {
       const r = await graph(token, 'GET', 'ig_audio', { audio_type: 'music', user_id: igId, search_query: q ?? undefined }, { retries: 1 });
-      for (const a of r.data || r.audio || []) if (a?.audio_id) {
-        const e = found.get(String(a.audio_id)) || { id: String(a.audio_id), title: a.title || 'Unknown title', artist: a.display_artist || '', ms: a.duration_in_ms || 0, mood: false, trend: false };
+      for (const a of r.audio || r.data || []) if (a?.audio_id) {
+        const e = found.get(String(a.audio_id)) || { id: String(a.audio_id), title: a.title || 'Unknown title', artist: a.display_artist || '', ms: a.duration_in_ms || 0, url: a.download_url, mood: false, trend: false };
         e[q ? 'mood' : 'trend'] = true; found.set(e.id, e);
       }
     } catch (e) { log('Song search:', e); if ([10, 100, 190, 200, 3].includes(e.code) && !found.size) break; }
   }
-  const recent = new Set(history.filter(h => h.pageId === item.pageId).sort((a, b) => String(b.publishedAt).localeCompare(String(a.publishedAt))).slice(0, 10).map(h => h.song?.id).filter(Boolean));
-  const need = (item.dur || 12) * 1000;
+  const used = history.filter(h => h.pageId === item.pageId && h.song?.id).sort((a, b) => String(b.publishedAt).localeCompare(String(a.publishedAt))).map(h => h.song.id);
+  const last = new Set(used.slice(0, 10)), lately = new Set(used.slice(0, 60)), need = (item.dur || 12) * 1000;
   // A trending track counts only slightly on its own, since the chart also holds slow songs that do not fit.
-  const best = [...found.values()].filter(s => !recent.has(s.id))
-    .map(s => [sampleArm(learn?.arms, `song:${s.id}`, random) + (s.ms >= need ? 0.6 : 0) + (s.mood ? 0.35 : 0) + (s.trend ? 0.15 : 0), s]).sort((a, b) => b[0] - a[0])[0]?.[1];
-  return best ? { id: best.id, title: best.title, artist: best.artist } : null;
+  const ranked = [...found.values()].filter(s => !last.has(s.id))
+    .map(s => ({ s, v: sampleArm(learn?.arms, `song:${s.id}`, random) + (s.ms >= need ? 0.6 : 0) + (s.mood ? 0.35 : 0) + (s.trend ? 0.15 : 0) - (lately.has(s.id) ? 0.5 : 0) })).sort((a, b) => b.v - a.v);
+  const top = ranked.slice(0, 14);
+  for (const c of top) if (c.s.url) { c.power = await openingPower(c.s.url, item.dur || 12); if (c.power !== null) c.v += 1.8 * c.power - 0.6; }
+  const best = top.sort((a, b) => b.v - a.v)[0];
+  if (!best) return null;
+  log(`Song: ${best.s.title} by ${best.s.artist}, opening power ${best.power?.toFixed(2) ?? 'unknown'} (best of ${top.length})`);
+  return { id: best.s.id, title: best.s.title, artist: best.s.artist };
 }
 
 async function waitContainer(token, id) {
