@@ -1,7 +1,20 @@
 {
- "paused": false,
+ "paused": true,
  "planDaysAhead": 2,
- "musicMoods": ["phonk", "drift", "epic", "trap", "bass drop", "hype", "workout", "battle", "rage", "techno", "fight", "gym"],
+ "musicMoods": [
+  "phonk",
+  "drift",
+  "epic",
+  "trap",
+  "bass drop",
+  "hype",
+  "workout",
+  "battle",
+  "rage",
+  "techno",
+  "fight",
+  "gym"
+ ],
  "songMode": "auto",
  "aiKeySecret": "GEMINI_API_KEY",
  "aiModel": "gemini-flash-latest",
