@@ -1,0 +1,52 @@
+name: Plan and learn
+on:
+  schedule:
+    - cron: '23 1,7,13,19 * * *'
+  workflow_dispatch:
+concurrency:
+  group: plan
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      REEL_GIT: '1'
+      REEL_BRANCH: ${{ github.event.repository.default_branch || 'main' }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Check tokens
+        if: ${{ !cancelled() }}
+        run: node pipeline/check.mjs
+        env:
+          ALL_SECRETS: ${{ toJSON(secrets) }}
+      - name: Sync pages
+        if: ${{ !cancelled() }}
+        run: node pipeline/monitor.mjs
+        env:
+          ALL_SECRETS: ${{ toJSON(secrets) }}
+      - name: Learn from results
+        if: ${{ !cancelled() }}
+        run: node pipeline/learn.mjs
+        env:
+          ALL_SECRETS: ${{ toJSON(secrets) }}
+      - name: Plan reels
+        if: ${{ !cancelled() }}
+        run: node pipeline/plan.mjs
+        env:
+          ALL_SECRETS: ${{ toJSON(secrets) }}
+      - name: Refresh dashboard
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: gh workflow run pages.yml && gh workflow run publish.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

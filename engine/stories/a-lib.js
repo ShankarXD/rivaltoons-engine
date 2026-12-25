@@ -1,0 +1,21 @@
+// Shared props/effects for pack A.
+import {W,H,TAU,INK,E,clamp,lerp,inv,tw,kick,noise,hash,ell,rr,poly,P,ink,line,at,lin,label,fitSize} from '../rt.js';
+export const LX=262,RX=812,GY=1370;
+/** impact star burst + ring, a=start time */
+export function burst(ctx,t,a,x,y,r=200,o={}){const d=o.d||.34,k=(t-a)/d;if(k<0||k>=1)return;const e=E.out(k),n=o.n||12;ctx.save();ctx.globalAlpha=1-k*k*k;
+ if(k<.55)at(ctx,x,y,a*7,lerp(.5,1.05,e),c=>{const star=(r0,r1)=>P(p=>poly(p,Array.from({length:n*2},(_,i)=>{const an=i*TAU/n/2,q=(i%2?r1:r0)*(.82+.36*hash(i+a));return[Math.cos(an)*q,Math.sin(an)*q]})));ink(c,star(r,r*.5),{fill:o.c||'#ffd23e',lw:10,sh:0});ink(c,star(r*.62,r*.32),{fill:'#fff',lw:0,sh:0})});
+ line(ctx,p=>{for(let i=0;i<n;i++){const an=i*TAU/n+a,r0=r*(.55+e*.75),r1=r0+r*.5*(1-k);p.moveTo(x+Math.cos(an)*r0,y+Math.sin(an)*r0);p.lineTo(x+Math.cos(an)*r1,y+Math.sin(an)*r1)}},o.l||'#fff',13*(1-k)+2);ctx.restore()}
+export function debris(ctx,t,a,x,y,o={}){const d=o.d||.8,k=(t-a)/d;if(k<=0||k>=1)return;const n=o.n||12;for(let i=0;i<n;i++){const an=o.up?-Math.PI*(.12+.76*hash(i+a)):TAU*hash(i+a),v=(o.v||420)*(.45+.8*hash(i*3+a));at(ctx,x+Math.cos(an)*v*k,y+Math.sin(an)*v*k+(o.g??620)*k*k,(hash(i*7)-.5)*22*k,(1-k**4)*(.6+hash(i*5)*.8),c=>o.f?o.f(c,i):ink(c,p=>poly(p,[[-22,-10],[4,-24],[24,-4],[10,20],[-16,16]]),{fill:(o.cs||['#ffd23e'])[i%(o.cs||[1]).length],lw:6,sh:[-4,-5]}))}}
+export function puff(ctx,t,a,x,y,o={}){const d=o.d||.6,k=(t-a)/d;if(k<=0||k>=1)return;const n=o.n||8,s=o.s||1;for(let i=0;i<n;i++){const q=(i%2?1:-1)*(.25+.75*hash(i*5+a)),X=x+q*(50+190*E.out(k))*s,Y=y-(6+34*hash(i+a)+110*hash(i*7+a)*E.out(k))*s,r=(16+44*hash(i*3+a)**1.5)*s*(1-k*k);ink(ctx,p=>ell(p,X,Y,r,r*.86),{fill:o.c||'#f4ead8',lw:6*(1-k)+1,sh:[-6,-8],sa:.12})}}
+export const starP=(r,q=.42,n=5)=>P(p=>poly(p,Array.from({length:n*2},(_,i)=>{const a=-Math.PI/2+i*Math.PI/n,R=i%2?r*q:r;return[Math.cos(a)*R,Math.sin(a)*R]})));
+export function dizzy(ctx,t,x,y,rx,s=1){for(let i=0;i<4;i++){const a=t*7+i*TAU/4;at(ctx,x+Math.cos(a)*rx,y+Math.sin(a)*rx*.28,a*.4,s*(.75+.25*Math.sin(a)),c=>ink(c,starP(26),{fill:'#ffe14a',lw:6,sh:0}))}}
+export function sparkles(ctx,t,amt,x,y,w,h,n=9){for(let i=0;i<n;i++){const k=(t*.8+hash(i))%1;at(ctx,x+hash(i*5)*w,y+hash(i*9)*h,k*2,Math.sin(k*3.14)*amt*(.6+hash(i)*.7),c=>ink(c,p=>poly(p,[[0,-34],[8,-8],[34,0],[8,8],[0,34],[-8,8],[-34,0],[-8,-8]]),{fill:'#fff3a0',lw:5,sh:0}))}}
+export function confetti(ctx,t,a,x0,x1,n=36){if(t<a)return;const C=['#ff4f6d','#ffd23e','#3aa0ff','#4cc35a','#b46bff','#ff8a1f'];for(let i=0;i<n;i++){const T=t-a-hash(i)*.9;if(T<0)continue;const y=420+((T*(330+230*hash(i*3)))%1250);at(ctx,lerp(x0,x1,hash(i*7))+Math.sin(T*4+i)*34,y,T*5+i,[Math.cos(T*8+i),1],c=>{c.fillStyle=C[i%6];c.fillRect(-10,-15,20,30);c.strokeStyle=INK;c.lineWidth=4;c.strokeRect(-10,-15,20,30)})}}
+export function coin(ctx,x,y,s=1,spin=0,r=0){const w=Math.abs(Math.cos(spin))*.92+.08;at(ctx,x,y,r,[s*w,s],c=>{ink(c,p=>ell(p,0,0,34,34),{fill:'#ffc21f',lw:7,sh:[-6,-7],hi:[5,6],ha:.6});if(w>.3){line(c,p=>ell(p,0,0,22,22),'#d98a00',4);line(c,p=>{p.moveTo(8,-10);p.bezierCurveTo(-14,-18,-14,2,0,0);p.bezierCurveTo(16,0,12,18,-9,11);p.moveTo(0,-18);p.lineTo(0,18)},'#a86400',5)}})}
+/** speed lines radiating from x,y */
+export function zoomLines(ctx,t,amt,x,y,c='rgba(255,255,255,.75)'){if(amt<=.02)return;ctx.fillStyle=c;for(let i=0;i<34;i++){const a=(i+hash(i+Math.floor(t*18)))*TAU/34,w=.012+.03*hash(i*3+Math.floor(t*18)),r0=lerp(1150,560+240*hash(i*5+Math.floor(t*18)),amt);ctx.beginPath();ctx.moveTo(x+Math.cos(a)*r0,y+Math.sin(a)*r0);ctx.lineTo(x+Math.cos(a-w)*1900,y+Math.sin(a-w)*1900);ctx.lineTo(x+Math.cos(a+w)*1900,y+Math.sin(a+w)*1900);ctx.fill()}}
+export function labels(ctx,env,t,hl=[],hr=[]){const k=(a,d=.4)=>a.reduce((s,q)=>Math.max(s,kick(t,q,d)),0),sz=l=>fitSize(ctx,l,400,150);
+ label(ctx,env.labels[0],278,372,sz(env.labels[0]),{s:1+.13*k(hl)+.08*kick(t,0,.3),rot:-.035+noise(t*18)*.05*k(hl,.8),fill:lin(ctx,0,-120,0,0,'#fff','#ffd0d0')});
+ label(ctx,env.labels[1],806,372,sz(env.labels[1]),{s:1+.13*k(hr)+.08*kick(t,0,.3),rot:.03,fill:lin(ctx,0,-120,0,0,'#fff','#fff0a0')})}
+export const flash=(ctx,a,c='255,255,255')=>{if(a>0){ctx.fillStyle=`rgba(${c},${clamp(a)})`;ctx.fillRect(0,0,W,H)}};
+export const cam=(ctx,z,x=W/2,y=960,r=0)=>{ctx.translate(x,y);ctx.rotate(r);ctx.scale(z,z);ctx.translate(-x,-y)};

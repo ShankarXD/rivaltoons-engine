@@ -1,0 +1,55 @@
+name: Publish due reels
+on:
+  schedule:
+    - cron: '4,19,34,49 * * * *'
+  workflow_dispatch:
+    inputs:
+      item:
+        description: Queue item id to post now (empty = whatever is due)
+        required: false
+        type: string
+concurrency:
+  # "Post now" gets its own group so a timer run cannot replace it. The queue lock prevents double posts.
+  group: publish-${{ inputs.item || 'timer' }}
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      REEL_GIT: '1'
+      REEL_BRANCH: ${{ github.event.repository.default_branch || 'main' }}
+      REEL_ITEM: ${{ inputs.item }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Is anything due
+        id: check
+        run: node pipeline/publish.mjs --due
+      - name: Restore ffmpeg
+        if: steps.check.outputs.due == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/apt-cache
+          key: ffmpeg-${{ runner.os }}-${{ runner.arch }}-v1
+      - name: Install ffmpeg and packages
+        if: steps.check.outputs.due == 'true'
+        run: bash pipeline/setup.sh
+      - name: Render and post
+        id: post
+        if: steps.check.outputs.due == 'true'
+        run: node pipeline/publish.mjs
+        env:
+          ALL_SECRETS: ${{ toJSON(secrets) }}
+      - name: Refresh dashboard
+        if: ${{ !cancelled() && steps.check.outputs.due == 'true' }}
+        continue-on-error: true
+        run: gh workflow run pages.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

@@ -1,0 +1,10 @@
+{
+ "paused": false,
+ "planDaysAhead": 2,
+ "musicMoods": ["phonk", "drift phonk", "epic intense", "dark trap", "hard techno"],
+ "songMode": "auto",
+ "aiKeySecret": "GEMINI_API_KEY",
+ "aiModel": "gemini-flash-latest",
+ "exploreRate": 0.25,
+ "minHoursBeforeScoring": 20
+}

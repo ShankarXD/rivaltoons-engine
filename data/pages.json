@@ -1,0 +1,4 @@
+[
+ {"id":"paysoff1","name":"@paysoff1","type":"instagram","mode":"engine","metaId":"","tokenSecret":"TOKEN_PAYSOFF1","enabled":false,"reelsPerDay":8,"timezone":"Asia/Kathmandu","slots":["06:45","09:15","12:00","15:00","18:00","20:30","22:30","23:50"],"themes":null,"accent":"#ff5a36"},
+ {"id":"paysoff1-fb","name":"Paysoff1 (Facebook)","type":"facebook","mode":"engine","metaId":"","tokenSecret":"TOKEN_PAYSOFF1","enabled":false,"reelsPerDay":7,"timezone":"Asia/Kathmandu","slots":["07:30","10:00","13:00","16:00","19:00","21:15","23:10"],"themes":null,"accent":"#2f6fd0"}
+]

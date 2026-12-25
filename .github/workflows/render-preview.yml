@@ -1,0 +1,45 @@
+name: Render preview
+on:
+  workflow_dispatch:
+    inputs:
+      storyId: { description: Story id, required: true, type: string }
+      left: { description: Left character, required: false, type: string }
+      right: { description: Right character, required: false, type: string }
+      labels: { description: 'Labels, LEFT|RIGHT', required: false, type: string }
+      style: { description: Music style, required: false, type: string }
+      seed: { description: Seed number, required: false, type: string }
+concurrency:
+  group: preview
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: write
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - uses: actions/cache@v4
+        with:
+          path: ~/apt-cache
+          key: ffmpeg-${{ runner.os }}-${{ runner.arch }}-v1
+      - run: bash pipeline/setup.sh
+      - run: node pipeline/preview.mjs
+        env:
+          REEL_GIT: '1'
+          REEL_BRANCH: ${{ github.event.repository.default_branch || 'main' }}
+          P_STORY: ${{ inputs.storyId }}
+          P_LEFT: ${{ inputs.left }}
+          P_RIGHT: ${{ inputs.right }}
+          P_LABELS: ${{ inputs.labels }}
+          P_STYLE: ${{ inputs.style }}
+          P_SEED: ${{ inputs.seed }}
+      - continue-on-error: true
+        run: gh workflow run pages.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
