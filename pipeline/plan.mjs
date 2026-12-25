@@ -82,7 +82,7 @@ export function planPage({ page, stories, styles, settings, queue, history, lear
   // Generated stories are huge in number: offer a rotating window of unused ones plus every hand-made story.
   const told0 = new Set(past.map(i => i.storyId)), auto = pool.filter(s => s.auto), autoFree = auto.filter(s => !told0.has(s.id));
   const window = [...pool.filter(s => !s.auto), ...autoFree.slice(0, 60)];
-  const all = (window.length ? window : pool).flatMap(s => (s.auto ? s.cast.left : wideL).flatMap(left => (s.auto ? s.cast.right : wideR).filter(x => x !== left).map(right => ({ story: s, own: !!(s.cast.left.includes(left) && s.cast.right.includes(right)), cast: { left, right }, key: comboKey({ storyId: s.id, cast: { left, right }, labels: s.labels }) }))));
+  const all = (window.length ? window : pool).flatMap(s => (s.auto || s.saga ? s.cast.left : wideL).flatMap(left => (s.auto || s.saga ? s.cast.right : wideR).filter(x => x !== left).map(right => ({ story: s, own: !!(s.cast.left.includes(left) && s.cast.right.includes(right)), cast: { left, right }, key: comboKey({ storyId: s.id, cast: { left, right }, labels: s.labels }) }))));
   const { n, slots } = slotsFor(page), items = [];
   // Two hooks with the same shape (same first or last words) should not sit close together.
   const shapes = h => { const w = norm(h).split(' '); return [w.slice(0, 2).join(' '), w.slice(-2).join(' ')]; };
