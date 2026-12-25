@@ -39,12 +39,15 @@ export async function pickSong({ token, igId, item, settings, history, learn, ra
   const used = history.filter(h => h.pageId === item.pageId && h.song?.id).sort((a, b) => String(b.publishedAt).localeCompare(String(a.publishedAt))).map(h => h.song.id);
   const last = new Set(used.slice(0, 10)), lately = new Set(used.slice(0, 60)), need = (item.dur || 12) * 1000;
   // A trending track counts only slightly on its own, since the chart also holds slow songs that do not fit.
-  const ranked = [...found.values()].filter(s => !last.has(s.id))
-    .map(s => ({ s, v: sampleArm(learn?.arms, `song:${s.id}`, random) + (s.ms >= need ? 0.6 : 0) + (s.mood ? 0.35 : 0) + (s.trend ? 0.15 : 0) - (lately.has(s.id) ? 0.5 : 0) })).sort((a, b) => b.v - a.v);
+  const CALM = /medit|chill|lo-?fi|lullab|relax|sleep|ambient|acoustic|piano|christmas|xmas|holiday|jingle|love|romantic|wedding|baby|birthday|soft|slow|sad|calm|peace|dream|jazz|bossa|worship|hymn|kids|ballad/i;
+  const pool = [...found.values()].filter(s => !CALM.test(s.title));
+  const ranked = (pool.length ? pool : [...found.values()]).filter(s => !last.has(s.id))
+    .map(s => ({ s, v: sampleArm(learn?.arms, `song:${s.id}`, random) + (s.ms >= need ? 0.6 : 0) + (s.mood ? 0.7 : 0) + (s.trend ? 0.15 : 0) - (lately.has(s.id) ? 0.5 : 0) })).sort((a, b) => b.v - a.v);
   const top = ranked.slice(0, 14);
   for (const c of top) if (c.s.url) { c.power = await openingPower(c.s.url, item.dur || 12); if (c.power !== null) c.v += 1.8 * c.power - 0.6; }
   const best = top.sort((a, b) => b.v - a.v)[0];
   if (!best) return null;
+  log('Top songs:', top.slice(0, 5).map(c => `${c.s.title} (${c.power?.toFixed(2)})`).join(' | '));
   log(`Song: ${best.s.title} by ${best.s.artist}, opening power ${best.power?.toFixed(2) ?? 'unknown'} (best of ${top.length})`);
   return { id: best.s.id, title: best.s.title, artist: best.s.artist };
 }
