@@ -1,0 +1,17 @@
+name: Song check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  songs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node pipeline/songcheck.mjs
+        env:
+          TOKEN_PAGE_1: ${{ secrets.TOKEN_PAGE_1 }}
