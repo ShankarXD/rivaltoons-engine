@@ -29,7 +29,11 @@
   "dur": 12,
   "style": "phonk",
   "musicMood": "phonk",
-  "song": null,
+  "song": {
+   "id": "2173371459664032",
+   "title": "Fighting Back A Flight Of Stairs",
+   "artist": "Trout Recording"
+  },
   "scheduledAt": "2026-12-26T01:00:00.000Z",
   "slotKey": "2026-12-26T06:45",
   "status": "rendering",
@@ -37,10 +41,11 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-25/paysoff1-20261226-0645-first/cover.jpg",
   "publishedAt": null,
   "why": "Your approved sample, posted first.",
-  "lockedAt": "2026-12-25T18:32:50.362Z"
+  "lockedAt": "2026-12-25T18:32:50.362Z",
+  "creationId": "17906688351394268"
  },
  {
   "id": "paysoff1-20261226-0915-nq6",
