@@ -39,7 +39,7 @@ export async function pickSong({ token, igId, item, settings, history, learn, ra
   const used = history.filter(h => h.pageId === item.pageId && h.song?.id).sort((a, b) => String(b.publishedAt).localeCompare(String(a.publishedAt))).map(h => h.song.id);
   const last = new Set(used.slice(0, 10)), lately = new Set(used.slice(0, 60)), need = (item.dur || 12) * 1000;
   // A trending track counts only slightly on its own, since the chart also holds slow songs that do not fit.
-  const CALM = /medit|chill|lo-?fi|lullab|relax|sleep|ambient|acoustic|piano|christmas|xmas|holiday|jingle|love|romantic|wedding|baby|birthday|soft|slow|sad|calm|peace|dream|jazz|bossa|worship|hymn|kids|ballad/i;
+  const CALM = /santa|noel|snow|meow|happy|sunny|funny|country|folk|reggae|dub |medit|chill|lo-?fi|lullab|relax|sleep|ambient|acoustic|piano|christmas|xmas|holiday|jingle|love|romantic|wedding|baby|birthday|soft|slow|sad|calm|peace|dream|jazz|bossa|worship|hymn|kids|ballad/i;
   const pool = [...found.values()].filter(s => !CALM.test(s.title));
   const ranked = (pool.length ? pool : [...found.values()]).filter(s => !last.has(s.id))
     .map(s => ({ s, v: sampleArm(learn?.arms, `song:${s.id}`, random) + (s.ms >= need ? 0.6 : 0) + (s.mood ? 0.7 : 0) + (s.trend ? 0.15 : 0) - (lately.has(s.id) ? 0.5 : 0) })).sort((a, b) => b.v - a.v);
