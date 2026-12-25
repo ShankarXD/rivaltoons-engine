@@ -22,9 +22,9 @@
     "public_profile"
    ],
    "missing": [],
-   "songs": false,
+   "songs": true,
    "error": null,
-   "checkedAt": "2026-12-25T18:23:59.137Z",
+   "checkedAt": "2026-12-25T18:28:16.496Z",
    "dataAccessExpiresAt": "2027-03-25T18:21:23.000Z"
   },
   "username": "paysoff1",
@@ -37,7 +37,7 @@
   "syncedAt": null,
   "error": null,
   "tokenStatus": {
-   "ok": false,
+   "ok": true,
    "account": "Paysoff1",
    "kind": "PAGE",
    "expiresAt": null,
@@ -52,12 +52,10 @@
     "pages_manage_posts",
     "public_profile"
    ],
-   "missing": [
-    "pages_manage_engagement"
-   ],
+   "missing": [],
    "songs": null,
-   "error": "Missing permissions: pages_manage_engagement",
-   "checkedAt": "2026-12-25T18:24:00.866Z",
+   "error": null,
+   "checkedAt": "2026-12-25T18:28:17.799Z",
    "dataAccessExpiresAt": "2027-03-25T18:21:23.000Z"
   }
  }
