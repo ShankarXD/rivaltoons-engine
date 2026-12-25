@@ -1,10 +1,10 @@
 {
- "lastPlanAt": "2026-12-25T18:46:20.689Z",
+ "lastPlanAt": "2026-12-25T18:56:11.165Z",
  "pages": {
   "paysoff1": {
    "planned": 15,
    "replaced": 0,
-   "combosLeft": 3286,
+   "combosLeft": 4052,
    "warnings": []
   }
  }
