@@ -126,7 +126,11 @@
   "dur": 36.16,
   "style": "trap",
   "musicMood": "trap",
-  "song": null,
+  "song": {
+   "id": "787229985250001",
+   "title": "Trapped (Loop)",
+   "artist": "SooK"
+  },
   "scheduledAt": "2026-12-26T06:15:00.000Z",
   "slotKey": "2026-12-26T12:00",
   "status": "rendering",
@@ -134,11 +138,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-26/paysoff1-20261226-1200-6xt/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"learning\".",
   "sig": "42a3fc051361",
-  "lockedAt": "2026-12-26T06:15:54.865Z"
+  "lockedAt": "2026-12-26T06:15:54.865Z",
+  "creationId": "17906783211394268"
  },
  {
   "id": "paysoff1-20261226-1500-862",
