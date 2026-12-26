@@ -23,3 +23,4 @@ jobs:
         run: |
           n=0; until gh workflow run clock.yml --ref main; do n=$((n+1)); [ $n -ge 5 ] && exit 1; sleep 10; done
           gh workflow run publish.yml --ref main
+          gh workflow run posts.yml --ref main

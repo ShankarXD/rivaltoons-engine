@@ -1,14 +1,15 @@
 // Pieces shared by several views: status marks, covers, the live player, the reel editor.
 import { h, add, icon, title, time, when, num, plural, localInput, zonedToISO, busy, dialog, field, select, ask, safeUrl, safeHex } from './util.js';
-import { engine, story, storyName, cover, drawPlaceholder } from './engine.js';
-import { S, page, tzOf, editItem, run, draft, isRepeat, REPEAT } from './store.js';
+import { engine, story, storyName, cover, drawPlaceholder, postSlides } from './engine.js';
+import { S, page, tzOf, editItem, editPost, run, draft, isRepeat, REPEAT } from './store.js';
 
-const ST = { planned: ['clock', 'Planned'], rendering: ['refresh', 'Making video'], published: ['check', 'Posted'], failed: ['x', 'Failed'], skipped: ['skip', 'Skipped'] };
+const ST = { planned: ['clock', 'Planned'], rendering: ['refresh', 'Being made'], published: ['check', 'Posted'], failed: ['x', 'Failed'], skipped: ['skip', 'Skipped'] };
 export const status = s => { const [i, t] = ST[s] || ST.planned; return h('span', { class: 'st st-' + (ST[s] ? s : 'planned') }, icon(i), t); };
 export const pip = s => h('span', { class: 'pip st-' + s, title: (ST[s] || ST.planned)[1] }, icon((ST[s] || ST.planned)[0]));
 export const demoTag = () => S.mode === 'demo' && h('span', { class: 'demo' }, 'Demo data');
 export const dot = p => h('i', { class: 'dot', style: { background: safeHex(p?.accent) } });
-export const nameOf = it => it.ext ? (it.message || 'Post without text') : storyName(it.storyId);
+const KIND = { comic: 'Comic story', tips: 'Tips', quote: 'Quote', which: 'Quiz' };
+export const nameOf = it => it.post ? it.title : it.ext ? (it.message || 'Post without text') : storyName(it.storyId);
 export const casts = it => `${title(it.cast?.left)} against ${(it.cast?.right || '').replace(/[_-]/g, ' ')}`;
 export const pageStatus = p => p.mode === 'monitor' ? 'Watch only' : p.enabled ? `${plural(p.reelsPerDay || 0, 'reel')} a day` : 'Turned off';
 
@@ -17,7 +18,7 @@ export function thumb(it, cls = '') {
   const box = h('span', { class: 'cover ' + cls });
   if (it.ext) { const u = it.thumb && safeUrl(it.thumb); box.classList.add('ext'); box.append(u ? h('img', { src: u, alt: '', loading: 'lazy', referrerPolicy: 'no-referrer', onerror: e => e.target.replaceWith(icon('pages')) }) : icon('pages')); return box; }
   const u = it.coverUrl && safeUrl(it.coverUrl);
-  const draw = () => cover(it).then(c => { const k = document.createElement('canvas'); k.width = c.width; k.height = c.height; k.getContext('2d').drawImage(c, 0, 0); box.replaceChildren(k); });
+  const draw = it.post ? () => postSlides(it.key, 1).then(([k]) => k && box.replaceChildren(k)).catch(() => box.replaceChildren(icon('pages'))) : () => cover(it).then(c => { const k = document.createElement('canvas'); k.width = c.width; k.height = c.height; k.getContext('2d').drawImage(c, 0, 0); box.replaceChildren(k); });
   if (u) box.append(h('img', { src: u, alt: '', loading: 'lazy', onerror: draw })); else new IntersectionObserver((es, o) => { if (es.some(e => e.isIntersecting)) { o.disconnect(); draw(); } }, { rootMargin: '200px' }).observe(box);
   return box;
 }
@@ -58,7 +59,20 @@ export function castFields(st, val, onchange) {
 }
 export const parseTags = s => [...new Set(String(s).split(/[\s,#]+/).map(x => x.replace(/[^\p{L}\p{N}_]/gu, '').toLowerCase()).filter(Boolean))];
 
+function openPost(it) {
+  const tz = tzOf(it.pageId), m = it.metrics, link = it.permalink && safeUrl(it.permalink), strip = h('div', { class: 'slides', tabIndex: 0, 'aria-label': 'Pictures' }, h('p', { class: 'hint' }, 'Drawing the pictures...')); let d;
+  postSlides(it.key).then(k => strip.replaceChildren(...k)).catch(() => strip.replaceChildren(h('p', { class: 'hint' }, 'The pictures could not be drawn here.')));
+  const waiting = ['planned', 'failed', 'skipped'].includes(it.status);
+  d = dialog(it.title, h('div', { class: 'stack' }, h('div', { class: 'row wrap' }, status(it.status), h('span', { class: 'row tight' }, dot(page(it.pageId)), page(it.pageId)?.name)), it.error && h('p', { class: 'alert bad' }, icon('x'), h('span', {}, it.error)), strip,
+    h('p', { class: 'pre' }, it.caption), h('p', { class: 'hint' }, (it.hashtags || []).map(t => '#' + t).join(' ')),
+    h('dl', { class: 'facts' }, [['Time', when(it.at, tz)], ['Type', `${KIND[it.type]}, ${plural(it.slides, 'picture')}`], m && ['Views', num(m.views)], m && ['Likes', num(m.likes)], m && ['Shares', num(m.shares)], m && ['Saves', num(m.saves)]].filter(Boolean).map(([a, b]) => h('div', {}, h('dt', {}, a), h('dd', {}, b)))),
+    link && h('a', { class: 'btn', href: link, target: '_blank', rel: 'noopener noreferrer' }, icon('open'), 'Open the post'),
+    waiting && h('div', { class: 'row wrap' }, h('button', { class: 'btn primary', onclick: e => busy(e.currentTarget, () => run('posts.yml', { item: it.id }, 'Started. The post is live in about 3 minutes.')) }, 'Post now'),
+      h('button', { class: 'btn', onclick: e => busy(e.currentTarget, async () => { await editPost(it.id, it.status === 'skipped' ? { status: 'planned' } : { status: 'skipped' }, 'Change image post', it.status === 'skipped' ? 'Back in the schedule.' : 'Skipped.'); d?.close?.(); }) }, it.status === 'skipped' ? 'Use again' : 'Skip'))));
+  return d;
+}
 export function openItem(it) {
+  if (it.post) return openPost(it);
   if (it.ext) return dialog('Post from another tool', h('div', { class: 'stack' }, h('div', { class: 'row top' }, thumb(it, 'md'), h('div', { class: 'stack sm grow' }, status(it.status), h('p', { class: 'pre' }, it.message || 'No text'), h('p', { class: 'hint' }, `${page(it.pageId)?.name}, ${when(it.at, tzOf(it.pageId))}`))), h('p', { class: 'hint' }, 'This page is watch only. To change this post, open the tool that made it, or Meta Business Suite.')));
   const tz = tzOf(it.pageId), st = story(it.storyId), done = it.status === 'published' || it.status === 'rendering';
   let val = { cast: { ...it.cast }, labels: [...(it.labels || ['', ''])], seed: it.seed, hook: it.hook, coverText: it.coverText, storyId: it.storyId }, d;
@@ -102,4 +116,4 @@ export function openItem(it) {
 export const secs = v => v == null ? 'None yet' : (+v).toFixed(1) + ' s';
 export const itemRow = (it, showDay) => h('li', {}, h('button', { class: 'reel', onclick: () => openItem(it) },
   h('span', { class: 'rt' }, h('b', {}, time(it.at, tzOf(it.pageId))), showDay && h('small', {}, showDay)), thumb(it),
-  h('span', { class: 'rb' }, h('strong', {}, nameOf(it)), h('span', { class: 'rh' }, it.ext ? (it.status === 'published' ? 'Posted' : 'Scheduled') + ' by another tool' : it.hook), h('span', { class: 'rm' }, status(it.status), h('span', { class: 'row tight' }, dot(page(it.pageId)), page(it.pageId)?.name)))));
+  h('span', { class: 'rb' }, h('strong', {}, nameOf(it)), h('span', { class: 'rh' }, it.ext ? (it.status === 'published' ? 'Posted' : 'Scheduled') + ' by another tool' : it.post ? `${KIND[it.type]}, ${plural(it.slides, 'picture')}` : it.hook), h('span', { class: 'rm' }, status(it.status), h('span', { class: 'row tight' }, dot(page(it.pageId)), page(it.pageId)?.name)))));

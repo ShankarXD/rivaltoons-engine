@@ -1,4 +1,5 @@
 @font-face { font-family: "Luckiest Guy"; src: url(../engine/fonts/LuckiestGuy-Regular.ttf); font-display: swap; }
+@font-face { font-family: "Lilita One"; src: url(../engine/fonts/LilitaOne-Regular.ttf); font-display: swap; }
 @font-face { font-family: "Rubik"; src: url(https://cdn.jsdelivr.net/npm/@fontsource-variable/rubik@5.2.5/files/rubik-latin-wght-normal.woff2) format("woff2"); font-weight: 300 900; font-display: swap; }
 :root { color-scheme: light; --ink: #0A1E23; --left: #FFBC2E; --right: #FF6259; --bg: #DCEAE8; --surface: #fff; --well: #EDF5F4; --text: #0A1E23; --mut: #456067; --line: #BDD1CF; --data: #00858F; --good: #126B39; --bad: #AE231B; --badbg: #FFE4E0; --link: #00626B; --focus: #00626B; --r: 14px; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) { color-scheme: dark; --bg: #0E2A30; --surface: #143A42; --well: #0F3037; --text: #F0F7F5; --mut: #A6C3C5; --line: #2A5862; --data: #2FA3AD; --good: #7DDDA2; --bad: #FFA79E; --badbg: #4A2A2C; --link: #83DAE0; --focus: #FFBC2E; } }
@@ -155,3 +156,7 @@ dialog[open] { animation: rise .22s cubic-bezier(.2, .8, .3, 1); } @keyframes ri
 @media (max-width: 1239px) and (min-width: 1000px) { .chip .cover, .chip .pip { display: none; } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }
 @media (forced-colors: active) { .bt i, .col i { background: CanvasText; forced-color-adjust: none; } }
+
+/* image posts */
+.slides { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+.slides canvas { flex: none; width: min(74vw, 300px); aspect-ratio: 4/5; border-radius: 14px; scroll-snap-align: center; background: var(--line, #0002); }

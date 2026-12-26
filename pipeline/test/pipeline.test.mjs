@@ -127,3 +127,23 @@ test('git: concurrent edits merge, media branch stays a single commit', async ()
     assert.deepEqual(files, ['one/cover.jpg', 'three/cover.jpg', 'three/full.mp4', 'two/cover.jpg', 'two/full.mp4']); assert.equal(g(bare, 'rev-list', '--count', 'media'), '1');
   } finally { Object.assign(process.env, { REEL_GIT: '', REEL_DATA: old }); delete process.env.REEL_REPO; }
 });
+
+test('Image posts: planned daily, never repeated, posted once as a swipe post', async () => {
+  const { planPosts, publishPost } = await import('../posts.mjs'); const now = Math.floor(Date.now() / DAY) * DAY;
+  seed({ posts: [] }); await planPosts({ now }); await planPosts({ now });
+  let xs = readJson('posts'); assert.ok(xs.length >= 4); assert.equal(new Set(xs.map(x => x.slotKey)).size, xs.length); assert.ok(xs.every(x => x.pageId === 'ig'));
+  assert.equal(new Date(Date.parse(xs[0].scheduledAt) + 5.75 * HOUR).toISOString().slice(11, 16), '10:40');
+  for (let d = 1; d < 90; d++) await planPosts({ now: now + d * DAY });
+  xs = readJson('posts'); assert.ok(xs.length >= 180); const seen = {}; for (const x of xs) { const t = Date.parse(x.scheduledAt); if (seen[x.key]) assert.ok(t - seen[x.key] > 60 * DAY, `${x.key} came back too early`); seen[x.key] = t; }
+  assert.ok(xs.every(x => x.slides <= 10 && x.caption.length < 2200 && !/undefined|NaN/.test(x.caption)));
+  const first = xs[0], at = Date.parse(first.scheduledAt) + 60e3; writeJson('posts', [first]);
+  m.fail.lostAnswer = true; await publishPost({ now: at }).catch(() => {}); m.fail.lostAnswer = false; await publishPost({ now: at + HOUR }); await publishPost({ now: at + 2 * HOUR });
+  const x = readJson('posts')[0]; assert.equal(x.status, 'published'); assert.match(x.permalink, /insta/); assert.equal(m.posts.length, 1);
+  const c = m.hits('POST', '/1/media'); assert.equal(c.length, x.slides + 1); assert.equal(c.at(-1).b.media_type, 'CAROUSEL'); assert.equal(c.at(-1).b.children.split(',').length, x.slides); assert.match(c[0].b.image_url, /1\.jpg$/);
+});
+test('Image posts: paused or late posts do not go out, failures stop after 3 tries', async () => {
+  const { publishPost } = await import('../posts.mjs'); const now = Date.now(), base = { id: 'p1', pageId: 'ig', key: 'quote-3', type: 'quote', caption: 'Hi', hashtags: [], slides: 1, status: 'planned', attempts: 0, scheduledAt: new Date(now - 6e4).toISOString() };
+  seed({ posts: [base], settings: { paused: true } }); assert.equal(await publishPost({ now }), null);
+  seed({ posts: [{ ...base, scheduledAt: new Date(now - 10 * HOUR).toISOString() }] }); await publishPost({ now }); assert.equal(readJson('posts')[0].status, 'skipped');
+  seed({ posts: [base] }); m.expired = true; for (let i = 0; i < 4; i++) await publishPost({ now }).catch(() => {}); const x = readJson('posts')[0]; assert.equal(x.status, 'failed'); assert.equal(x.attempts, 3); assert.ok(!x.error.includes(TOKEN));
+});

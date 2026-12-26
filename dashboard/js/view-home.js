@@ -7,7 +7,7 @@ import { itemRow, openItem, pip, demoTag, nameOf, thumb } from './parts.js';
 export function home(cleanup) {
   const all = items(), now = Date.now(), isToday = x => dayKey(x.at, tzOf(x.pageId)) === dayKey(now, tzOf(x.pageId));
   const today = all.filter(isToday), live = all.filter(x => (x.status === 'planned' || x.status === 'rendering') && Date.parse(x.at) > now - 9e5);
-  const next = live.find(x => !x.ext) || live[0], fan = [...all.filter(x => !x.ext && x.status === 'published').slice(-2), ...live.filter(x => !x.ext).slice(0, 7)];
+  const next = live.find(x => !x.ext && !x.post) || live.find(x => !x.post), fan = [...all.filter(x => !x.ext && !x.post && x.status === 'published').slice(-2), ...live.filter(x => !x.ext && !x.post).slice(0, 7)];
   const count = s => today.filter(x => x.status === s).length, paused = S.data.settings.paused;
 
   // hero

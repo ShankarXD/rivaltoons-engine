@@ -36,7 +36,7 @@ export function redact(x) {
 export const log = (...a) => console.log(a.map(x => redact(typeof x === 'object' && !(x instanceof Error) ? JSON.stringify(x) : x)).join(' '));
 
 // ---------- state ----------
-const DEFAULTS = { pages: [], settings: {}, queue: [], history: [], learn: { arms: {}, notes: [] }, monitor: {}, status: {}, previews: [] };
+const DEFAULTS = { pages: [], settings: {}, queue: [], history: [], learn: { arms: {}, notes: [] }, monitor: {}, status: {}, previews: [], posts: [] };
 export function readJson(name) {
   const f = path.join(dataDir(), `${name}.json`);
   if (!fs.existsSync(f)) return structuredClone(DEFAULTS[name] ?? {});

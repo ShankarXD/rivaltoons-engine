@@ -5,7 +5,7 @@ const NOLW=new Set(['hammock+pillowfort','snacks+bakery','cardboard+pillowfort',
 const NOWW={undersea:['kite','fan','umbrella'],space:['kite','fan','umbrella']};
 const sp=s=>s.split('|'),pr=s=>s.split(';').map(sp);
 // L: loser words, V: label pairs [loser|winner], ing/past phrases, less: lessons, q: closing lines
-const LZ={
+export const LZ={
  hammock:{th:'habits|procrastination|discipline',L:'NAP|SNOOZE|RELAX|LATER',V:'COMFORT|EFFORT;LAZY|READY;SLEEP IN|GET UP;REST NOW|REST LATER',ing:'swinging in a hammock',past:'took a nap',less:'Comfort feels great until it does not.|Rest is a reward, not a plan.|The nap was never the problem. The timing was.|Easy now is heavy later.',q:'How many times did you hit snooze today?|What is comfort costing you?|Tag your sleepiest friend.',cov:'WAKE UP!|TOO COMFY|5 MORE MINUTES',tg:'discipline habits comfortzone'},
  phone:{th:'focus|study|time',L:'SCROLL|SWIPE|DISTRACTED|ONLINE',V:'PHONE|FOCUS;LIKES|LIFE;FEED|FUTURE;SCREEN|REAL LIFE',ing:'scrolling on the phone',past:'kept scrolling',less:'The feed never ends. Your time does.|Nobody remembers what they scrolled yesterday.|Your phone will not save you.|Attention is the most expensive thing you own.',q:'What is your screen time today?|Could you put it down for one hour?|Send this to someone who is always online.',cov:'ONE MORE VIDEO|PUT IT DOWN|LOOK UP!',tg:'focus screentime productivity'},
  snacks:{th:'health|fitness|habits',L:'SNACK|OVEREAT|CRAVE|MUNCH',V:'JUNK|HEALTHY;CRAVING|CONTROL;SUGAR|STRENGTH;TOO MUCH|ENOUGH',ing:'eating everything in sight',past:'kept snacking',less:'You can not out-eat a problem.|Cravings shout. Goals whisper.|One bite is a treat. The tower was a choice.|Feed your goals first.',q:'What did you eat today? Be honest.|Cheat day or cheat week?|Tag your snack buddy.',cov:'ONE MORE BITE|SO FULL|SNACK ATTACK',tg:'health healthyhabits food'},
@@ -23,7 +23,7 @@ const LZ={
  hide:{th:'courage|planning|procrastination',L:'HIDE|PANIC|WORRY|FREEZE',V:'FEAR|COURAGE;SCARED|BRAVE;PANIC|PLAN;AVOID|FACE IT',ing:'hiding under a blanket',past:'hid under a blanket',less:'Closing your eyes does not close the problem.|Courage is being scared and moving anyway.|A blanket is not a plan.|Fear freezes. Action moves.',q:'What are you hiding from?|What scares you but you do it anyway?|Send this to an overthinker.',cov:'NOPE NOPE|TOO SCARY|CAN\'T LOOK',tg:'courage fear overthinking'},
  party:{th:'preparation|listening|consistency',L:'PARTY|DANCE|IGNORE|FUN NOW',V:'FUN NOW|FUN LATER;PARTY|PREPARE;HYPE|HABIT;IGNORE|LISTEN',ing:'dancing to loud music',past:'turned the music up',less:'Prepare first. Dance after.|The music was louder than the warning.|Fun is better when you are safe.|Every party ends. Then what?',q:'Party first or work first?|Whose advice do you wish you had taken?|Tag the friend who is always out.',cov:'LAST DANCE|TURN IT UP|PARTY OVER',tg:'preparation priorities discipline'}
 };
-const WK={
+export const WK={
  dome:{W:'PROTECT|PREPARE|BUILD|SHIELD UP',past:'built a glass dome',a:'a dome',line:'Panel by panel, he stayed safe.'},
  bunker:{W:'BUILD|STACK|PREPARE|BRICKS',past:'laid brick after brick',a:'a brick bunker',line:'Brick by brick beats wish by wish.'},
  rocket:{W:'LAUNCH|BUILD|FLY|AIM HIGH',past:'built a rocket',a:'a rocket',line:'He did the work, then he took off.'},
@@ -40,7 +40,7 @@ const WK={
  tower:{W:'CLIMB|RISE|BUILD UP|LEVEL UP',past:'built a tower',a:'a tower',line:'Go higher and the flood becomes a view.'},
  bridge:{W:'CROSS IT|BUILD|CONNECT|STEP UP',past:'built a bridge',a:'a bridge',line:'Build the bridge before you need to cross.'}
 };
-const TH={meteor:'meteor',snowball:'snowball',boulder:'boulder',clock:'giant clock',donut:'giant donut',trash:'trash ball',sandstorm:'sandstorm',lava:'lava',goo:'goo wave',milk:'milk wave',tsunami:'wave',slime:'slime monster',chicken:'giant chicken',robot:'giant robot',ufo:'UFO',tornado:'tornado',piano:'piano',safe:'giant safe'};
+export const TH={meteor:'meteor',snowball:'snowball',boulder:'boulder',clock:'giant clock',donut:'giant donut',trash:'trash ball',sandstorm:'sandstorm',lava:'lava',goo:'goo wave',milk:'milk wave',tsunami:'wave',slime:'slime monster',chicken:'giant chicken',robot:'giant robot',ufo:'UFO',tornado:'tornado',piano:'piano',safe:'giant safe'};
 const cap=s=>s[0].toUpperCase()+s.slice(1);
 const HOOKS=[
  (l,w,t)=>`One ${l.past}. One ${w.past}.`,(l,w,t)=>`The ${t} did not wait.`,(l,w,t)=>`He saw the ${t} and ${l.past}.`,(l,w,t)=>`Same ${t}. Two very different plans.`,

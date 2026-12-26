@@ -1,7 +1,7 @@
 // Example data, made fresh around today's date. Shown only when GitHub is not connected.
 import { dayKey, addDays, zonedToISO, title } from './util.js';
 export const DEFAULTS = {
-  pages: [], queue: [], history: [], learn: { arms: {}, notes: [] }, monitor: {}, previews: [], status: {},
+  pages: [], queue: [], history: [], learn: { arms: {}, notes: [] }, monitor: {}, previews: [], posts: [], status: {},
   settings: { paused: false, planDaysAhead: 2, musicMoods: ['phonk', 'drift phonk', 'epic intense', 'dark trap', 'hard techno'], songMode: 'auto', aiKeySecret: 'GEMINI_API_KEY', exploreRate: 0.25, minHoursBeforeScoring: 20 },
 };
 export const SLOTS = ['06:30', '09:00', '11:30', '13:30', '16:00', '18:30', '20:30', '22:15'];

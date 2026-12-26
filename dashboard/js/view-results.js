@@ -6,7 +6,7 @@ import { demoTag, openItem, thumb, nameOf, secs } from './parts.js';
 let days = 7, metric = 'views';
 const M = [['views', 'Views'], ['avgWatch', 'Average watch'], ['shares', 'Shares'], ['saves', 'Saves']];
 export function results(cleanup, redraw) {
-  const since = Date.now() - days * 864e5, all = items().filter(x => x.metrics && x.status === 'published' && Date.parse(x.at) > since), own = all.filter(x => !x.ext);
+  const since = Date.now() - days * 864e5, all = items().filter(x => x.metrics && x.status === 'published' && Date.parse(x.at) > since), own = all.filter(x => !x.ext && !x.post);
   const fmt = metric === 'avgWatch' ? secs : num, name = M.find(m => m[0] === metric)[1].toLowerCase(), v = x => x.metrics[metric];
   const sum = k => { const a = all.map(x => x.metrics[k]).filter(n => n != null); return a.length ? a.reduce((p, n) => p + n, 0) : null; };
   const wv = all.filter(x => x.metrics.avgWatch != null), avg = wv.length ? wv.reduce((p, x) => p + x.metrics.avgWatch, 0) / wv.length : null;

@@ -41,6 +41,7 @@ export async function save(name, change, message, done) {
   emit();
 }
 export const editItem = (id, patch, msg, done) => save('queue', q => { const i = q.find(x => x.id === id); if (!i) throw new Error('This reel is no longer in the schedule. Refresh the page.'); Object.assign(i, typeof patch === 'function' ? patch(i) : patch); return q; }, msg, done);
+export const editPost = (id, patch, msg, done) => save('posts', q => { const i = q.find(x => x.id === id); if (!i) throw new Error('This post is no longer in the schedule. Refresh the page.'); Object.assign(i, patch); return q; }, msg, done);
 export async function run(file, inputs, done) {
   if (S.mode !== 'live') return toast('Nothing was started. Connect GitHub in Settings first.');
   await dispatch(file, inputs); toast(done); setTimeout(() => loadRuns().then(emit), 4000);
@@ -54,6 +55,7 @@ export function items(pid = S.page) {
   for (const x of S.data.history) m.set(x.id, { ...x, status: x.status || 'published' });
   for (const x of S.data.queue) m.set(x.id, { ...m.get(x.id), ...x, metrics: m.get(x.id)?.metrics });
   const out = [...m.values()].map(x => ({ ...x, at: x.publishedAt || x.scheduledAt }));
+  for (const x of S.data.posts) out.push({ ...x, post: true, at: x.publishedAt || x.scheduledAt });
   for (const [k, v] of Object.entries(S.data.monitor)) if (page(k)) {
     const mine = new Set(out.map(x => x.mediaId).filter(Boolean));
     for (const e of asList(v?.scheduled)) if (!mine.has(e.id)) out.push({ id: k + ':' + e.id, pageId: k, ext: true, status: 'planned', at: e.at, message: e.message, thumb: e.thumb });

@@ -22,6 +22,16 @@ export const story = id => engine.stories.find(s => s.id === id) || engine.byId?
 export const storyName = id => { const l = story(id)?.labels; return l ? l.map(x => title(x.toLowerCase())).join(' vs ') : title(id); };
 export const themes = () => [...new Set(engine.stories.map(s => s.theme).filter(Boolean))];
 
+/* ---- image posts: every slide is drawn here with the same code that makes the real pictures ---- */
+let cardsMod;
+export async function postSlides(key, only) {
+  cardsMod ||= import('../../engine/cards.js'); const { post, W, H } = await cardsMod, p = post(key); if (!p) return [];
+  await Promise.all(['60px "Lilita One"', '60px "Luckiest Guy"'].map(f => document.fonts.load(f))).catch(() => {});
+  const out = [];
+  for (const f of p.slides.slice(0, only || 99)) { const big = Object.assign(document.createElement('canvas'), { width: W, height: H }); f(big.getContext('2d')); const k = Object.assign(document.createElement('canvas'), { width: 540, height: 675 }), c = k.getContext('2d'); c.imageSmoothingQuality = 'high'; c.drawImage(big, 0, 0, 540, 675); out.push(k); await new Promise(r => setTimeout(r)); }
+  return out;
+}
+
 /* ---- covers ---- */
 const cache = new Map(); let chain = Promise.resolve();
 const spec = it => { const s = story(it.storyId || it.id); return { storyId: it.storyId || it.id, cast: it.cast && !Array.isArray(it.cast.left) ? it.cast : { left: s?.cast?.left?.[0], right: s?.cast?.right?.[0] }, labels: it.labels || s?.labels || ['LEFT', 'RIGHT'], seed: it.seed || 1 }; };
