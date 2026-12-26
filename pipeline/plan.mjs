@@ -31,8 +31,8 @@ const unbait = t => t.split('\n').filter(l => !BAIT.test(l)).join('\n').replace(
 const pick = (a, r) => a[Math.floor(r() * a.length)];
 const shuffle = (a, r) => a.map(x => [r(), x]).sort((p, q) => p[0] - q[0]).map(x => x[1]);
 export function cleanTags(tags, r = Math.random) {
-  const ok = [...new Set((tags || []).map(t => String(t).replace(/^#+/, '').toLowerCase()).filter(t => /^[\p{L}\p{N}_]{2,30}$/u.test(t)))].slice(0, 8);
-  for (const t of shuffle(TAGS, r)) { if (ok.length >= 6) break; if (!ok.includes(t)) ok.push(t); }
+  const ok = [...new Set((tags || []).map(t => String(t).replace(/^#+/, '').toLowerCase()).filter(t => /^[\p{L}\p{N}_]{2,30}$/u.test(t)))].slice(0, 5);
+  for (const t of shuffle(TAGS, r)) { if (ok.length >= 5) break; if (!ok.includes(t)) ok.push(t); }
   return ok;
 }
 
@@ -151,7 +151,7 @@ export function validAi(x) {
   const hook = s(x.hook, 8, 90), caption = s(x.caption, 20, 500);
   if (!hook || !caption || /#\w/.test(hook + caption) || /\n/.test(hook) || !Array.isArray(x.hashtags)) return null;
   const tags = [...new Set(x.hashtags.map(t => String(t).replace(/^#/, '').toLowerCase()))];
-  return tags.length >= 5 && tags.length <= 8 && tags.every(t => /^[a-z0-9_]{2,30}$/.test(t)) ? { hook, caption, hashtags: tags } : null;
+  return tags.length >= 3 && tags.length <= 5 && tags.every(t => /^[a-z0-9_]{2,30}$/.test(t)) ? { hook, caption, hashtags: tags } : null;
 }
 /** Optional fresher wording. Any problem leaves the built-in text in place. */
 export async function aiPolish(items, settings, used = new Set()) {
@@ -162,7 +162,7 @@ export async function aiPolish(items, settings, used = new Set()) {
     const batch = items.slice(i, i + 8);
     try {
       const ask = `Write Instagram Reel text for short cartoon stories where two animals make opposite choices. Return a JSON array with exactly ${batch.length} objects in the same order: {"hook","caption","hashtags"}.
-hook: one line, 8-90 characters, tense and specific, true to the story. caption: 20-400 characters, 1-3 short plain sentences after the hook, ending in one real question or a reason to save it. hashtags: 6-8 relevant lowercase words without #.
+hook: one line, 8-90 characters, tense and specific, true to the story. caption: 20-400 characters, 1-3 short plain sentences after the hook, ending in one real question or a reason to save it. hashtags: 4-5 relevant lowercase words without #.
 Do not ask for likes, shares, tags or follows, do not use links, @names, or hashtags inside the text. Do not reveal the ending.
 Stories: ${JSON.stringify(batch.map(b => ({ theme: b.theme, animals: [nice(b.cast.left), nice(b.cast.right)], choices: b.labels, currentHook: b.hook })))}`;
       const res = await fetch(`${process.env.GEMINI_BASE || 'https://generativelanguage.googleapis.com'}/v1beta/models/${settings.aiModel}:generateContent`, {

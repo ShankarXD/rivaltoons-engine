@@ -96,11 +96,11 @@ export function openItem(it) {
       if (val.cast.left === val.cast.right) throw new Error('Choose two different characters.');
       const changed = JSON.stringify([val.cast.left, val.cast.right, val.labels]) !== JSON.stringify([it.cast?.left, it.cast?.right, it.labels]);
       if (S.mode === 'live' && changed && isRepeat({ ...it, cast: val.cast, labels: val.labels })) throw new Error(REPEAT);
-      return { caption: cap.value.trim(), hashtags: parseTags(tags.value).slice(0, 30), scheduledAt: iso, cast: val.cast, labels: val.labels.map(l => l.trim()), seed: val.seed, hook: val.hook, coverText: val.coverText, ...(it.status === 'failed' && { status: 'planned', attempts: 0, error: null }) };
+      return { caption: cap.value.trim(), hashtags: parseTags(tags.value).slice(0, 5), scheduledAt: iso, cast: val.cast, labels: val.labels.map(l => l.trim()), seed: val.seed, hook: val.hook, coverText: val.coverText, ...(it.status === 'failed' && { status: 'planned', attempts: 0, error: null }) };
     };
     const reshuffle = () => { if (!st) return; let L = draft(st, page(it.pageId)); for (let i = 0; i < 25 && isRepeat({ ...it, cast: L.cast, labels: L.labels }); i++) L = draft(st, page(it.pageId)); val = { ...val, cast: L.cast, seed: L.seed, hook: L.hook, coverText: L.coverText, labels: L.labels }; cap.value = L.caption; hook.textContent = L.hook; cast(); refresh(); };
     add(form, head, hook, castSlot,
-      field('Caption', cap), field('Hashtags', tags, '3 to 8 good ones are enough.'),
+      field('Caption', cap), field('Hashtags', tags, 'Instagram works best with up to 5. Only the first 5 are used.'),
       field('Post time', at, `Time in ${tz.split('/').pop().replace(/_/g, ' ')}.`),
       h('p', { class: 'songline' }, icon('song'), it.song ? `${it.song.title}, ${it.song.artist}` : 'The song is chosen when the reel is made.'),
       it.why && h('p', { class: 'hint' }, 'Why this reel: ' + it.why),

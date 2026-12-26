@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { graph, rupload, ruploadBase, GRAPH_VERSION, isIgLogin, sampleArm, sleep, log, redact } from './lib.mjs';
 
-export const fullCaption = i => `${i.caption}\n\n${(i.hashtags || []).map(t => `#${String(t).replace(/^#/, '')}`).join(' ')}`.trim().slice(0, 2200);
+export const fullCaption = i => `${i.caption}\n\n${(i.hashtags || []).slice(0, 5).map(t => `#${String(t).replace(/^#/, '')}`).join(' ')}`.trim().slice(0, 2200);
 
 /** How hard a song hits in its first seconds, 0..1. Instagram always plays a song from its start, so a slow intro is a bad pick. */
 export async function openingPower(url, seconds = 12) {
