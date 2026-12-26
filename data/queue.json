@@ -359,15 +359,16 @@
   "song": null,
   "scheduledAt": "2026-12-26T18:05:00.000Z",
   "slotKey": "2026-12-26T23:50",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"health\".",
-  "sig": "f20814ca1f7a"
+  "sig": "f20814ca1f7a",
+  "lockedAt": "2026-12-26T18:14:25.817Z"
  },
  {
   "id": "paysoff1-20261227-0645-aqe",
