@@ -254,5 +254,52 @@
    "kbps": 1312,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261226-2030-wtm",
+  "pageId": "paysoff1",
+  "storyId": "long-junkfood-vs-fit",
+  "theme": "fitness",
+  "seed": 570722201,
+  "cast": {
+   "left": "wolf",
+   "right": "fox"
+  },
+  "labels": [
+   "TRAIN",
+   "CRAVE"
+  ],
+  "hook": "He ate the first one. Then came the last.",
+  "caption": "He ate the first one. Then came the last.\n\nYou control the snack or it rolls over you.\n\nWhat was the exact moment it went wrong?",
+  "hashtags": [
+   "fitness",
+   "diet",
+   "sugar",
+   "gym",
+   "motivation"
+  ],
+  "coverText": "DONUT REVENGE",
+  "coverT": 24.92,
+  "dur": 37.49,
+  "style": "phonk",
+  "musicMood": "techno",
+  "song": {
+   "id": "523966117385305",
+   "title": "Big Leagues (Instrumental)",
+   "artist": "Mike Floss"
+  },
+  "scheduledAt": "2026-12-26T14:45:00.000Z",
+  "slotKey": "2026-12-26T20:30",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhantGhqQ_4/",
+  "mediaId": "18355352296285953",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-26/paysoff1-20261226-2030-wtm/cover.jpg",
+  "publishedAt": "2026-12-26T14:58:48.257Z",
+  "why": "Not enough results yet, so this is a fair test of \"fitness\".",
+  "sig": "973a27a771a8",
+  "creationId": "17906878806394268",
+  "metrics": null
  }
 ]
