@@ -267,15 +267,16 @@
   "song": null,
   "scheduledAt": "2026-12-26T14:45:00.000Z",
   "slotKey": "2026-12-26T20:30",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"fitness\".",
-  "sig": "973a27a771a8"
+  "sig": "973a27a771a8",
+  "lockedAt": "2026-12-26T14:55:44.551Z"
  },
  {
   "id": "paysoff1-20261226-2230-oli",
