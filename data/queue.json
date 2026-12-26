@@ -313,15 +313,16 @@
   "song": null,
   "scheduledAt": "2026-12-26T16:45:00.000Z",
   "slotKey": "2026-12-26T22:30",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"responsibility\".",
-  "sig": "3968dbfb0e66"
+  "sig": "3968dbfb0e66",
+  "lockedAt": "2026-12-26T16:58:15.587Z"
  },
  {
   "id": "paysoff1-20261226-2350-cp0",
