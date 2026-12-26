@@ -310,7 +310,11 @@
   "dur": 38.8,
   "style": "trap",
   "musicMood": "workout",
-  "song": null,
+  "song": {
+   "id": "2797624833755821",
+   "title": "Shake It (feat. Drumboi)",
+   "artist": "Tony Dark Eyes"
+  },
   "scheduledAt": "2026-12-26T16:45:00.000Z",
   "slotKey": "2026-12-26T22:30",
   "status": "rendering",
@@ -318,11 +322,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-26/paysoff1-20261226-2230-oli/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"responsibility\".",
   "sig": "3968dbfb0e66",
-  "lockedAt": "2026-12-26T16:58:15.587Z"
+  "lockedAt": "2026-12-26T16:58:15.587Z",
+  "creationId": "17906910930394268"
  },
  {
   "id": "paysoff1-20261226-2350-cp0",
