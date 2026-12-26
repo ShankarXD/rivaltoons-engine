@@ -200,5 +200,52 @@
    "kbps": 1448,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261226-1800-2sh",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-village-meteor-rocket-binoculars",
+  "theme": "comparison",
+  "seed": 226012899,
+  "cast": {
+   "left": "tiger",
+   "right": "raccoon"
+  },
+  "labels": [
+   "BUILD",
+   "COMPARE"
+  ],
+  "hook": "He laughed. Then the meteor got bigger.",
+  "caption": "He laughed. Then the meteor got bigger.\n\nHe did the work, then he took off.\n\nHe did the work, then he took off.\n\nWho do you compare yourself to?\n\nWhich side would you pick, BUILD or COMPARE?",
+  "hashtags": [
+   "comparison",
+   "confidence",
+   "selfgrowth",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "COPY CAT",
+  "coverT": 24.72,
+  "dur": 38.89,
+  "style": "phonk",
+  "musicMood": "phonk",
+  "song": {
+   "id": "1582849070288093",
+   "title": "Hypercurrent",
+   "artist": "Fellow Travelers"
+  },
+  "scheduledAt": "2026-12-26T12:15:00.000Z",
+  "slotKey": "2026-12-26T18:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhaWK8WIQyT/",
+  "mediaId": "18122559682825244",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-26/paysoff1-20261226-1800-2sh/cover.jpg",
+  "publishedAt": "2026-12-26T12:25:33.989Z",
+  "why": "Not enough results yet, so this is a fair test of \"comparison\".",
+  "sig": "bc65cb8944f4",
+  "creationId": "17906848569394268",
+  "metrics": null
  }
 ]
