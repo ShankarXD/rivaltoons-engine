@@ -701,5 +701,333 @@
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"discipline\".",
   "sig": "cebed53f3528"
+ },
+ {
+  "id": "paysoff1-20261228-0645-3cz",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-space-boulder-beanstalk-phone",
+  "theme": "study",
+  "seed": 2120327716,
+  "cast": {
+   "left": "cat",
+   "right": "wolf"
+  },
+  "labels": [
+   "ONLINE",
+   "PLANT"
+  ],
+  "hook": "The boulder did not wait.",
+  "caption": "The boulder did not wait.\n\nHe had time. He spent it scrolling on the phone.\n\nWater it daily and one day it carries you.\n\nWould you risk it like the wolf did?",
+  "hashtags": [
+   "focus",
+   "screentime",
+   "productivity",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "ONE MORE VIDEO",
+  "coverT": 24.91,
+  "dur": 39.08,
+  "style": "epic",
+  "musicMood": "bass drop",
+  "song": null,
+  "scheduledAt": "2026-12-28T01:00:00.000Z",
+  "slotKey": "2026-12-28T06:45",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Trying something less tested: \"study\" with cat vs wolf.",
+  "sig": "bd6cceee168b"
+ },
+ {
+  "id": "paysoff1-20261228-0915-x5z",
+  "pageId": "paysoff1",
+  "storyId": "long-spend-vs-save",
+  "theme": "money",
+  "seed": 1614193627,
+  "cast": {
+   "left": "sloth",
+   "right": "beaver"
+  },
+  "labels": [
+   "SPEND",
+   "SAVE"
+  ],
+  "hook": "The rope was the warning.",
+  "caption": "The rope was the warning.\n\nHe had money for everything... except a plan. 💸\n\nAre you a spender or a saver?\n\nWhich side would you pick, SPEND or SAVE?",
+  "hashtags": [
+   "money",
+   "saving",
+   "finance",
+   "personalfinance",
+   "motivation"
+  ],
+  "coverText": "PAYDAY PANIC",
+  "coverT": 24.76,
+  "dur": 38.93,
+  "style": "phonk",
+  "musicMood": "workout",
+  "song": null,
+  "scheduledAt": "2026-12-28T03:30:00.000Z",
+  "slotKey": "2026-12-28T09:15",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Trying something less tested: \"money\" with sloth vs beaver.",
+  "sig": "bee60fb05d0a"
+ },
+ {
+  "id": "paysoff1-20261228-1200-jta",
+  "pageId": "paysoff1",
+  "storyId": "long-hoard-vs-share",
+  "theme": "kindness",
+  "seed": 1512915563,
+  "cast": {
+   "left": "fox",
+   "right": "rabbit"
+  },
+  "labels": [
+   "HOARD",
+   "SHARE"
+  ],
+  "hook": "He kept it all. Bad idea.",
+  "caption": "He kept it all. Bad idea.\n\nOne hugged his gold. One baked a cake. 🎂\n\nWho was really richer?\n\nWhat was the exact moment it went wrong?",
+  "hashtags": [
+   "kindness",
+   "sharing",
+   "giving",
+   "lifelessons",
+   "motivation"
+  ],
+  "coverText": "WHO GETS KICKED?",
+  "coverT": 25.07,
+  "dur": 37.64,
+  "style": "drift",
+  "musicMood": "intense phonk",
+  "song": null,
+  "scheduledAt": "2026-12-28T06:15:00.000Z",
+  "slotKey": "2026-12-28T12:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"kindness\".",
+  "sig": "1a5ed1221a8a"
+ },
+ {
+  "id": "paysoff1-20261228-1500-h7t",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-kitchen-robot-rocket-hammock",
+  "theme": "discipline",
+  "seed": 2013126597,
+  "cast": {
+   "left": "raccoon",
+   "right": "frog"
+  },
+  "labels": [
+   "AIM HIGH",
+   "RELAX"
+  ],
+  "hook": "Pick a side before the giant robot does.",
+  "caption": "Pick a side before the giant robot does.\n\nEasy now is heavy later.\n\nThe nap was never the problem. The timing was.\n\nWhat is comfort costing you?\n\nWho played this smarter, the raccoon or the frog?",
+  "hashtags": [
+   "discipline",
+   "habits",
+   "comfortzone",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "TOO COMFY",
+  "coverT": 24.77,
+  "dur": 38.94,
+  "style": "chase",
+  "musicMood": "workout",
+  "song": null,
+  "scheduledAt": "2026-12-28T09:15:00.000Z",
+  "slotKey": "2026-12-28T15:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Trying something less tested: \"discipline\" with raccoon vs frog.",
+  "sig": "7563b75c7744"
+ },
+ {
+  "id": "paysoff1-20261228-1800-3r3",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-undersea-trash-trampoline-hide",
+  "theme": "courage",
+  "seed": 1028058156,
+  "cast": {
+   "left": "pig",
+   "right": "beaver"
+  },
+  "labels": [
+   "FREEZE",
+   "SPRING UP"
+  ],
+  "hook": "Nobody clapped when he built a trampoline.",
+  "caption": "Nobody clapped when he built a trampoline.\n\nHe had time. He spent it hiding under a blanket.\n\nClosing your eyes does not close the problem.\n\nWhat are you hiding from?\n\nBe honest: FREEZE or SPRING UP?",
+  "hashtags": [
+   "courage",
+   "fear",
+   "overthinking",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "CAN'T LOOK",
+  "coverT": 24.61,
+  "dur": 38.78,
+  "style": "chase",
+  "musicMood": "drift",
+  "song": null,
+  "scheduledAt": "2026-12-28T12:15:00.000Z",
+  "slotKey": "2026-12-28T18:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Trying something less tested: \"courage\" with pig vs beaver.",
+  "sig": "68b3e39f5441"
+ },
+ {
+  "id": "paysoff1-20261228-2030-s0v",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-snow-piano-drill-party",
+  "theme": "consistency",
+  "seed": 1690664358,
+  "cast": {
+   "left": "lion",
+   "right": "sloth"
+  },
+  "labels": [
+   "DIG DEEP",
+   "DANCE"
+  ],
+  "hook": "He built a drill and went deep while everyone laughed.",
+  "caption": "He built a drill and went deep while everyone laughed.\n\nHe built a drill and went deep while everyone laughed.\n\nThe music was louder than the warning.\n\nParty first or work first?\n\nDid you see that ending coming?",
+  "hashtags": [
+   "preparation",
+   "priorities",
+   "discipline",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "TURN IT UP",
+  "coverT": 24.7,
+  "dur": 38.87,
+  "style": "trap",
+  "musicMood": "workout",
+  "song": null,
+  "scheduledAt": "2026-12-28T14:45:00.000Z",
+  "slotKey": "2026-12-28T20:30",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"consistency\".",
+  "sig": "ae540321066b"
+ },
+ {
+  "id": "paysoff1-20261228-2230-ah9",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-highway-meteor-drill-game",
+  "theme": "fitness",
+  "seed": 65823037,
+  "cast": {
+   "left": "frog",
+   "right": "raccoon"
+  },
+  "labels": [
+   "WASTE TIME",
+   "DIG DEEP"
+  ],
+  "hook": "Who survives the meteor?",
+  "caption": "Who survives the meteor?\n\nPick a side before the meteor does.\n\nGo deep and the noise passes over you.\n\nBe honest: WASTE TIME or DIG DEEP?",
+  "hashtags": [
+   "time",
+   "gaming",
+   "goals",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "ONE MORE LEVEL",
+  "coverT": 24.65,
+  "dur": 38.82,
+  "style": "epic",
+  "musicMood": "gym",
+  "song": null,
+  "scheduledAt": "2026-12-28T16:45:00.000Z",
+  "slotKey": "2026-12-28T22:30",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"fitness\".",
+  "sig": "ce72dbc78a40"
+ },
+ {
+  "id": "paysoff1-20261228-2350-z36",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-castle-ufo-drill-blame",
+  "theme": "responsibility",
+  "seed": 6186116,
+  "cast": {
+   "left": "pig",
+   "right": "lion"
+  },
+  "labels": [
+   "POINT",
+   "WORK"
+  ],
+  "hook": "Don't blink when the UFO lands.",
+  "caption": "Don't blink when the UFO lands.\n\nThe UFO picks a loser in 3, 2, 1...\n\nGo deep and the noise passes over you.\n\nWhat excuse are you dropping this year?\n\nSave it and look at it before your next big decision.",
+  "hashtags": [
+   "responsibility",
+   "noexcuses",
+   "growth",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "NOT MY FAULT",
+  "coverT": 24.74,
+  "dur": 38.91,
+  "style": "chase",
+  "musicMood": "trap",
+  "song": null,
+  "scheduledAt": "2026-12-28T18:05:00.000Z",
+  "slotKey": "2026-12-28T23:50",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"responsibility\".",
+  "sig": "07b8a1220db4"
  }
 ]
