@@ -1,7 +1,7 @@
 // Post what is due. Usage: node pipeline/publish.mjs [--due]   (REEL_ITEM=<queue id> posts that item now)
 import fs from 'node:fs';
 import path from 'node:path';
-import { commitState, readJson, getSettings, tokenFor, log, redact, isMain, ROOT, HOUR } from './lib.mjs';
+import { sleep, commitState, readJson, getSettings, tokenFor, log, redact, isMain, ROOT, HOUR } from './lib.mjs';
 import { render, pushMedia } from './media.mjs';
 import { servedQuality, pickSong, igContainer, igPublish, igDetails, igState, fbUpload, fbFinish, fbState, fbDetails } from './meta.mjs';
 
