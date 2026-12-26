@@ -129,15 +129,16 @@
   "song": null,
   "scheduledAt": "2026-12-26T06:15:00.000Z",
   "slotKey": "2026-12-26T12:00",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"learning\".",
-  "sig": "42a3fc051361"
+  "sig": "42a3fc051361",
+  "lockedAt": "2026-12-26T06:15:54.865Z"
  },
  {
   "id": "paysoff1-20261226-1500-862",
