@@ -77,7 +77,11 @@
   "dur": 34.59,
   "style": "trap",
   "musicMood": "fight",
-  "song": null,
+  "song": {
+   "id": "710139809801795",
+   "title": "Return Of Slim (feat. Defiant Kings iZZ)",
+   "artist": "Jumbo"
+  },
   "scheduledAt": "2026-12-26T03:30:00.000Z",
   "slotKey": "2026-12-26T09:15",
   "status": "rendering",
@@ -85,11 +89,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-26/paysoff1-20261226-0915-iua/cover.jpg",
   "publishedAt": null,
   "why": "Trying something less tested: \"saving\" with dog vs frog.",
   "sig": "0b7ef657cc37",
-  "lockedAt": "2026-12-26T03:43:31.928Z"
+  "lockedAt": "2026-12-26T03:43:31.928Z",
+  "creationId": "17906760033394268"
  },
  {
   "id": "paysoff1-20261226-1200-6xt",
