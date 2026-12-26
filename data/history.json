@@ -300,6 +300,13 @@
   "why": "Not enough results yet, so this is a fair test of \"fitness\".",
   "sig": "973a27a771a8",
   "creationId": "17906878806394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 1196,
+   "codec": "h264"
+  }
  }
 ]
