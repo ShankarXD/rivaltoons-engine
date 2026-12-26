@@ -308,5 +308,52 @@
    "kbps": 1196,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261226-2230-oli",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-desk-slime-rocket-blame",
+  "theme": "responsibility",
+  "seed": 345888755,
+  "cast": {
+   "left": "lion",
+   "right": "dog"
+  },
+  "labels": [
+   "FIX",
+   "FAULT"
+  ],
+  "hook": "He had time. He spent it blaming everyone else.",
+  "caption": "He had time. He spent it blaming everyone else.\n\nBeing right did not make him ready.\n\nHe did the work, then he took off.\n\nWho played this smarter, the lion or the dog?",
+  "hashtags": [
+   "responsibility",
+   "noexcuses",
+   "growth",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "EXCUSE NO 9",
+  "coverT": 24.63,
+  "dur": 38.8,
+  "style": "trap",
+  "musicMood": "workout",
+  "song": {
+   "id": "2797624833755821",
+   "title": "Shake It (feat. Drumboi)",
+   "artist": "Tony Dark Eyes"
+  },
+  "scheduledAt": "2026-12-26T16:45:00.000Z",
+  "slotKey": "2026-12-26T22:30",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/Dha1xzNhthj/",
+  "mediaId": "18084513056416531",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-26/paysoff1-20261226-2230-oli/cover.jpg",
+  "publishedAt": "2026-12-26T17:01:47.211Z",
+  "why": "Not enough results yet, so this is a fair test of \"responsibility\".",
+  "sig": "3968dbfb0e66",
+  "creationId": "17906910930394268",
+  "metrics": null
  }
 ]
