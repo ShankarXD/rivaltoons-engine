@@ -5,6 +5,11 @@
    "at": "2026-12-25T18:46:19.335Z",
    "text": "@paysoff1: only 0 reels measured so far. Choices stay random until 5 are measured.",
    "key": "few:paysoff1:0"
+  },
+  {
+   "at": "2026-12-26T18:14:02.017Z",
+   "text": "@paysoff1: only 1 reel measured so far. Choices stay random until 5 are measured.",
+   "key": "few:paysoff1:1"
   }
  ]
 }

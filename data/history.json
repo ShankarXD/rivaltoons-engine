@@ -45,7 +45,27 @@
   "publishedAt": "2026-12-25T18:34:00.976Z",
   "why": "Your approved sample, posted first.",
   "creationId": "17906688351394268",
-  "metrics": null
+  "metrics": {
+   "views": 154,
+   "reach": 107,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 8.69,
+   "at": "2026-12-26T18:14:02.017Z",
+   "score": null
+  },
+  "snap": {
+   "views": 154,
+   "reach": 107,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 8.69,
+   "ageHours": 24
+  }
  },
  {
   "id": "paysoff1-20261226-0915-iua",
