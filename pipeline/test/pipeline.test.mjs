@@ -32,7 +32,7 @@ test('Instagram: posts with a song, cover and permalink', async () => {
 test('Instagram: falls back to the full mix when the song is refused', async () => {
   m.fail.song = true; seed({ queue: [item()] }); await runPublish();
   assert.equal(q('a1').status, 'published'); assert.equal(q('a1').song, null);
-  assert.match(m.hits('POST', '/1/media').at(-1).b.video_url, /full\.mp4$/); assert.equal(m.posts.length, 1);
+  const last = m.hits('POST', '/1/media').at(-1).b; assert.equal(last.upload_type, 'resumable'); assert.equal(last.audio_configuration, undefined); assert.equal(m.posts.length, 1);
 });
 test('Instagram: uses direct upload when Meta cannot fetch the address, keeping the song', async () => {
   m.fail.url = true; seed({ queue: [item()] }); await runPublish();

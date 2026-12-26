@@ -45,6 +45,7 @@ jobs:
         if: steps.check.outputs.due == 'true'
         run: node pipeline/publish.mjs
         env:
+          MEDIA_TOKEN: ${{ github.token }}
           TOKEN_PAGE_1: ${{ secrets.TOKEN_PAGE_1 }}
           TOKEN_PAGE_2: ${{ secrets.TOKEN_PAGE_2 }}
           TOKEN_PAGE_3: ${{ secrets.TOKEN_PAGE_3 }}

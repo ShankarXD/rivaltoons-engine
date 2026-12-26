@@ -196,4 +196,4 @@ export function hookKind(h) {
 }
 
 /** Child processes never receive the page tokens. */
-export function cleanEnv() { const e = { ...process.env }; for (const k of Object.keys(e)) if (/^(ALL_SECRETS|TOKEN_PAGE_\d+|GEMINI_API_KEY|GITHUB_TOKEN|GH_TOKEN)$/.test(k)) delete e[k]; return e; }
+export function cleanEnv() { const e = { ...process.env }; for (const k of Object.keys(e)) if (/^(ALL_SECRETS|TOKEN_PAGE_\d+|GEMINI_API_KEY|GITHUB_TOKEN|GH_TOKEN|MEDIA_TOKEN)$/.test(k)) delete e[k]; return e; }

@@ -73,8 +73,8 @@ export async function igContainer({ token, igId, item, files, urls, song }) {
   const audio = song && { audio_id: song.id, audio_volume: 100, video_volume: 45 };
   const cover = urls['cover.jpg'], errors = [];
   const tries = [
-    song && { song, video_url: urls['sfx.mp4'] }, song && { song, file: files.sfx },
-    { video_url: urls['full.mp4'] }, { file: files.full }, { file: files.full, noCover: true },
+    song && urls['sfx.mp4'] && { song, video_url: urls['sfx.mp4'] }, song && { song, file: files.sfx },
+    urls['full.mp4'] && { video_url: urls['full.mp4'] }, { file: files.full }, { file: files.full, noCover: true },
   ].filter(Boolean);
   for (const t of tries) {
     try {
@@ -146,4 +146,13 @@ export async function fbFinish({ token, pageId, item, videoId, cover }) {
 export async function fbDetails(token, videoId) {
   let l = null; try { l = (await graph(token, 'GET', videoId, { fields: 'permalink_url' })).permalink_url || null; } catch { /* optional */ }
   return { mediaId: videoId, permalink: l?.startsWith('/') ? `https://www.facebook.com${l}` : l || `https://www.facebook.com/reel/${videoId}` };
+}
+
+/** Size, frame rate and bitrate of the video Instagram delivers for a published reel. */
+export async function servedQuality(token, mediaId) {
+  const m = await graph(token, 'GET', mediaId, { fields: 'media_url' }); if (!m.media_url) return null;
+  const o = spawnSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,avg_frame_rate,bit_rate,codec_name', '-of', 'json', m.media_url], { timeout: 60000 });
+  const s = JSON.parse(o.stdout || '{}').streams?.[0]; if (!s) return null;
+  const [a, b] = s.avg_frame_rate.split('/').map(Number);
+  return { width: s.width, height: s.height, fps: +(a / b).toFixed(1), kbps: Math.round((s.bit_rate || 0) / 1000), codec: s.codec_name };
 }

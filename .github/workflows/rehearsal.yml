@@ -18,4 +18,5 @@ jobs:
       - run: bash pipeline/setup.sh
       - run: node pipeline/dryrun.mjs
         env:
+          MEDIA_TOKEN: ${{ github.token }}
           TOKEN_PAGE_1: ${{ secrets.TOKEN_PAGE_1 }}

@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { commitState, readJson, getSettings, tokenFor, log, redact, isMain, ROOT, HOUR } from './lib.mjs';
 import { render, pushMedia } from './media.mjs';
-import { pickSong, igContainer, igPublish, igDetails, igState, fbUpload, fbFinish, fbState, fbDetails } from './meta.mjs';
+import { servedQuality, pickSong, igContainer, igPublish, igDetails, igState, fbUpload, fbFinish, fbState, fbDetails } from './meta.mjs';
 
 const WINDOW = 6 * HOUR, STALE = 75 * 60e3, MAX_ATTEMPTS = 3;
 const stale = (i, now) => i.status === 'rendering' && now - Date.parse(i.lockedAt || 0) > STALE;
@@ -30,6 +30,14 @@ const patch = (id, change, msg) => commitState(msg || `reel ${id}`, st => {
   const i = st.queue.find(q => q.id === id); if (!i) throw new Error(`item ${id} is no longer in the queue`);
   Object.assign(i, typeof change === 'function' ? change(i) : change); return structuredClone(i);
 });
+/** Look at the file Instagram serves after processing and keep the numbers next to the reel. */
+async function recordQuality(token, itemId) {
+  if (process.env.NODE_ENV === 'test' || !process.env.MEDIA_TOKEN) return;
+  await sleep(120000);
+  const mediaId = readJson('history').find(h => h.id === itemId)?.mediaId; if (!mediaId) return;
+  const served = await servedQuality(token, mediaId); log('Instagram serves:', JSON.stringify(served));
+  await commitState(`quality ${itemId}`, st => { const h = st.history.find(x => x.id === itemId); if (h) h.served = served; });
+}
 const finish = (item, extra) => commitState(`published ${item.id}`, st => {
   const done = { status: 'published', error: null, publishedAt: new Date().toISOString(), ...extra };
   const i = st.queue.find(q => q.id === item.id) || item;
@@ -55,7 +63,7 @@ async function process1(item, page, settings, now) {
   const out = path.join(process.env.REEL_OUT || path.join(ROOT, 'out'), item.id.replace(/[^\w.-]/g, '_'), 'reel');
   const files = await render(item, out);
   const song = ig ? await pickSong({ token, igId: id, item, settings, history: readJson('history'), learn: readJson('learn') }) : null;
-  const urls = await pushMedia(path.basename(path.dirname(out)), [{ name: 'cover.jpg', file: files.cover }, { name: 'full.mp4', file: files.full }, ...(song ? [{ name: 'sfx.mp4', file: files.sfx }] : [])], { now });
+  const urls = await pushMedia(path.basename(path.dirname(out)), [{ name: 'cover.jpg', file: files.cover }, song ? { name: 'sfx.mp4', file: files.sfx } : { name: 'full.mp4', file: files.full }], { now });
   const coverUrl = urls['cover.jpg'];
   // The upload id is saved before publishing, so a crash after this point can be checked instead of posted twice.
   if (ig) {
@@ -68,6 +76,7 @@ async function process1(item, page, settings, now) {
     await finish(item, await fbFinish({ token, pageId: id, item, videoId, cover: files.cover }));
   }
   fs.rmSync(path.dirname(out), { recursive: true, force: true });
+  if (ig) await recordQuality(token, item.id).catch(e => log('Quality check:', e));
 }
 
 export async function runPublish({ only = process.env.REEL_ITEM || '', now = Date.now() } = {}) {

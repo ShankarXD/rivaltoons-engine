@@ -31,6 +31,7 @@ jobs:
       - run: node pipeline/preview.mjs
         env:
           REEL_GIT: '1'
+          MEDIA_TOKEN: ${{ github.token }}
           REEL_BRANCH: ${{ github.event.repository.default_branch || 'main' }}
           P_STORY: ${{ inputs.storyId }}
           P_LEFT: ${{ inputs.left }}

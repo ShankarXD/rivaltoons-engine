@@ -30,11 +30,38 @@ export function render(item, outBase) {
 
 export const mediaBase = () => process.env.MEDIA_BASE || `https://raw.githubusercontent.com/${process.env.GITHUB_REPOSITORY}/media`;
 
+/** Videos go to a GitHub release ("media"), not into the repo: files deleted there free their space, git history would keep them forever. */
+async function pushVideos(prefix, files, now) {
+  const repo = process.env.GITHUB_REPOSITORY, api = process.env.GITHUB_API_URL || 'https://api.github.com', H = { authorization: `Bearer ${process.env.MEDIA_TOKEN}`, accept: 'application/vnd.github+json', 'user-agent': 'reel-engine' };
+  const call = async (method, url, body, extra = {}) => {
+    for (let i = 0; ; i++) {
+      const r = await fetch(url, { method, headers: { ...H, ...extra }, body, signal: AbortSignal.timeout(300000) }).catch(e => ({ ok: false, status: 0, text: async () => String(e) }));
+      if (r.ok) return r.status === 204 ? null : r.json();
+      if (r.status === 404 && method === 'GET') return null;
+      if (i >= 3 || (r.status >= 400 && r.status < 500 && ![403, 408, 429].includes(r.status))) throw new Error(`release upload: ${r.status} ${redact((await r.text()).slice(0, 200))}`);
+      await sleep(3000 * 2 ** i);
+    }
+  };
+  const rel = await call('GET', `${api}/repos/${repo}/releases/tags/media`) || await call('POST', `${api}/repos/${repo}/releases`, JSON.stringify({ tag_name: 'media', name: 'Reel videos', body: 'Temporary video files for posting. Removed after a few days.', prerelease: true }));
+  const assets = await call('GET', `${api}/repos/${repo}/releases/${rel.id}/assets?per_page=100`) || [], urls = {};
+  for (const a of assets) if (now - Date.parse(a.created_at) > KEEP_VIDEO_DAYS * DAY) await call('DELETE', a.url).catch(() => {});
+  for (const f of files) {
+    const name = `${prefix}_${f.name}`, old = assets.find(a => a.name === name); if (old) await call('DELETE', old.url);
+    const up = await call('POST', `${rel.upload_url.split('{')[0]}?name=${encodeURIComponent(name)}`, fs.readFileSync(f.file), { 'content-type': 'video/mp4' });
+    urls[f.name] = up.browser_download_url;
+  }
+  return urls;
+}
+
 /** files: [{ name, file }]. Returns { name: publicUrl }. */
 export async function pushMedia(folder, files, { now = Date.now() } = {}) {
   const day = new Date(now).toISOString().slice(0, 10), dir = `${day}/${folder}`;
   const urls = Object.fromEntries(files.map(f => [f.name, `${mediaBase()}/${dir}/${f.name}`]));
-  if (process.env.REEL_GIT === '1') {
+  if (process.env.REEL_GIT === '1' && process.env.MEDIA_TOKEN) {
+    const vids = files.filter(f => /\.mp4$/.test(f.name));
+    Object.assign(urls, await pushVideos(`${day}_${folder}`.replace(/[^\w.-]/g, '_'), vids, now)); files = files.filter(f => !vids.includes(f));
+  }
+  if (process.env.REEL_GIT === '1' && files.length) {
     const index = path.resolve(git(['rev-parse', '--absolute-git-dir']), `media-index-${process.pid}`), env = { GIT_INDEX_FILE: index };
     for (let i = 0; ; i++) {
       try {
