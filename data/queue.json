@@ -221,15 +221,16 @@
   "song": null,
   "scheduledAt": "2026-12-26T12:15:00.000Z",
   "slotKey": "2026-12-26T18:00",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"comparison\".",
-  "sig": "bc65cb8944f4"
+  "sig": "bc65cb8944f4",
+  "lockedAt": "2026-12-26T12:22:36.621Z"
  },
  {
   "id": "paysoff1-20261226-2030-wtm",
