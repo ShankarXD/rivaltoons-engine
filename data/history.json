@@ -46,5 +46,55 @@
   "why": "Your approved sample, posted first.",
   "creationId": "17906688351394268",
   "metrics": null
+ },
+ {
+  "id": "paysoff1-20261226-0915-iua",
+  "pageId": "paysoff1",
+  "storyId": "long-splurge-vs-stack",
+  "theme": "saving",
+  "seed": 1798482170,
+  "cast": {
+   "left": "dog",
+   "right": "frog"
+  },
+  "labels": [
+   "SPLURGE",
+   "STACK"
+  ],
+  "hook": "His bags were full. His future was empty.",
+  "caption": "His bags were full. His future was empty.\n\nStack small. Sleep well.\n\nWho played this smarter, the dog or the frog?",
+  "hashtags": [
+   "saving",
+   "money",
+   "investing",
+   "wealth",
+   "motivation",
+   "cartoon",
+   "animation",
+   "mindset"
+  ],
+  "coverText": "EMPTY POCKETS",
+  "coverT": 25.02,
+  "dur": 34.59,
+  "style": "trap",
+  "musicMood": "fight",
+  "song": {
+   "id": "710139809801795",
+   "title": "Return Of Slim (feat. Defiant Kings iZZ)",
+   "artist": "Jumbo"
+  },
+  "scheduledAt": "2026-12-26T03:30:00.000Z",
+  "slotKey": "2026-12-26T09:15",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhZaqXfoMOh/",
+  "mediaId": "18149929186517788",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-26/paysoff1-20261226-0915-iua/cover.jpg",
+  "publishedAt": "2026-12-26T03:45:20.064Z",
+  "why": "Trying something less tested: \"saving\" with dog vs frog.",
+  "sig": "0b7ef657cc37",
+  "creationId": "17906760033394268",
+  "metrics": null
  }
 ]
