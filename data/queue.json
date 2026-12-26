@@ -80,15 +80,16 @@
   "song": null,
   "scheduledAt": "2026-12-26T03:30:00.000Z",
   "slotKey": "2026-12-26T09:15",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Trying something less tested: \"saving\" with dog vs frog.",
-  "sig": "0b7ef657cc37"
+  "sig": "0b7ef657cc37",
+  "lockedAt": "2026-12-26T03:43:31.928Z"
  },
  {
   "id": "paysoff1-20261226-1200-6xt",
