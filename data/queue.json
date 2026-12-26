@@ -264,7 +264,11 @@
   "dur": 37.49,
   "style": "phonk",
   "musicMood": "techno",
-  "song": null,
+  "song": {
+   "id": "523966117385305",
+   "title": "Big Leagues (Instrumental)",
+   "artist": "Mike Floss"
+  },
   "scheduledAt": "2026-12-26T14:45:00.000Z",
   "slotKey": "2026-12-26T20:30",
   "status": "rendering",
@@ -272,11 +276,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-26/paysoff1-20261226-2030-wtm/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"fitness\".",
   "sig": "973a27a771a8",
-  "lockedAt": "2026-12-26T14:55:44.551Z"
+  "lockedAt": "2026-12-26T14:55:44.551Z",
+  "creationId": "17906878806394268"
  },
  {
   "id": "paysoff1-20261226-2230-oli",
