@@ -19,15 +19,15 @@
   ],
   "slotKey": "2026-12-26T10:40",
   "scheduledAt": "2026-12-26T04:55:00.000Z",
-  "status": "rendering",
+  "status": "published",
   "attempts": 1,
   "error": null,
-  "permalink": null,
-  "mediaId": null,
+  "permalink": "https://www.instagram.com/p/DhZi7B4JU03/",
+  "mediaId": "18070375022535301",
   "creationId": "17906770293394268",
   "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-26/paysoff1-post-202612261040/1.jpg",
-  "publishedAt": null,
-  "lockedAt": "2026-12-26T04:56:05.168Z"
+  "publishedAt": "2026-12-26T04:57:06.849Z",
+  "lockedAt": null
  },
  {
   "id": "paysoff1-post-202612261910",
