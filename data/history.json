@@ -246,6 +246,13 @@
   "why": "Not enough results yet, so this is a fair test of \"comparison\".",
   "sig": "bc65cb8944f4",
   "creationId": "17906848569394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 1312,
+   "codec": "h264"
+  }
  }
 ]
