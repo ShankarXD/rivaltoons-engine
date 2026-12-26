@@ -96,5 +96,55 @@
   "sig": "0b7ef657cc37",
   "creationId": "17906760033394268",
   "metrics": null
+ },
+ {
+  "id": "paysoff1-20261226-1200-6xt",
+  "pageId": "paysoff1",
+  "storyId": "long-luck-vs-skill",
+  "theme": "learning",
+  "seed": 107143534,
+  "cast": {
+   "left": "penguin",
+   "right": "fox"
+  },
+  "labels": [
+   "SKILL",
+   "LUCK"
+  ],
+  "hook": "Luck runs out in seven seconds.",
+  "caption": "Luck runs out in seven seconds.\n\nHe crossed his fingers. The other one took aim. 🎯\n\nLuck or skill?\n\nWhich side would you pick, SKILL or LUCK?",
+  "hashtags": [
+   "skill",
+   "practice",
+   "success",
+   "learning",
+   "motivation",
+   "cartoon",
+   "animation",
+   "mindset"
+  ],
+  "coverText": "GOOD LUCK",
+  "coverT": 24.89,
+  "dur": 36.16,
+  "style": "trap",
+  "musicMood": "trap",
+  "song": {
+   "id": "787229985250001",
+   "title": "Trapped (Loop)",
+   "artist": "SooK"
+  },
+  "scheduledAt": "2026-12-26T06:15:00.000Z",
+  "slotKey": "2026-12-26T12:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhZsMVAorLk/",
+  "mediaId": "17948598333391659",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-26/paysoff1-20261226-1200-6xt/cover.jpg",
+  "publishedAt": "2026-12-26T06:18:44.356Z",
+  "why": "Not enough results yet, so this is a fair test of \"learning\".",
+  "sig": "42a3fc051361",
+  "creationId": "17906783211394268",
+  "metrics": null
  }
 ]
