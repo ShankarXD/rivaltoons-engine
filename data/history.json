@@ -382,5 +382,52 @@
    "kbps": 1339,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261226-2350-cp0",
+  "pageId": "paysoff1",
+  "storyId": "long-stress-vs-breathe",
+  "theme": "health",
+  "seed": 1978070976,
+  "cast": {
+   "left": "raccoon",
+   "right": "cat"
+  },
+  "labels": [
+   "BREATHE",
+   "STRESS"
+  ],
+  "hook": "Pressure comes in waves.",
+  "caption": "Pressure comes in waves.\n\nBreathe out. Blow the wave back.\n\nSave it and look at it before your next big decision.",
+  "hashtags": [
+   "stress",
+   "breathe",
+   "mentalhealth",
+   "calm",
+   "motivation"
+  ],
+  "coverText": "DEEP BREATH",
+  "coverT": 25.02,
+  "dur": 37.59,
+  "style": "chase",
+  "musicMood": "trap",
+  "song": {
+   "id": "2314774218570119",
+   "title": "This is My Life",
+   "artist": "Rocky Dawuni"
+  },
+  "scheduledAt": "2026-12-26T18:05:00.000Z",
+  "slotKey": "2026-12-26T23:50",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/Dha-aLfgCC7/",
+  "mediaId": "18160566097541377",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-26/paysoff1-20261226-2350-cp0/cover.jpg",
+  "publishedAt": "2026-12-26T18:17:14.403Z",
+  "why": "Not enough results yet, so this is a fair test of \"health\".",
+  "sig": "f20814ca1f7a",
+  "creationId": "17906925552394268",
+  "metrics": null
  }
 ]
