@@ -172,7 +172,11 @@
   "dur": 37.27,
   "style": "drift",
   "musicMood": "phonk",
-  "song": null,
+  "song": {
+   "id": "552294292287280",
+   "title": "Drift Backwards",
+   "artist": "Trout Recording"
+  },
   "scheduledAt": "2026-12-26T09:15:00.000Z",
   "slotKey": "2026-12-26T15:00",
   "status": "rendering",
@@ -180,11 +184,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-26/paysoff1-20261226-1500-862/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"habits\".",
   "sig": "b689565cf839",
-  "lockedAt": "2026-12-26T09:19:28.343Z"
+  "lockedAt": "2026-12-26T09:19:28.343Z",
+  "creationId": "17906814312394268"
  },
  {
   "id": "paysoff1-20261226-1800-2sh",
