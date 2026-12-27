@@ -497,15 +497,16 @@
   "song": null,
   "scheduledAt": "2026-12-27T06:15:00.000Z",
   "slotKey": "2026-12-27T12:00",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Trying something less tested: \"habits\" with rabbit vs bear.",
-  "sig": "799fa44f82a2"
+  "sig": "799fa44f82a2",
+  "lockedAt": "2026-12-27T06:28:42.159Z"
  },
  {
   "id": "paysoff1-20261227-1500-3zw",
