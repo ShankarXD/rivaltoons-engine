@@ -544,5 +544,52 @@
    "kbps": 1301,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261227-1200-ysu",
+  "pageId": "paysoff1",
+  "storyId": "long-snooze-vs-rise",
+  "theme": "habits",
+  "seed": 945190030,
+  "cast": {
+   "left": "rabbit",
+   "right": "bear"
+  },
+  "labels": [
+   "RISE",
+   "SNOOZE"
+  ],
+  "hook": "The alarm was not a suggestion.",
+  "caption": "The alarm was not a suggestion.\n\n\"Just five more minutes.\" ⏰\n\nHow many times did you hit snooze today?\n\nBe honest: RISE or SNOOZE?",
+  "hashtags": [
+   "morning",
+   "habits",
+   "discipline",
+   "wakeup",
+   "motivation"
+  ],
+  "coverText": "5 MORE MINUTES",
+  "coverT": 24.92,
+  "dur": 39.09,
+  "style": "epic",
+  "musicMood": "epic",
+  "song": {
+   "id": "1278124710189739",
+   "title": "Gangsta (feat. Plum Soul)",
+   "artist": "Jumbo"
+  },
+  "scheduledAt": "2026-12-27T06:15:00.000Z",
+  "slotKey": "2026-12-27T12:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhcSbg-hbYW/",
+  "mediaId": "17921879160504443",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-27/paysoff1-20261227-1200-ysu/cover.jpg",
+  "publishedAt": "2026-12-27T06:31:03.287Z",
+  "why": "Trying something less tested: \"habits\" with rabbit vs bear.",
+  "sig": "799fa44f82a2",
+  "creationId": "17907027291394268",
+  "metrics": null
  }
 ]
