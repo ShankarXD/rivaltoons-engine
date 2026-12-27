@@ -53,8 +53,8 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 8.69,
-   "at": "2026-12-27T18:31:42.655Z",
-   "score": 1.25
+   "at": "2026-12-27T22:59:24.606Z",
+   "score": 1.24
   },
   "snap": {
    "views": 154,
@@ -123,7 +123,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 12.385,
-   "at": "2026-12-27T18:31:42.655Z",
+   "at": "2026-12-27T22:59:24.606Z",
    "score": 0.99
   },
   "snap": {
@@ -193,7 +193,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 16.381,
-   "at": "2026-12-27T18:31:42.655Z",
+   "at": "2026-12-27T22:59:24.606Z",
    "score": 0.57
   },
   "snap": {
@@ -260,7 +260,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 7.553,
-   "at": "2026-12-27T18:31:42.655Z",
+   "at": "2026-12-27T22:59:24.606Z",
    "score": 0.78
   },
   "served": {
@@ -334,7 +334,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 10.733,
-   "at": "2026-12-27T18:31:42.655Z",
+   "at": "2026-12-27T22:59:24.606Z",
    "score": 0.93
   },
   "served": {
@@ -408,7 +408,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 6.374,
-   "at": "2026-12-27T18:31:42.655Z",
+   "at": "2026-12-27T22:59:24.606Z",
    "score": 0.76
   },
   "served": {
@@ -482,7 +482,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 14.215,
-   "at": "2026-12-27T18:31:42.655Z",
+   "at": "2026-12-27T22:59:24.606Z",
    "score": 1.07
   },
   "served": {
@@ -556,8 +556,8 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 12.354,
-   "at": "2026-12-27T18:31:42.655Z",
-   "score": 0.91
+   "at": "2026-12-27T22:59:24.606Z",
+   "score": 0.9
   },
   "served": {
    "width": 720,
@@ -622,13 +622,33 @@
   "why": "Trying something less tested: \"gratitude\" with fox vs panda.",
   "sig": "90f14d7bf557",
   "creationId": "17906977671394268",
-  "metrics": null,
+  "metrics": {
+   "views": 53,
+   "reach": 43,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 13.081,
+   "at": "2026-12-27T22:59:24.606Z",
+   "score": 1.12
+  },
   "served": {
    "width": 720,
    "height": 1280,
    "fps": 30,
    "kbps": 1371,
    "codec": "h264"
+  },
+  "snap": {
+   "views": 53,
+   "reach": 43,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 13.081,
+   "ageHours": 22
   }
  },
  {
