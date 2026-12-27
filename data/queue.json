@@ -448,7 +448,11 @@
   "dur": 37.61,
   "style": "phonk",
   "musicMood": "rage",
-  "song": null,
+  "song": {
+   "id": "1347176186322399",
+   "title": "Do Ma Thing",
+   "artist": "Tony Dark Eyes"
+  },
   "scheduledAt": "2026-12-27T03:30:00.000Z",
   "slotKey": "2026-12-27T09:15",
   "status": "rendering",
@@ -456,11 +460,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-27/paysoff1-20261227-0915-7ry/cover.jpg",
   "publishedAt": null,
   "why": "Trying something less tested: \"responsibility\" with monkey vs wolf.",
   "sig": "e455dea049b0",
-  "lockedAt": "2026-12-27T03:40:18.462Z"
+  "lockedAt": "2026-12-27T03:40:18.462Z",
+  "creationId": "17906998611394268"
  },
  {
   "id": "paysoff1-20261227-1200-ysu",
