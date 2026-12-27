@@ -866,6 +866,13 @@
   "why": "Not enough results yet, so this is a fair test of \"patience\".",
   "sig": "5faae0e3f981",
   "creationId": "17907145035394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 1460,
+   "codec": "h264"
+  }
  }
 ]
