@@ -727,15 +727,16 @@
   "song": null,
   "scheduledAt": "2026-12-27T18:05:00.000Z",
   "slotKey": "2026-12-27T23:50",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"discipline\".",
-  "sig": "cebed53f3528"
+  "sig": "cebed53f3528",
+  "lockedAt": "2026-12-27T18:11:08.986Z"
  },
  {
   "id": "paysoff1-20261228-0645-3cz",
