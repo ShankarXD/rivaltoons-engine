@@ -658,5 +658,52 @@
    "kbps": 1248,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261227-1500-3zw",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-rooftop-piano-bunker-coffee",
+  "theme": "planning",
+  "seed": 1964387099,
+  "cast": {
+   "left": "pig",
+   "right": "frog"
+  },
+  "labels": [
+   "STRESS",
+   "BRICKS"
+  ],
+  "hook": "Everyone sees the piano. Only one gets ready.",
+  "caption": "Everyone sees the piano. Only one gets ready.\n\nBrick by brick beats wish by wish.\n\nBrick by brick beats wish by wish.\n\nWhat is your battery at right now?\n\nSave it and look at it before your next big decision.",
+  "hashtags": [
+   "sleep",
+   "burnout",
+   "selfcare",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "NO SLEEP",
+  "coverT": 24.71,
+  "dur": 38.88,
+  "style": "epic",
+  "musicMood": "dark trap",
+  "song": {
+   "id": "453655116173299",
+   "title": "Rageful Fist",
+   "artist": "Golden Braid Productions"
+  },
+  "scheduledAt": "2026-12-27T09:15:00.000Z",
+  "slotKey": "2026-12-27T15:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhclqR2PvGV/",
+  "mediaId": "17899517994433975",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-27/paysoff1-20261227-1500-3zw/cover.jpg",
+  "publishedAt": "2026-12-27T09:19:25.448Z",
+  "why": "Not enough results yet, so this is a fair test of \"planning\".",
+  "sig": "13acfab9ddda",
+  "creationId": "17907053052394268",
+  "metrics": null
  }
 ]
