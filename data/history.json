@@ -766,5 +766,52 @@
    "kbps": 1327,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261227-2030-hmk",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-desk-robot-bunker-blame",
+  "theme": "teamwork",
+  "seed": 238689250,
+  "cast": {
+   "left": "rabbit",
+   "right": "fox"
+  },
+  "labels": [
+   "STACK",
+   "POINT"
+  ],
+  "hook": "One bad habit. One giant robot.",
+  "caption": "One bad habit. One giant robot.\n\nExcuses are heavy and useless.\n\nBrick by brick beats wish by wish.\n\nWho played this smarter, the rabbit or the fox?",
+  "hashtags": [
+   "responsibility",
+   "noexcuses",
+   "growth",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "EXCUSE NO 9",
+  "coverT": 24.65,
+  "dur": 38.82,
+  "style": "epic",
+  "musicMood": "fight",
+  "song": {
+   "id": "1005838691067398",
+   "title": "Easy",
+   "artist": "Giulio Cercato"
+  },
+  "scheduledAt": "2026-12-27T14:45:00.000Z",
+  "slotKey": "2026-12-27T20:30",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhdMJg0Bwr_/",
+  "mediaId": "17919436047579525",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-27/paysoff1-20261227-2030-hmk/cover.jpg",
+  "publishedAt": "2026-12-27T14:55:43.751Z",
+  "why": "Trying something less tested: \"teamwork\" with rabbit vs fox.",
+  "sig": "517b2776b843",
+  "creationId": "17907117741394268",
+  "metrics": null
  }
 ]
