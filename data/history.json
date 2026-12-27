@@ -820,5 +820,52 @@
    "kbps": 1316,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261227-2230-zxz",
+  "pageId": "paysoff1",
+  "storyId": "long-rush-vs-patience",
+  "theme": "patience",
+  "seed": 1724231057,
+  "cast": {
+   "left": "beaver",
+   "right": "monkey"
+  },
+  "labels": [
+   "PATIENCE",
+   "RUSH"
+  ],
+  "hook": "He wanted it now. He got it now.",
+  "caption": "He wanted it now. He got it now.\n\nGood things grow quietly.\n\nSave this for the day you have to choose.",
+  "hashtags": [
+   "patience",
+   "growth",
+   "trusttheprocess",
+   "nature",
+   "motivation"
+  ],
+  "coverText": "GROW FASTER!",
+  "coverT": 24.69,
+  "dur": 38.86,
+  "style": "epic",
+  "musicMood": "hype",
+  "song": {
+   "id": "1625610581413864",
+   "title": "Feel So Good (Instrumental)",
+   "artist": "Tony Dark Eyes"
+  },
+  "scheduledAt": "2026-12-27T16:45:00.000Z",
+  "slotKey": "2026-12-27T22:30",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhdaK8aiwGS/",
+  "mediaId": "18653076355025974",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-27/paysoff1-20261227-2230-zxz/cover.jpg",
+  "publishedAt": "2026-12-27T16:58:24.732Z",
+  "why": "Not enough results yet, so this is a fair test of \"patience\".",
+  "sig": "5faae0e3f981",
+  "creationId": "17907145035394268",
+  "metrics": null
  }
 ]
