@@ -451,15 +451,16 @@
   "song": null,
   "scheduledAt": "2026-12-27T03:30:00.000Z",
   "slotKey": "2026-12-27T09:15",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Trying something less tested: \"responsibility\" with monkey vs wolf.",
-  "sig": "e455dea049b0"
+  "sig": "e455dea049b0",
+  "lockedAt": "2026-12-27T03:40:18.462Z"
  },
  {
   "id": "paysoff1-20261227-1200-ysu",
