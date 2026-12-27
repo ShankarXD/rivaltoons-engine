@@ -590,6 +590,13 @@
   "why": "Trying something less tested: \"habits\" with rabbit vs bear.",
   "sig": "799fa44f82a2",
   "creationId": "17907027291394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 1248,
+   "codec": "h264"
+  }
  }
 ]
