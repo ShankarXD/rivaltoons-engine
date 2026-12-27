@@ -712,5 +712,52 @@
    "kbps": 1323,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261227-1800-a32",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-village-boulder-pillowfort-game",
+  "theme": "fitness",
+  "seed": 1366351480,
+  "cast": {
+   "left": "penguin",
+   "right": "panda"
+  },
+  "labels": [
+   "RECHARGE",
+   "GAME"
+  ],
+  "hook": "Would you have built a pillow fort?",
+  "caption": "Would you have built a pillow fort?\n\nOne bad habit. One boulder.\n\nSoft can be strong too.\n\nWhere did your last two hours go?\n\nBe honest: RECHARGE or GAME?",
+  "hashtags": [
+   "time",
+   "gaming",
+   "goals",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "GAME OVER",
+  "coverT": 24.79,
+  "dur": 38.96,
+  "style": "chase",
+  "musicMood": "epic",
+  "song": {
+   "id": "6909262049112583",
+   "title": "Motivation Funk",
+   "artist": "bbox"
+  },
+  "scheduledAt": "2026-12-27T12:15:00.000Z",
+  "slotKey": "2026-12-27T18:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/Dhc6sNOI4De/",
+  "mediaId": "17994804411082709",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-27/paysoff1-20261227-1800-a32/cover.jpg",
+  "publishedAt": "2026-12-27T12:23:11.865Z",
+  "why": "Not enough results yet, so this is a fair test of \"fitness\".",
+  "sig": "2cfe76478a44",
+  "creationId": "17907088296394268",
+  "metrics": null
  }
 ]
