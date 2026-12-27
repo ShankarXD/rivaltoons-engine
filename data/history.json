@@ -536,6 +536,13 @@
   "why": "Trying something less tested: \"responsibility\" with monkey vs wolf.",
   "sig": "e455dea049b0",
   "creationId": "17906998611394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 1301,
+   "codec": "h264"
+  }
  }
 ]
