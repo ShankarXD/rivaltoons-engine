@@ -540,7 +540,11 @@
   "dur": 38.88,
   "style": "epic",
   "musicMood": "dark trap",
-  "song": null,
+  "song": {
+   "id": "453655116173299",
+   "title": "Rageful Fist",
+   "artist": "Golden Braid Productions"
+  },
   "scheduledAt": "2026-12-27T09:15:00.000Z",
   "slotKey": "2026-12-27T15:00",
   "status": "rendering",
@@ -548,11 +552,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-27/paysoff1-20261227-1500-3zw/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"planning\".",
   "sig": "13acfab9ddda",
-  "lockedAt": "2026-12-27T09:16:20.888Z"
+  "lockedAt": "2026-12-27T09:16:20.888Z",
+  "creationId": "17907053052394268"
  },
  {
   "id": "paysoff1-20261227-1800-a32",
