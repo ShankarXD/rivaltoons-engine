@@ -543,15 +543,16 @@
   "song": null,
   "scheduledAt": "2026-12-27T09:15:00.000Z",
   "slotKey": "2026-12-27T15:00",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"planning\".",
-  "sig": "13acfab9ddda"
+  "sig": "13acfab9ddda",
+  "lockedAt": "2026-12-27T09:16:20.888Z"
  },
  {
   "id": "paysoff1-20261227-1800-a32",
