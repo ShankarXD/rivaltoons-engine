@@ -586,7 +586,11 @@
   "dur": 38.96,
   "style": "chase",
   "musicMood": "epic",
-  "song": null,
+  "song": {
+   "id": "6909262049112583",
+   "title": "Motivation Funk",
+   "artist": "bbox"
+  },
   "scheduledAt": "2026-12-27T12:15:00.000Z",
   "slotKey": "2026-12-27T18:00",
   "status": "rendering",
@@ -594,11 +598,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-27/paysoff1-20261227-1800-a32/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"fitness\".",
   "sig": "2cfe76478a44",
-  "lockedAt": "2026-12-27T12:20:22.922Z"
+  "lockedAt": "2026-12-27T12:20:22.922Z",
+  "creationId": "17907088296394268"
  },
  {
   "id": "paysoff1-20261227-2030-hmk",
