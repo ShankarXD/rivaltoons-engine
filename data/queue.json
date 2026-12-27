@@ -724,7 +724,11 @@
   "dur": 37.2,
   "style": "chase",
   "musicMood": "epic cinematic",
-  "song": null,
+  "song": {
+   "id": "1223134719013093",
+   "title": "Energy",
+   "artist": "Giulio Cercato"
+  },
   "scheduledAt": "2026-12-27T18:05:00.000Z",
   "slotKey": "2026-12-27T23:50",
   "status": "rendering",
@@ -732,11 +736,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-27/paysoff1-20261227-2350-h5b/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"discipline\".",
   "sig": "cebed53f3528",
-  "lockedAt": "2026-12-27T18:11:08.986Z"
+  "lockedAt": "2026-12-27T18:11:08.986Z",
+  "creationId": "17907161007394268"
  },
  {
   "id": "paysoff1-20261228-0645-3cz",
