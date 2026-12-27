@@ -812,6 +812,13 @@
   "why": "Trying something less tested: \"teamwork\" with rabbit vs fox.",
   "sig": "517b2776b843",
   "creationId": "17907117741394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 1316,
+   "codec": "h264"
+  }
  }
 ]
