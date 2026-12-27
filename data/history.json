@@ -874,5 +874,52 @@
    "kbps": 1460,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261227-2350-h5b",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-desert-boulder-dome-shopping",
+  "theme": "discipline",
+  "seed": 929906220,
+  "cast": {
+   "left": "rabbit",
+   "right": "bear"
+  },
+  "labels": [
+   "PREPARE",
+   "BUY NOW"
+  ],
+  "hook": "He bought six more bags. Look at him now.",
+  "caption": "He bought six more bags. Look at him now.\n\nHe bought six more bags. Look at him now.\n\nFull bags. Empty future.\n\nSave it and look at it before your next big decision.",
+  "hashtags": [
+   "money",
+   "saving",
+   "budget",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "ADD TO CART",
+  "coverT": 24.63,
+  "dur": 37.2,
+  "style": "chase",
+  "musicMood": "epic cinematic",
+  "song": {
+   "id": "1223134719013093",
+   "title": "Energy",
+   "artist": "Giulio Cercato"
+  },
+  "scheduledAt": "2026-12-27T18:05:00.000Z",
+  "slotKey": "2026-12-27T23:50",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/Dhdi7k2zsU-/",
+  "mediaId": "18495172972117608",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-27/paysoff1-20261227-2350-h5b/cover.jpg",
+  "publishedAt": "2026-12-27T18:14:43.517Z",
+  "why": "Not enough results yet, so this is a fair test of \"discipline\".",
+  "sig": "cebed53f3528",
+  "creationId": "17907161007394268",
+  "metrics": null
  }
 ]
