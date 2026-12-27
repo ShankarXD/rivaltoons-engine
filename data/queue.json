@@ -678,7 +678,11 @@
   "dur": 38.86,
   "style": "epic",
   "musicMood": "hype",
-  "song": null,
+  "song": {
+   "id": "1625610581413864",
+   "title": "Feel So Good (Instrumental)",
+   "artist": "Tony Dark Eyes"
+  },
   "scheduledAt": "2026-12-27T16:45:00.000Z",
   "slotKey": "2026-12-27T22:30",
   "status": "rendering",
@@ -686,11 +690,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-27/paysoff1-20261227-2230-zxz/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"patience\".",
   "sig": "5faae0e3f981",
-  "lockedAt": "2026-12-27T16:54:43.782Z"
+  "lockedAt": "2026-12-27T16:54:43.782Z",
+  "creationId": "17907145035394268"
  },
  {
   "id": "paysoff1-20261227-2350-h5b",
