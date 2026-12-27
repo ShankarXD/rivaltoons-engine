@@ -136,14 +136,15 @@
   ],
   "slotKey": "2026-12-27T19:10",
   "scheduledAt": "2026-12-27T13:25:00.000Z",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "creationId": null,
   "coverUrl": null,
-  "publishedAt": null
+  "publishedAt": null,
+  "lockedAt": "2026-12-27T13:35:57.660Z"
  },
  {
   "id": "paysoff1-post-202612281040",
