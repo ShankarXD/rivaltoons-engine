@@ -402,7 +402,11 @@
   "dur": 38.75,
   "style": "epic",
   "musicMood": "workout",
-  "song": null,
+  "song": {
+   "id": "893846284593181",
+   "title": "Gym Time (feat. Plum Soul)",
+   "artist": "Jumbo"
+  },
   "scheduledAt": "2026-12-27T01:00:00.000Z",
   "slotKey": "2026-12-27T06:45",
   "status": "rendering",
@@ -410,11 +414,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-27/paysoff1-20261227-0645-aqe/cover.jpg",
   "publishedAt": null,
   "why": "Trying something less tested: \"gratitude\" with fox vs panda.",
   "sig": "90f14d7bf557",
-  "lockedAt": "2026-12-27T01:08:28.854Z"
+  "lockedAt": "2026-12-27T01:08:28.854Z",
+  "creationId": "17906977671394268"
  },
  {
   "id": "paysoff1-20261227-0915-7ry",
