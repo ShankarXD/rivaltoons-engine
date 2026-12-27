@@ -490,5 +490,52 @@
    "kbps": 1371,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261227-0915-7ry",
+  "pageId": "paysoff1",
+  "storyId": "long-complain-vs-solve",
+  "theme": "responsibility",
+  "seed": 1828434891,
+  "cast": {
+   "left": "monkey",
+   "right": "wolf"
+  },
+  "labels": [
+   "COMPLAIN",
+   "SOLVE"
+  ],
+  "hook": "He shouted at the sky. The sky answered.",
+  "caption": "He shouted at the sky. The sky answered.\n\nOne minute of fixing beats an hour of moaning.\n\nWhich one are you on a normal Monday?",
+  "hashtags": [
+   "solutions",
+   "problemsolving",
+   "positivity",
+   "mindsetshift",
+   "motivation"
+  ],
+  "coverText": "NOT FAIR!",
+  "coverT": 25.04,
+  "dur": 37.61,
+  "style": "phonk",
+  "musicMood": "rage",
+  "song": {
+   "id": "1347176186322399",
+   "title": "Do Ma Thing",
+   "artist": "Tony Dark Eyes"
+  },
+  "scheduledAt": "2026-12-27T03:30:00.000Z",
+  "slotKey": "2026-12-27T09:15",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/Dhb_Pn6hP6c/",
+  "mediaId": "18024349136740128",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-27/paysoff1-20261227-0915-7ry/cover.jpg",
+  "publishedAt": "2026-12-27T03:43:54.105Z",
+  "why": "Trying something less tested: \"responsibility\" with monkey vs wolf.",
+  "sig": "e455dea049b0",
+  "creationId": "17906998611394268",
+  "metrics": null
  }
 ]
