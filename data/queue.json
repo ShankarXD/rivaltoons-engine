@@ -405,15 +405,16 @@
   "song": null,
   "scheduledAt": "2026-12-27T01:00:00.000Z",
   "slotKey": "2026-12-27T06:45",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Trying something less tested: \"gratitude\" with fox vs panda.",
-  "sig": "90f14d7bf557"
+  "sig": "90f14d7bf557",
+  "lockedAt": "2026-12-27T01:08:28.854Z"
  },
  {
   "id": "paysoff1-20261227-0915-7ry",
