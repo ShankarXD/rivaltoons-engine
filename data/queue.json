@@ -1069,5 +1069,333 @@
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"responsibility\".",
   "sig": "07b8a1220db4"
+ },
+ {
+  "id": "paysoff1-20261229-0645-18s",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-highway-robot-tower-megaphone",
+  "theme": "responsibility",
+  "seed": 186768915,
+  "cast": {
+   "left": "raccoon",
+   "right": "wolf"
+  },
+  "labels": [
+   "MOCK",
+   "CLIMB"
+  ],
+  "hook": "This is what shouting at everyone costs.",
+  "caption": "This is what shouting at everyone costs.\n\nTalk is the cheapest tool in the box.\n\nGo higher and the flood becomes a view.\n\nBe honest: MOCK or CLIMB?",
+  "hashtags": [
+   "discipline",
+   "actions",
+   "results",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "NOT FAIR!",
+  "coverT": 24.94,
+  "dur": 39.11,
+  "style": "trap",
+  "musicMood": "hype",
+  "song": null,
+  "scheduledAt": "2026-12-29T01:00:00.000Z",
+  "slotKey": "2026-12-29T06:45",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"responsibility\".",
+  "sig": "48983e029395"
+ },
+ {
+  "id": "paysoff1-20261229-0915-wjf",
+  "pageId": "paysoff1",
+  "storyId": "long-quit-vs-steady",
+  "theme": "consistency",
+  "seed": 1136143573,
+  "cast": {
+   "left": "panda",
+   "right": "beaver"
+  },
+  "labels": [
+   "QUIT",
+   "KEEP ON"
+  ],
+  "hook": "He stopped at day one.",
+  "caption": "He stopped at day one.\n\nOne stopped. One kept digging and found gold. ⛏️\n\nWhat did you quit too early?\n\nWho played this smarter, the panda or the beaver?",
+  "hashtags": [
+   "consistency",
+   "nevergiveup",
+   "persistence",
+   "discipline",
+   "motivation"
+  ],
+  "coverText": "DAY ONE ONLY",
+  "coverT": 24.79,
+  "dur": 38.96,
+  "style": "epic",
+  "musicMood": "bass drop",
+  "song": null,
+  "scheduledAt": "2026-12-29T03:30:00.000Z",
+  "slotKey": "2026-12-29T09:15",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"consistency\".",
+  "sig": "2581f49402b2"
+ },
+ {
+  "id": "paysoff1-20261229-1200-snw",
+  "pageId": "paysoff1",
+  "storyId": "long-party-vs-prepare",
+  "theme": "preparation",
+  "seed": 787647791,
+  "cast": {
+   "left": "bear",
+   "right": "frog"
+  },
+  "labels": [
+   "PARTY",
+   "PREPARE"
+  ],
+  "hook": "He danced until the sand came.",
+  "caption": "He danced until the sand came.\n\nHe heard the beat but not the wind. 🏜️\n\nParty first or work first?\n\nBe honest: PARTY or PREPARE?",
+  "hashtags": [
+   "preparation",
+   "discipline",
+   "party",
+   "priorities",
+   "motivation"
+  ],
+  "coverText": "LAST DANCE",
+  "coverT": 24.85,
+  "dur": 39.02,
+  "style": "chase",
+  "musicMood": "gym",
+  "song": null,
+  "scheduledAt": "2026-12-29T06:15:00.000Z",
+  "slotKey": "2026-12-29T12:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"preparation\".",
+  "sig": "0d4b5f4ebf8a"
+ },
+ {
+  "id": "paysoff1-20261229-1500-7o1",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-highway-boulder-kite-coffee",
+  "theme": "sleep",
+  "seed": 1635283206,
+  "cast": {
+   "left": "cat",
+   "right": "dog"
+  },
+  "labels": [
+   "STRESS",
+   "LIFT OFF"
+  ],
+  "hook": "He had time. He spent it living on coffee.",
+  "caption": "He had time. He spent it living on coffee.\n\nWho survives the boulder?\n\nThe same wind that knocks you down can lift you.\n\nHow many hours did you sleep?\n\nWhat was the exact moment it went wrong?",
+  "hashtags": [
+   "sleep",
+   "burnout",
+   "selfcare",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "NO SLEEP",
+  "coverT": 25,
+  "dur": 39.17,
+  "style": "drift",
+  "musicMood": "epic cinematic",
+  "song": null,
+  "scheduledAt": "2026-12-29T09:15:00.000Z",
+  "slotKey": "2026-12-29T15:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"sleep\".",
+  "sig": "b3d7d93d85ca"
+ },
+ {
+  "id": "paysoff1-20261229-1800-7v8",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-desk-trash-kite-shopping",
+  "theme": "discipline",
+  "seed": 1529360387,
+  "cast": {
+   "left": "panda",
+   "right": "penguin"
+  },
+  "labels": [
+   "TODAY",
+   "FUTURE"
+  ],
+  "hook": "Same trash ball. Two very different plans.",
+  "caption": "Same trash ball. Two very different plans.\n\nLater always sends the bill.\n\nThe same wind that knocks you down can lift you.\n\nWhat was your worst purchase?\n\nDid you see that ending coming?",
+  "hashtags": [
+   "money",
+   "saving",
+   "budget",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "ADD TO CART",
+  "coverT": 24.85,
+  "dur": 39.02,
+  "style": "epic",
+  "musicMood": "hype",
+  "song": null,
+  "scheduledAt": "2026-12-29T12:15:00.000Z",
+  "slotKey": "2026-12-29T18:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"discipline\".",
+  "sig": "7e0b0a6e29e2"
+ },
+ {
+  "id": "paysoff1-20261229-2030-ock",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-desert-safe-dome-binoculars",
+  "theme": "focus",
+  "seed": 1793540227,
+  "cast": {
+   "left": "beaver",
+   "right": "raccoon"
+  },
+  "labels": [
+   "PROTECT",
+   "COPY"
+  ],
+  "hook": "Watch who is still smiling after the giant safe.",
+  "caption": "Watch who is still smiling after the giant safe.\n\nOne bad habit. One giant safe.\n\nEnvy never built anything.\n\nWho do you compare yourself to?\n\nWhat was the exact moment it went wrong?",
+  "hashtags": [
+   "comparison",
+   "confidence",
+   "selfgrowth",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "COPY CAT",
+  "coverT": 24.81,
+  "dur": 38.98,
+  "style": "epic",
+  "musicMood": "rage",
+  "song": null,
+  "scheduledAt": "2026-12-29T14:45:00.000Z",
+  "slotKey": "2026-12-29T20:30",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"focus\".",
+  "sig": "650578bde5c1"
+ },
+ {
+  "id": "paysoff1-20261229-2230-4l3",
+  "pageId": "paysoff1",
+  "storyId": "long-lie-vs-own",
+  "theme": "honesty",
+  "seed": 503486886,
+  "cast": {
+   "left": "rabbit",
+   "right": "dog"
+  },
+  "labels": [
+   "OWN UP",
+   "LIE"
+  ],
+  "hook": "He pointed. It dripped.",
+  "caption": "He pointed. It dripped.\n\nA small lie grows until it swallows you. 🟢\n\nWhat is harder: the truth or the cover-up?\n\nWhich one are you on a normal Monday?",
+  "hashtags": [
+   "honesty",
+   "truth",
+   "trust",
+   "integrity",
+   "motivation"
+  ],
+  "coverText": "STICKY STORY",
+  "coverT": 24.74,
+  "dur": 38.91,
+  "style": "epic",
+  "musicMood": "epic",
+  "song": null,
+  "scheduledAt": "2026-12-29T16:45:00.000Z",
+  "slotKey": "2026-12-29T22:30",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"honesty\".",
+  "sig": "539c68da444a"
+ },
+ {
+  "id": "paysoff1-20261229-2350-hhj",
+  "pageId": "paysoff1",
+  "storyId": "long-greedy-vs-ready",
+  "theme": "planning",
+  "seed": 1163371450,
+  "cast": {
+   "left": "fox",
+   "right": "sloth"
+  },
+  "labels": [
+   "READY",
+   "GREEDY"
+  ],
+  "hook": "The floor shook. He kept counting.",
+  "caption": "The floor shook. He kept counting.\n\nPlan your exit before your party.\n\nSave this for the day you have to choose.",
+  "hashtags": [
+   "planning",
+   "money",
+   "greed",
+   "strategy",
+   "motivation"
+  ],
+  "coverText": "SO SHINY",
+  "coverT": 24.9,
+  "dur": 37.47,
+  "style": "epic",
+  "musicMood": "hype",
+  "song": null,
+  "scheduledAt": "2026-12-29T18:05:00.000Z",
+  "slotKey": "2026-12-29T23:50",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"planning\".",
+  "sig": "1ffc6a7f6a48"
  }
 ]
