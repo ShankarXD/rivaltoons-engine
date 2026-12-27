@@ -704,6 +704,13 @@
   "why": "Not enough results yet, so this is a fair test of \"planning\".",
   "sig": "13acfab9ddda",
   "creationId": "17907053052394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 1323,
+   "codec": "h264"
+  }
  }
 ]
