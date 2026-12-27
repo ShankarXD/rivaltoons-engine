@@ -53,8 +53,8 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 8.69,
-   "at": "2026-12-26T22:52:23.902Z",
-   "score": null
+   "at": "2026-12-27T07:25:26.362Z",
+   "score": 1.23
   },
   "snap": {
    "views": 154,
@@ -115,7 +115,27 @@
   "why": "Trying something less tested: \"saving\" with dog vs frog.",
   "sig": "0b7ef657cc37",
   "creationId": "17906760033394268",
-  "metrics": null
+  "metrics": {
+   "views": 187,
+   "reach": 154,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 12.385,
+   "at": "2026-12-27T07:25:26.362Z",
+   "score": 0.98
+  },
+  "snap": {
+   "views": 187,
+   "reach": 154,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 12.385,
+   "ageHours": 28
+  }
  },
  {
   "id": "paysoff1-20261226-1200-6xt",
@@ -165,7 +185,27 @@
   "why": "Not enough results yet, so this is a fair test of \"learning\".",
   "sig": "42a3fc051361",
   "creationId": "17906783211394268",
-  "metrics": null
+  "metrics": {
+   "views": 1413,
+   "reach": 1056,
+   "likes": 9,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 16.393,
+   "at": "2026-12-27T07:25:26.362Z",
+   "score": 0.57
+  },
+  "snap": {
+   "views": 1413,
+   "reach": 1056,
+   "likes": 9,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 16.393,
+   "ageHours": 25
+  }
  },
  {
   "id": "paysoff1-20261226-1500-862",
@@ -212,13 +252,33 @@
   "why": "Not enough results yet, so this is a fair test of \"habits\".",
   "sig": "b689565cf839",
   "creationId": "17906814312394268",
-  "metrics": null,
+  "metrics": {
+   "views": 144,
+   "reach": 124,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 7.553,
+   "at": "2026-12-27T07:25:26.362Z",
+   "score": 0.77
+  },
   "served": {
    "width": 720,
    "height": 1280,
    "fps": 30,
    "kbps": 1448,
    "codec": "h264"
+  },
+  "snap": {
+   "views": 144,
+   "reach": 124,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 7.553,
+   "ageHours": 22
   }
  },
  {
