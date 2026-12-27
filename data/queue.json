@@ -494,7 +494,11 @@
   "dur": 39.09,
   "style": "epic",
   "musicMood": "epic",
-  "song": null,
+  "song": {
+   "id": "1278124710189739",
+   "title": "Gangsta (feat. Plum Soul)",
+   "artist": "Jumbo"
+  },
   "scheduledAt": "2026-12-27T06:15:00.000Z",
   "slotKey": "2026-12-27T12:00",
   "status": "rendering",
@@ -502,11 +506,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-27/paysoff1-20261227-1200-ysu/cover.jpg",
   "publishedAt": null,
   "why": "Trying something less tested: \"habits\" with rabbit vs bear.",
   "sig": "799fa44f82a2",
-  "lockedAt": "2026-12-27T06:28:42.159Z"
+  "lockedAt": "2026-12-27T06:28:42.159Z",
+  "creationId": "17907027291394268"
  },
  {
   "id": "paysoff1-20261227-1500-3zw",
