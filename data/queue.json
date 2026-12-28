@@ -1000,7 +1000,11 @@
   "dur": 38.87,
   "style": "trap",
   "musicMood": "workout",
-  "song": null,
+  "song": {
+   "id": "665804988807148",
+   "title": "MVP (feat. G7MBL3)",
+   "artist": "d.higgs"
+  },
   "scheduledAt": "2026-12-28T14:45:00.000Z",
   "slotKey": "2026-12-28T20:30",
   "status": "rendering",
@@ -1008,11 +1012,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-28/paysoff1-20261228-2030-s0v/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"consistency\".",
   "sig": "ae540321066b",
-  "lockedAt": "2026-12-28T14:48:49.268Z"
+  "lockedAt": "2026-12-28T14:48:49.268Z",
+  "creationId": "17907355137394268"
  },
  {
   "id": "paysoff1-20261228-2230-ah9",
