@@ -957,15 +957,16 @@
   "song": null,
   "scheduledAt": "2026-12-28T12:15:00.000Z",
   "slotKey": "2026-12-28T18:00",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Trying something less tested: \"courage\" with pig vs beaver.",
-  "sig": "68b3e39f5441"
+  "sig": "68b3e39f5441",
+  "lockedAt": "2026-12-28T12:15:33.025Z"
  },
  {
   "id": "paysoff1-20261228-2030-s0v",
