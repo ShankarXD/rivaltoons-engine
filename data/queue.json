@@ -1049,15 +1049,16 @@
   "song": null,
   "scheduledAt": "2026-12-28T16:45:00.000Z",
   "slotKey": "2026-12-28T22:30",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"fitness\".",
-  "sig": "ce72dbc78a40"
+  "sig": "ce72dbc78a40",
+  "lockedAt": "2026-12-28T16:50:50.092Z"
  },
  {
   "id": "paysoff1-20261228-2350-z36",
