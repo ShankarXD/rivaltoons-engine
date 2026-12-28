@@ -865,15 +865,16 @@
   "song": null,
   "scheduledAt": "2026-12-28T06:15:00.000Z",
   "slotKey": "2026-12-28T12:00",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"kindness\".",
-  "sig": "1a5ed1221a8a"
+  "sig": "1a5ed1221a8a",
+  "lockedAt": "2026-12-28T06:23:57.726Z"
  },
  {
   "id": "paysoff1-20261228-1500-h7t",
