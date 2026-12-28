@@ -1092,7 +1092,11 @@
   "dur": 38.91,
   "style": "chase",
   "musicMood": "trap",
-  "song": null,
+  "song": {
+   "id": "4548216012158972",
+   "title": "Trap Door",
+   "artist": "Afterlight"
+  },
   "scheduledAt": "2026-12-28T18:05:00.000Z",
   "slotKey": "2026-12-28T23:50",
   "status": "rendering",
@@ -1100,11 +1104,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-28/paysoff1-20261228-2350-z36/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"responsibility\".",
   "sig": "07b8a1220db4",
-  "lockedAt": "2026-12-28T18:07:20.235Z"
+  "lockedAt": "2026-12-28T18:07:20.235Z",
+  "creationId": "17907396078394268"
  },
  {
   "id": "paysoff1-20261229-0645-18s",
