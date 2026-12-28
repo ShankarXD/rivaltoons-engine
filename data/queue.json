@@ -816,7 +816,11 @@
   "dur": 38.93,
   "style": "phonk",
   "musicMood": "workout",
-  "song": null,
+  "song": {
+   "id": "349991522078777",
+   "title": "Vasona",
+   "artist": "Lyle Workman"
+  },
   "scheduledAt": "2026-12-28T03:30:00.000Z",
   "slotKey": "2026-12-28T09:15",
   "status": "rendering",
@@ -824,11 +828,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-28/paysoff1-20261228-0915-x5z/cover.jpg",
   "publishedAt": null,
   "why": "Trying something less tested: \"money\" with sloth vs beaver.",
   "sig": "bee60fb05d0a",
-  "lockedAt": "2026-12-28T03:36:12.141Z"
+  "lockedAt": "2026-12-28T03:36:12.141Z",
+  "creationId": "17907235515394268"
  },
  {
   "id": "paysoff1-20261228-1200-jta",
