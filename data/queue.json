@@ -908,7 +908,11 @@
   "dur": 38.94,
   "style": "chase",
   "musicMood": "workout",
-  "song": null,
+  "song": {
+   "id": "612291812716191",
+   "title": "Hype Beast",
+   "artist": "Jumbo"
+  },
   "scheduledAt": "2026-12-28T09:15:00.000Z",
   "slotKey": "2026-12-28T15:00",
   "status": "rendering",
@@ -916,11 +920,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-28/paysoff1-20261228-1500-h7t/cover.jpg",
   "publishedAt": null,
   "why": "Trying something less tested: \"discipline\" with raccoon vs frog.",
   "sig": "7563b75c7744",
-  "lockedAt": "2026-12-28T09:27:06.907Z"
+  "lockedAt": "2026-12-28T09:27:06.907Z",
+  "creationId": "17907288018394268"
  },
  {
   "id": "paysoff1-20261228-1800-3r3",
