@@ -773,15 +773,16 @@
   "song": null,
   "scheduledAt": "2026-12-28T01:00:00.000Z",
   "slotKey": "2026-12-28T06:45",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Trying something less tested: \"study\" with cat vs wolf.",
-  "sig": "bd6cceee168b"
+  "sig": "bd6cceee168b",
+  "lockedAt": "2026-12-28T01:03:03.940Z"
  },
  {
   "id": "paysoff1-20261228-0915-x5z",
