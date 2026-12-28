@@ -53,7 +53,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 8.69,
-   "at": "2026-12-28T08:21:50.625Z",
+   "at": "2026-12-28T23:26:47.513Z",
    "score": 1.29
   },
   "snap": {
@@ -123,7 +123,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 12.385,
-   "at": "2026-12-28T08:21:50.625Z",
+   "at": "2026-12-28T23:26:47.513Z",
    "score": 1.02
   },
   "snap": {
@@ -186,14 +186,14 @@
   "sig": "42a3fc051361",
   "creationId": "17906783211394268",
   "metrics": {
-   "views": 1417,
-   "reach": 1061,
+   "views": 1418,
+   "reach": 1063,
    "likes": 9,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatch": 16.376,
-   "at": "2026-12-28T08:21:50.625Z",
+   "avgWatch": 16.366,
+   "at": "2026-12-28T23:26:47.513Z",
    "score": 0.59
   },
   "snap": {
@@ -260,7 +260,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 7.553,
-   "at": "2026-12-28T08:21:50.625Z",
+   "at": "2026-12-28T23:26:47.513Z",
    "score": 0.8
   },
   "served": {
@@ -334,7 +334,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 10.733,
-   "at": "2026-12-28T08:21:50.625Z",
+   "at": "2026-12-28T23:26:47.513Z",
    "score": 0.96
   },
   "served": {
@@ -401,14 +401,14 @@
   "sig": "973a27a771a8",
   "creationId": "17906878806394268",
   "metrics": {
-   "views": 122,
-   "reach": 115,
+   "views": 124,
+   "reach": 116,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatch": 6.374,
-   "at": "2026-12-28T08:21:50.625Z",
+   "avgWatch": 6.364,
+   "at": "2026-12-28T23:26:47.513Z",
    "score": 0.79
   },
   "served": {
@@ -482,7 +482,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 14.215,
-   "at": "2026-12-28T08:21:50.625Z",
+   "at": "2026-12-28T23:26:47.513Z",
    "score": 1.11
   },
   "served": {
@@ -556,7 +556,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 12.354,
-   "at": "2026-12-28T08:21:50.625Z",
+   "at": "2026-12-28T23:26:47.513Z",
    "score": 0.93
   },
   "served": {
@@ -630,7 +630,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 12.83,
-   "at": "2026-12-28T08:21:50.625Z",
+   "at": "2026-12-28T23:26:47.513Z",
    "score": 1.16
   },
   "served": {
@@ -704,7 +704,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 11.913,
-   "at": "2026-12-28T08:21:50.625Z",
+   "at": "2026-12-28T23:26:47.513Z",
    "score": 1.01
   },
   "served": {
@@ -778,7 +778,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 11.872,
-   "at": "2026-12-28T08:21:50.625Z",
+   "at": "2026-12-28T23:26:47.513Z",
    "score": 0.85
   },
   "served": {
@@ -852,7 +852,7 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 12.202,
-   "at": "2026-12-28T08:21:50.625Z",
+   "at": "2026-12-28T23:26:47.513Z",
    "score": 1.19
   },
   "served": {
@@ -918,13 +918,33 @@
   "why": "Not enough results yet, so this is a fair test of \"fitness\".",
   "sig": "2cfe76478a44",
   "creationId": "17907088296394268",
-  "metrics": null,
+  "metrics": {
+   "views": 132,
+   "reach": 119,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 10.713,
+   "at": "2026-12-28T23:26:47.513Z",
+   "score": 0.88
+  },
   "served": {
    "width": 720,
    "height": 1280,
    "fps": 30,
    "kbps": 1327,
    "codec": "h264"
+  },
+  "snap": {
+   "views": 132,
+   "reach": 119,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 10.713,
+   "ageHours": 35
   }
  },
  {
@@ -972,13 +992,33 @@
   "why": "Trying something less tested: \"teamwork\" with rabbit vs fox.",
   "sig": "517b2776b843",
   "creationId": "17907117741394268",
-  "metrics": null,
+  "metrics": {
+   "views": 143,
+   "reach": 113,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 62.664,
+   "at": "2026-12-28T23:26:47.513Z",
+   "score": 1.39
+  },
   "served": {
    "width": 720,
    "height": 1280,
    "fps": 30,
    "kbps": 1316,
    "codec": "h264"
+  },
+  "snap": {
+   "views": 143,
+   "reach": 113,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 62.664,
+   "ageHours": 33
   }
  },
  {
@@ -1026,13 +1066,33 @@
   "why": "Not enough results yet, so this is a fair test of \"patience\".",
   "sig": "5faae0e3f981",
   "creationId": "17907145035394268",
-  "metrics": null,
+  "metrics": {
+   "views": 139,
+   "reach": 117,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 13.646,
+   "at": "2026-12-28T23:26:47.513Z",
+   "score": 0.94
+  },
   "served": {
    "width": 720,
    "height": 1280,
    "fps": 30,
    "kbps": 1460,
    "codec": "h264"
+  },
+  "snap": {
+   "views": 139,
+   "reach": 117,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 13.646,
+   "ageHours": 30
   }
  },
  {
@@ -1080,13 +1140,33 @@
   "why": "Not enough results yet, so this is a fair test of \"discipline\".",
   "sig": "cebed53f3528",
   "creationId": "17907161007394268",
-  "metrics": null,
+  "metrics": {
+   "views": 159,
+   "reach": 130,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 14.681,
+   "at": "2026-12-28T23:26:47.513Z",
+   "score": 1.05
+  },
   "served": {
    "width": 720,
    "height": 1280,
    "fps": 30,
    "kbps": 1346,
    "codec": "h264"
+  },
+  "snap": {
+   "views": 159,
+   "reach": 130,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 14.681,
+   "ageHours": 29
   }
  },
  {
@@ -1134,13 +1214,33 @@
   "why": "Trying something less tested: \"study\" with cat vs wolf.",
   "sig": "bd6cceee168b",
   "creationId": "17907214314394268",
-  "metrics": null,
+  "metrics": {
+   "views": 120,
+   "reach": 105,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 15.249,
+   "at": "2026-12-28T23:26:47.513Z",
+   "score": 1.11
+  },
   "served": {
    "width": 720,
    "height": 1280,
    "fps": 30,
    "kbps": 1234,
    "codec": "h264"
+  },
+  "snap": {
+   "views": 120,
+   "reach": 105,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 15.249,
+   "ageHours": 22
   }
  },
  {
