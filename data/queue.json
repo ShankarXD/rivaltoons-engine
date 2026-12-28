@@ -911,15 +911,16 @@
   "song": null,
   "scheduledAt": "2026-12-28T09:15:00.000Z",
   "slotKey": "2026-12-28T15:00",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Trying something less tested: \"discipline\" with raccoon vs frog.",
-  "sig": "7563b75c7744"
+  "sig": "7563b75c7744",
+  "lockedAt": "2026-12-28T09:27:06.907Z"
  },
  {
   "id": "paysoff1-20261228-1800-3r3",
