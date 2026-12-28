@@ -1136,5 +1136,52 @@
    "kbps": 1203,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261228-1200-jta",
+  "pageId": "paysoff1",
+  "storyId": "long-hoard-vs-share",
+  "theme": "kindness",
+  "seed": 1512915563,
+  "cast": {
+   "left": "fox",
+   "right": "rabbit"
+  },
+  "labels": [
+   "HOARD",
+   "SHARE"
+  ],
+  "hook": "He kept it all. Bad idea.",
+  "caption": "He kept it all. Bad idea.\n\nOne hugged his gold. One baked a cake. 🎂\n\nWho was really richer?\n\nWhat was the exact moment it went wrong?",
+  "hashtags": [
+   "kindness",
+   "sharing",
+   "giving",
+   "lifelessons",
+   "motivation"
+  ],
+  "coverText": "WHO GETS KICKED?",
+  "coverT": 25.07,
+  "dur": 37.64,
+  "style": "drift",
+  "musicMood": "intense phonk",
+  "song": {
+   "id": "1375849874508217",
+   "title": "Let's Talk About It",
+   "artist": "Bloom"
+  },
+  "scheduledAt": "2026-12-28T06:15:00.000Z",
+  "slotKey": "2026-12-28T12:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/Dhe2zZBBqNp/",
+  "mediaId": "17877594012676823",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-28/paysoff1-20261228-1200-jta/cover.jpg",
+  "publishedAt": "2026-12-28T06:27:43.135Z",
+  "why": "Not enough results yet, so this is a fair test of \"kindness\".",
+  "sig": "1a5ed1221a8a",
+  "creationId": "17907256602394268",
+  "metrics": null
  }
 ]
