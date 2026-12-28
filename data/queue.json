@@ -862,7 +862,11 @@
   "dur": 37.64,
   "style": "drift",
   "musicMood": "intense phonk",
-  "song": null,
+  "song": {
+   "id": "1375849874508217",
+   "title": "Let's Talk About It",
+   "artist": "Bloom"
+  },
   "scheduledAt": "2026-12-28T06:15:00.000Z",
   "slotKey": "2026-12-28T12:00",
   "status": "rendering",
@@ -870,11 +874,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-28/paysoff1-20261228-1200-jta/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"kindness\".",
   "sig": "1a5ed1221a8a",
-  "lockedAt": "2026-12-28T06:23:57.726Z"
+  "lockedAt": "2026-12-28T06:23:57.726Z",
+  "creationId": "17907256602394268"
  },
  {
   "id": "paysoff1-20261228-1500-h7t",
