@@ -1358,5 +1358,52 @@
    "kbps": 1587,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261228-2030-s0v",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-snow-piano-drill-party",
+  "theme": "consistency",
+  "seed": 1690664358,
+  "cast": {
+   "left": "lion",
+   "right": "sloth"
+  },
+  "labels": [
+   "DIG DEEP",
+   "DANCE"
+  ],
+  "hook": "He built a drill and went deep while everyone laughed.",
+  "caption": "He built a drill and went deep while everyone laughed.\n\nHe built a drill and went deep while everyone laughed.\n\nThe music was louder than the warning.\n\nParty first or work first?\n\nDid you see that ending coming?",
+  "hashtags": [
+   "preparation",
+   "priorities",
+   "discipline",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "TURN IT UP",
+  "coverT": 24.7,
+  "dur": 38.87,
+  "style": "trap",
+  "musicMood": "workout",
+  "song": {
+   "id": "665804988807148",
+   "title": "MVP (feat. G7MBL3)",
+   "artist": "d.higgs"
+  },
+  "scheduledAt": "2026-12-28T14:45:00.000Z",
+  "slotKey": "2026-12-28T20:30",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhfwgGaBH4u/",
+  "mediaId": "17902212699684875",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-28/paysoff1-20261228-2030-s0v/cover.jpg",
+  "publishedAt": "2026-12-28T14:51:51.580Z",
+  "why": "Not enough results yet, so this is a fair test of \"consistency\".",
+  "sig": "ae540321066b",
+  "creationId": "17907355137394268",
+  "metrics": null
  }
 ]
