@@ -1250,5 +1250,52 @@
    "kbps": 1570,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261228-1500-h7t",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-kitchen-robot-rocket-hammock",
+  "theme": "discipline",
+  "seed": 2013126597,
+  "cast": {
+   "left": "raccoon",
+   "right": "frog"
+  },
+  "labels": [
+   "AIM HIGH",
+   "RELAX"
+  ],
+  "hook": "Pick a side before the giant robot does.",
+  "caption": "Pick a side before the giant robot does.\n\nEasy now is heavy later.\n\nThe nap was never the problem. The timing was.\n\nWhat is comfort costing you?\n\nWho played this smarter, the raccoon or the frog?",
+  "hashtags": [
+   "discipline",
+   "habits",
+   "comfortzone",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "TOO COMFY",
+  "coverT": 24.77,
+  "dur": 38.94,
+  "style": "chase",
+  "musicMood": "workout",
+  "song": {
+   "id": "612291812716191",
+   "title": "Hype Beast",
+   "artist": "Jumbo"
+  },
+  "scheduledAt": "2026-12-28T09:15:00.000Z",
+  "slotKey": "2026-12-28T15:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhfLutavCCM/",
+  "mediaId": "17920941870517083",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-28/paysoff1-20261228-1500-h7t/cover.jpg",
+  "publishedAt": "2026-12-28T09:30:19.097Z",
+  "why": "Trying something less tested: \"discipline\" with raccoon vs frog.",
+  "sig": "7563b75c7744",
+  "creationId": "17907288018394268",
+  "metrics": null
  }
 ]
