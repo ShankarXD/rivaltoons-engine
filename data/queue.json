@@ -770,7 +770,11 @@
   "dur": 39.08,
   "style": "epic",
   "musicMood": "bass drop",
-  "song": null,
+  "song": {
+   "id": "1342795691309863",
+   "title": "Driftline",
+   "artist": "Bloom"
+  },
   "scheduledAt": "2026-12-28T01:00:00.000Z",
   "slotKey": "2026-12-28T06:45",
   "status": "rendering",
@@ -778,11 +782,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-28/paysoff1-20261228-0645-3cz/cover.jpg",
   "publishedAt": null,
   "why": "Trying something less tested: \"study\" with cat vs wolf.",
   "sig": "bd6cceee168b",
-  "lockedAt": "2026-12-28T01:03:03.940Z"
+  "lockedAt": "2026-12-28T01:03:03.940Z",
+  "creationId": "17907214314394268"
  },
  {
   "id": "paysoff1-20261228-0915-x5z",
