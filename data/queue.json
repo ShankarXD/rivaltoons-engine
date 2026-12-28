@@ -1046,7 +1046,11 @@
   "dur": 38.82,
   "style": "epic",
   "musicMood": "gym",
-  "song": null,
+  "song": {
+   "id": "980079847595892",
+   "title": "Take My Hand (feat. SODIEBOY)",
+   "artist": "ill Think in ink"
+  },
   "scheduledAt": "2026-12-28T16:45:00.000Z",
   "slotKey": "2026-12-28T22:30",
   "status": "rendering",
@@ -1054,11 +1058,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-28/paysoff1-20261228-2230-ah9/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"fitness\".",
   "sig": "ce72dbc78a40",
-  "lockedAt": "2026-12-28T16:50:50.092Z"
+  "lockedAt": "2026-12-28T16:50:50.092Z",
+  "creationId": "17907380994394268"
  },
  {
   "id": "paysoff1-20261228-2350-z36",
