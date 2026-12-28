@@ -53,8 +53,8 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 8.69,
-   "at": "2026-12-27T22:59:24.606Z",
-   "score": 1.24
+   "at": "2026-12-28T08:21:50.625Z",
+   "score": 1.29
   },
   "snap": {
    "views": 154,
@@ -123,8 +123,8 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 12.385,
-   "at": "2026-12-27T22:59:24.606Z",
-   "score": 0.99
+   "at": "2026-12-28T08:21:50.625Z",
+   "score": 1.02
   },
   "snap": {
    "views": 187,
@@ -186,15 +186,15 @@
   "sig": "42a3fc051361",
   "creationId": "17906783211394268",
   "metrics": {
-   "views": 1414,
-   "reach": 1058,
+   "views": 1417,
+   "reach": 1061,
    "likes": 9,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatch": 16.381,
-   "at": "2026-12-27T22:59:24.606Z",
-   "score": 0.57
+   "avgWatch": 16.376,
+   "at": "2026-12-28T08:21:50.625Z",
+   "score": 0.59
   },
   "snap": {
    "views": 1413,
@@ -260,8 +260,8 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 7.553,
-   "at": "2026-12-27T22:59:24.606Z",
-   "score": 0.78
+   "at": "2026-12-28T08:21:50.625Z",
+   "score": 0.8
   },
   "served": {
    "width": 720,
@@ -334,8 +334,8 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 10.733,
-   "at": "2026-12-27T22:59:24.606Z",
-   "score": 0.93
+   "at": "2026-12-28T08:21:50.625Z",
+   "score": 0.96
   },
   "served": {
    "width": 720,
@@ -408,8 +408,8 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 6.374,
-   "at": "2026-12-27T22:59:24.606Z",
-   "score": 0.76
+   "at": "2026-12-28T08:21:50.625Z",
+   "score": 0.79
   },
   "served": {
    "width": 720,
@@ -482,8 +482,8 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 14.215,
-   "at": "2026-12-27T22:59:24.606Z",
-   "score": 1.07
+   "at": "2026-12-28T08:21:50.625Z",
+   "score": 1.11
   },
   "served": {
    "width": 720,
@@ -556,8 +556,8 @@
    "shares": 0,
    "saves": 0,
    "avgWatch": 12.354,
-   "at": "2026-12-27T22:59:24.606Z",
-   "score": 0.9
+   "at": "2026-12-28T08:21:50.625Z",
+   "score": 0.93
   },
   "served": {
    "width": 720,
@@ -623,15 +623,15 @@
   "sig": "90f14d7bf557",
   "creationId": "17906977671394268",
   "metrics": {
-   "views": 53,
-   "reach": 43,
+   "views": 54,
+   "reach": 44,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatch": 13.081,
-   "at": "2026-12-27T22:59:24.606Z",
-   "score": 1.12
+   "avgWatch": 12.83,
+   "at": "2026-12-28T08:21:50.625Z",
+   "score": 1.16
   },
   "served": {
    "width": 720,
@@ -696,13 +696,33 @@
   "why": "Trying something less tested: \"responsibility\" with monkey vs wolf.",
   "sig": "e455dea049b0",
   "creationId": "17906998611394268",
-  "metrics": null,
+  "metrics": {
+   "views": 201,
+   "reach": 162,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 11.913,
+   "at": "2026-12-28T08:21:50.625Z",
+   "score": 1.01
+  },
   "served": {
    "width": 720,
    "height": 1280,
    "fps": 30,
    "kbps": 1301,
    "codec": "h264"
+  },
+  "snap": {
+   "views": 201,
+   "reach": 162,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 11.913,
+   "ageHours": 29
   }
  },
  {
@@ -750,13 +770,33 @@
   "why": "Trying something less tested: \"habits\" with rabbit vs bear.",
   "sig": "799fa44f82a2",
   "creationId": "17907027291394268",
-  "metrics": null,
+  "metrics": {
+   "views": 178,
+   "reach": 144,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 11.872,
+   "at": "2026-12-28T08:21:50.625Z",
+   "score": 0.85
+  },
   "served": {
    "width": 720,
    "height": 1280,
    "fps": 30,
    "kbps": 1248,
    "codec": "h264"
+  },
+  "snap": {
+   "views": 178,
+   "reach": 144,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 11.872,
+   "ageHours": 26
   }
  },
  {
@@ -804,13 +844,33 @@
   "why": "Not enough results yet, so this is a fair test of \"planning\".",
   "sig": "13acfab9ddda",
   "creationId": "17907053052394268",
-  "metrics": null,
+  "metrics": {
+   "views": 31,
+   "reach": 30,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 12.202,
+   "at": "2026-12-28T08:21:50.625Z",
+   "score": 1.19
+  },
   "served": {
    "width": 720,
    "height": 1280,
    "fps": 30,
    "kbps": 1323,
    "codec": "h264"
+  },
+  "snap": {
+   "views": 31,
+   "reach": 30,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 12.202,
+   "ageHours": 23
   }
  },
  {
