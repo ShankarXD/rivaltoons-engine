@@ -819,15 +819,16 @@
   "song": null,
   "scheduledAt": "2026-12-28T03:30:00.000Z",
   "slotKey": "2026-12-28T09:15",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Trying something less tested: \"money\" with sloth vs beaver.",
-  "sig": "bee60fb05d0a"
+  "sig": "bee60fb05d0a",
+  "lockedAt": "2026-12-28T03:36:12.141Z"
  },
  {
   "id": "paysoff1-20261228-1200-jta",
