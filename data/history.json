@@ -1512,6 +1512,13 @@
   "why": "Not enough results yet, so this is a fair test of \"responsibility\".",
   "sig": "07b8a1220db4",
   "creationId": "17907396078394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 1399,
+   "codec": "h264"
+  }
  }
 ]
