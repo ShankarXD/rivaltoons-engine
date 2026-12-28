@@ -1304,5 +1304,52 @@
    "kbps": 1294,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261228-1800-3r3",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-undersea-trash-trampoline-hide",
+  "theme": "courage",
+  "seed": 1028058156,
+  "cast": {
+   "left": "pig",
+   "right": "beaver"
+  },
+  "labels": [
+   "FREEZE",
+   "SPRING UP"
+  ],
+  "hook": "Nobody clapped when he built a trampoline.",
+  "caption": "Nobody clapped when he built a trampoline.\n\nHe had time. He spent it hiding under a blanket.\n\nClosing your eyes does not close the problem.\n\nWhat are you hiding from?\n\nBe honest: FREEZE or SPRING UP?",
+  "hashtags": [
+   "courage",
+   "fear",
+   "overthinking",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "CAN'T LOOK",
+  "coverT": 24.61,
+  "dur": 38.78,
+  "style": "chase",
+  "musicMood": "drift",
+  "song": {
+   "id": "624153045900123",
+   "title": "Okay (feat. d.higgs)",
+   "artist": "G7MBL3"
+  },
+  "scheduledAt": "2026-12-28T12:15:00.000Z",
+  "slotKey": "2026-12-28T18:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/Dhfe69cgJhE/",
+  "mediaId": "17930977116205024",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-28/paysoff1-20261228-1800-3r3/cover.jpg",
+  "publishedAt": "2026-12-28T12:18:16.374Z",
+  "why": "Trying something less tested: \"courage\" with pig vs beaver.",
+  "sig": "68b3e39f5441",
+  "creationId": "17907318945394268",
+  "metrics": null
  }
 ]
