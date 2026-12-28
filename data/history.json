@@ -1466,5 +1466,52 @@
    "kbps": 1151,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261228-2350-z36",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-castle-ufo-drill-blame",
+  "theme": "responsibility",
+  "seed": 6186116,
+  "cast": {
+   "left": "pig",
+   "right": "lion"
+  },
+  "labels": [
+   "POINT",
+   "WORK"
+  ],
+  "hook": "Don't blink when the UFO lands.",
+  "caption": "Don't blink when the UFO lands.\n\nThe UFO picks a loser in 3, 2, 1...\n\nGo deep and the noise passes over you.\n\nWhat excuse are you dropping this year?\n\nSave it and look at it before your next big decision.",
+  "hashtags": [
+   "responsibility",
+   "noexcuses",
+   "growth",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "NOT MY FAULT",
+  "coverT": 24.74,
+  "dur": 38.91,
+  "style": "chase",
+  "musicMood": "trap",
+  "song": {
+   "id": "4548216012158972",
+   "title": "Trap Door",
+   "artist": "Afterlight"
+  },
+  "scheduledAt": "2026-12-28T18:05:00.000Z",
+  "slotKey": "2026-12-28T23:50",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhgHO-CtCDE/",
+  "mediaId": "18127469758970998",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-28/paysoff1-20261228-2350-z36/cover.jpg",
+  "publishedAt": "2026-12-28T18:10:31.730Z",
+  "why": "Not enough results yet, so this is a fair test of \"responsibility\".",
+  "sig": "07b8a1220db4",
+  "creationId": "17907396078394268",
+  "metrics": null
  }
 ]
