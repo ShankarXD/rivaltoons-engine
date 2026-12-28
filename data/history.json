@@ -1412,5 +1412,52 @@
    "kbps": 1611,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261228-2230-ah9",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-highway-meteor-drill-game",
+  "theme": "fitness",
+  "seed": 65823037,
+  "cast": {
+   "left": "frog",
+   "right": "raccoon"
+  },
+  "labels": [
+   "WASTE TIME",
+   "DIG DEEP"
+  ],
+  "hook": "Who survives the meteor?",
+  "caption": "Who survives the meteor?\n\nPick a side before the meteor does.\n\nGo deep and the noise passes over you.\n\nBe honest: WASTE TIME or DIG DEEP?",
+  "hashtags": [
+   "time",
+   "gaming",
+   "goals",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "ONE MORE LEVEL",
+  "coverT": 24.65,
+  "dur": 38.82,
+  "style": "epic",
+  "musicMood": "gym",
+  "song": {
+   "id": "980079847595892",
+   "title": "Take My Hand (feat. SODIEBOY)",
+   "artist": "ill Think in ink"
+  },
+  "scheduledAt": "2026-12-28T16:45:00.000Z",
+  "slotKey": "2026-12-28T22:30",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/Dhf-da0IXUE/",
+  "mediaId": "18100891751146556",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-28/paysoff1-20261228-2230-ah9/cover.jpg",
+  "publishedAt": "2026-12-28T16:53:51.121Z",
+  "why": "Not enough results yet, so this is a fair test of \"fitness\".",
+  "sig": "ce72dbc78a40",
+  "creationId": "17907380994394268",
+  "metrics": null
  }
 ]
