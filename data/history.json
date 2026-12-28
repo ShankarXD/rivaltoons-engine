@@ -1028,5 +1028,52 @@
    "kbps": 1346,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261228-0645-3cz",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-space-boulder-beanstalk-phone",
+  "theme": "study",
+  "seed": 2120327716,
+  "cast": {
+   "left": "cat",
+   "right": "wolf"
+  },
+  "labels": [
+   "ONLINE",
+   "PLANT"
+  ],
+  "hook": "The boulder did not wait.",
+  "caption": "The boulder did not wait.\n\nHe had time. He spent it scrolling on the phone.\n\nWater it daily and one day it carries you.\n\nWould you risk it like the wolf did?",
+  "hashtags": [
+   "focus",
+   "screentime",
+   "productivity",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "ONE MORE VIDEO",
+  "coverT": 24.91,
+  "dur": 39.08,
+  "style": "epic",
+  "musicMood": "bass drop",
+  "song": {
+   "id": "1342795691309863",
+   "title": "Driftline",
+   "artist": "Bloom"
+  },
+  "scheduledAt": "2026-12-28T01:00:00.000Z",
+  "slotKey": "2026-12-28T06:45",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DheSAFJxwLd/",
+  "mediaId": "18390114577300292",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-28/paysoff1-20261228-0645-3cz/cover.jpg",
+  "publishedAt": "2026-12-28T01:06:07.516Z",
+  "why": "Trying something less tested: \"study\" with cat vs wolf.",
+  "sig": "bd6cceee168b",
+  "creationId": "17907214314394268",
+  "metrics": null
  }
 ]
