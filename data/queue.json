@@ -1437,5 +1437,333 @@
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"planning\".",
   "sig": "1ffc6a7f6a48"
+ },
+ {
+  "id": "paysoff1-20261230-0645-nob",
+  "pageId": "paysoff1",
+  "storyId": "long-hate-vs-love",
+  "theme": "kindness",
+  "seed": 1490408928,
+  "cast": {
+   "left": "beaver",
+   "right": "panda"
+  },
+  "labels": [
+   "LOVE",
+   "HATE"
+  ],
+  "hook": "The monster was only hungry.",
+  "caption": "The monster was only hungry.\n\nKindness is a strategy.\n\nWhat would you have done in the beaver’s place?",
+  "hashtags": [
+   "kindness",
+   "love",
+   "empathy",
+   "peace",
+   "motivation"
+  ],
+  "coverText": "BE NICE",
+  "coverT": 25.02,
+  "dur": 39.19,
+  "style": "drift",
+  "musicMood": "workout",
+  "song": null,
+  "scheduledAt": "2026-12-30T01:00:00.000Z",
+  "slotKey": "2026-12-30T06:45",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Trying something less tested: \"kindness\" with beaver vs panda.",
+  "sig": "b3d69632b5c4"
+ },
+ {
+  "id": "paysoff1-20261230-0915-xqe",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-jungle-goo-beanstalk-coffee",
+  "theme": "sleep",
+  "seed": 1586162905,
+  "cast": {
+   "left": "sloth",
+   "right": "tiger"
+  },
+  "labels": [
+   "OVERDRIVE",
+   "WATER IT"
+  ],
+  "hook": "Water it daily and one day it carries you.",
+  "caption": "Water it daily and one day it carries you.\n\nTired is not a trophy.\n\nWater it daily and one day it carries you.\n\nWhat is your battery at right now?\n\nWhich side would you pick, OVERDRIVE or WATER IT?",
+  "hashtags": [
+   "sleep",
+   "burnout",
+   "selfcare",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "CUP NUMBER 9",
+  "coverT": 25.01,
+  "dur": 37.58,
+  "style": "epic",
+  "musicMood": "drift",
+  "song": null,
+  "scheduledAt": "2026-12-30T03:30:00.000Z",
+  "slotKey": "2026-12-30T09:15",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"sleep\".",
+  "sig": "2e2bf629f186"
+ },
+ {
+  "id": "paysoff1-20261230-1200-hmr",
+  "pageId": "paysoff1",
+  "storyId": "long-hide-vs-fight",
+  "theme": "courage",
+  "seed": 1950844796,
+  "cast": {
+   "left": "wolf",
+   "right": "cat"
+  },
+  "labels": [
+   "FIGHT",
+   "HIDE"
+  ],
+  "hook": "Courage is scared but moving.",
+  "caption": "Courage is scared but moving.\n\nYou do not need less fear. You need a bigger suit.\n\nWhat was the exact moment it went wrong?",
+  "hashtags": [
+   "courage",
+   "fear",
+   "bravery",
+   "strong",
+   "motivation"
+  ],
+  "coverText": "TOO BIG?",
+  "coverT": 24.62,
+  "dur": 38.79,
+  "style": "trap",
+  "musicMood": "drift",
+  "song": null,
+  "scheduledAt": "2026-12-30T06:15:00.000Z",
+  "slotKey": "2026-12-30T12:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"courage\".",
+  "sig": "d48f3bc4ef18"
+ },
+ {
+  "id": "paysoff1-20261230-1500-5yc",
+  "pageId": "paysoff1",
+  "storyId": "long-cheap-vs-quality",
+  "theme": "money",
+  "seed": 1336876437,
+  "cast": {
+   "left": "monkey",
+   "right": "dog"
+  },
+  "labels": [
+   "CHEAP",
+   "QUALITY"
+  ],
+  "hook": "Cheap gets expensive fast.",
+  "caption": "Cheap gets expensive fast.\n\nPay once for good or forever for bad.\n\nWould you risk it like the dog did?",
+  "hashtags": [
+   "money",
+   "quality",
+   "smartmoney",
+   "lifelessons",
+   "motivation"
+  ],
+  "coverText": "SO CHEAP",
+  "coverT": 24.83,
+  "dur": 39,
+  "style": "phonk",
+  "musicMood": "fight",
+  "song": null,
+  "scheduledAt": "2026-12-30T09:15:00.000Z",
+  "slotKey": "2026-12-30T15:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Trying something less tested: \"money\" with monkey vs dog.",
+  "sig": "639832129210"
+ },
+ {
+  "id": "paysoff1-20261230-1800-bud",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-volcano-boulder-rocket-snacks",
+  "theme": "habits",
+  "seed": 112937181,
+  "cast": {
+   "left": "beaver",
+   "right": "lion"
+  },
+  "labels": [
+   "ENOUGH",
+   "TOO MUCH"
+  ],
+  "hook": "He did the work, then he took off.",
+  "caption": "He did the work, then he took off.\n\nNobody clapped when he built a rocket.\n\nHe did the work, then he took off.\n\nCheat day or cheat week?\n\nDid you see that ending coming?",
+  "hashtags": [
+   "health",
+   "healthyhabits",
+   "food",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "SO FULL",
+  "coverT": 25,
+  "dur": 39.17,
+  "style": "phonk",
+  "musicMood": "drift",
+  "song": null,
+  "scheduledAt": "2026-12-30T12:15:00.000Z",
+  "slotKey": "2026-12-30T18:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Kept in the mix for variety; \"habits\" stories did about average or below so far (2 measured).",
+  "sig": "101f517e4ba5"
+ },
+ {
+  "id": "paysoff1-20261230-2030-bfx",
+  "pageId": "paysoff1",
+  "storyId": "long-temper-vs-cool",
+  "theme": "anger",
+  "seed": 779074475,
+  "cast": {
+   "left": "raccoon",
+   "right": "fox"
+  },
+  "labels": [
+   "COOL",
+   "TEMPER"
+  ],
+  "hook": "His temper boiled over.",
+  "caption": "His temper boiled over.\n\nHe broke the jar and wore what was inside.\n\nHow fast do you cool down?\n\nWhich one are you on a normal Monday?",
+  "hashtags": [
+   "anger",
+   "selfcontrol",
+   "calm",
+   "emotions",
+   "motivation"
+  ],
+  "coverText": "BLEW UP",
+  "coverT": 24.93,
+  "dur": 39.1,
+  "style": "trap",
+  "musicMood": "gym",
+  "song": null,
+  "scheduledAt": "2026-12-30T14:45:00.000Z",
+  "slotKey": "2026-12-30T20:30",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"anger\".",
+  "sig": "0bfb40034755"
+ },
+ {
+  "id": "paysoff1-20261230-2230-9jf",
+  "pageId": "paysoff1",
+  "storyId": "long-selfie-vs-help",
+  "theme": "teamwork",
+  "seed": 1990402071,
+  "cast": {
+   "left": "tiger",
+   "right": "frog"
+  },
+  "labels": [
+   "WE",
+   "ME"
+  ],
+  "hook": "He posed. They pushed.",
+  "caption": "He posed. They pushed.\n\nMe is small. We is strong.\n\nWhat would you have done in the tiger’s place?",
+  "hashtags": [
+   "teamwork",
+   "friendship",
+   "together",
+   "leadership",
+   "motivation"
+  ],
+  "coverText": "ONE FOR ME",
+  "coverT": 24.63,
+  "dur": 37.2,
+  "style": "epic",
+  "musicMood": "hype",
+  "song": null,
+  "scheduledAt": "2026-12-30T16:45:00.000Z",
+  "slotKey": "2026-12-30T22:30",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"teamwork\".",
+  "sig": "da132b33c9a9"
+ },
+ {
+  "id": "paysoff1-20261230-2350-zar",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-snow-chicken-dome-cardboard",
+  "theme": "honesty",
+  "seed": 1981539559,
+  "cast": {
+   "left": "bear",
+   "right": "rabbit"
+  },
+  "labels": [
+   "CHEAP",
+   "QUALITY"
+  ],
+  "hook": "Pick a side before the giant chicken does.",
+  "caption": "Pick a side before the giant chicken does.\n\nHe saw the giant chicken and took the shortcut.\n\nPanel by panel, he stayed safe.\n\nWhen did a shortcut cost you?\n\nWhich one are you on a normal Monday?",
+  "hashtags": [
+   "patience",
+   "quality",
+   "honesty",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "TOO CHEAP",
+  "coverT": 24.66,
+  "dur": 37.23,
+  "style": "epic",
+  "musicMood": "battle",
+  "song": null,
+  "scheduledAt": "2026-12-30T18:05:00.000Z",
+  "slotKey": "2026-12-30T23:50",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Trying something less tested: \"honesty\" with bear vs rabbit.",
+  "sig": "514115d92bba"
  }
 ]
