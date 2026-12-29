@@ -1325,15 +1325,16 @@
   "song": null,
   "scheduledAt": "2026-12-29T21:00:00.000Z",
   "slotKey": "2026-12-29T16:00",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Trying something less tested: \"anger\" with beaver vs panda.",
-  "sig": "99783ed0de67"
+  "sig": "99783ed0de67",
+  "lockedAt": "2026-12-29T20:38:41.549Z"
  },
  {
   "id": "paysoff1-20261229-2100-qwb",
