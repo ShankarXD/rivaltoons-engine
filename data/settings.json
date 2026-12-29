@@ -18,6 +18,6 @@
  "songMode": "auto",
  "aiKeySecret": "GEMINI_API_KEY",
  "aiModel": "gemini-flash-latest",
- "exploreRate": 0.25,
+ "exploreRate": 0.15,
  "minHoursBeforeScoring": 20
 }

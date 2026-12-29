@@ -7,23 +7,18 @@
   "metaId": "17841471828019729",
   "tokenSecret": "TOKEN_PAGE_1",
   "enabled": true,
-  "reelsPerDay": 7,
+  "reelsPerDay": 3,
   "timezone": "America/New_York",
   "slots": [
-   "07:00",
-   "09:00",
-   "13:00",
-   "15:00",
-   "19:00",
-   "21:00",
-   "23:00"
+   "11:00",
+   "16:00",
+   "21:00"
   ],
   "themes": null,
   "accent": "#ff5a36",
-  "postsPerDay": 2,
+  "postsPerDay": 1,
   "postSlots": [
-   "11:00",
-   "17:00"
+   "07:00"
   ]
  },
  {
@@ -34,16 +29,12 @@
   "metaId": "1552631371262600",
   "tokenSecret": "TOKEN_PAGE_1",
   "enabled": false,
-  "reelsPerDay": 7,
+  "reelsPerDay": 3,
   "timezone": "America/New_York",
   "slots": [
-   "07:00",
-   "09:00",
-   "13:00",
-   "15:00",
-   "19:00",
-   "21:00",
-   "23:00"
+   "11:00",
+   "16:00",
+   "21:00"
   ],
   "themes": null,
   "accent": "#2f6fd0"

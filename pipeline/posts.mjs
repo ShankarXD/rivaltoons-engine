@@ -28,7 +28,7 @@ export async function planPosts({ now = Date.now() } = {}) {
         slotsOf(p).forEach((hm, i) => {
           const at = slotTime(date, hm, p.timezone), slotKey = `${date}T${hm}`;
           if (at < now + 10 * 60e3 || mine.some(x => x.slotKey === slotKey)) return;
-          const type = i % 2 === 0 ? 'comic' : CYCLE[n % CYCLE.length], key = next(type), c = post(key); if (!c) return;
+          const type = (i + (slotsOf(p).length < 2 ? n : 0)) % 2 === 0 ? 'comic' : CYCLE[n % CYCLE.length], key = next(type), c = post(key); if (!c) return;
           used.set(key, at);
           const x = { id: `${p.id}-post-${slotKey.replace(/\D/g, '')}`, pageId: p.id, key, type, title: c.title, slides: c.slides.length, caption: c.caption, hashtags: c.hashtags, slotKey, scheduledAt: new Date(at).toISOString(), status: 'planned', attempts: 0, error: null, permalink: null, mediaId: null, creationId: null, coverUrl: null, publishedAt: null };
           st.posts.push(x); mine.push(x); made++;
