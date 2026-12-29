@@ -1674,5 +1674,52 @@
    "kbps": 1217,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261229-0915-wjf",
+  "pageId": "paysoff1",
+  "storyId": "long-quit-vs-steady",
+  "theme": "consistency",
+  "seed": 1136143573,
+  "cast": {
+   "left": "panda",
+   "right": "beaver"
+  },
+  "labels": [
+   "QUIT",
+   "KEEP ON"
+  ],
+  "hook": "He stopped at day one.",
+  "caption": "He stopped at day one.\n\nOne stopped. One kept digging and found gold. ⛏️\n\nWhat did you quit too early?\n\nWho played this smarter, the panda or the beaver?",
+  "hashtags": [
+   "consistency",
+   "nevergiveup",
+   "persistence",
+   "discipline",
+   "motivation"
+  ],
+  "coverText": "DAY ONE ONLY",
+  "coverT": 24.79,
+  "dur": 38.96,
+  "style": "epic",
+  "musicMood": "bass drop",
+  "song": {
+   "id": "556944786364191",
+   "title": "Battle Ska",
+   "artist": "Jamie West-Oram"
+  },
+  "scheduledAt": "2026-12-29T03:30:00.000Z",
+  "slotKey": "2026-12-29T09:15",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhhJcjDh-qM/",
+  "mediaId": "18223909678361105",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-29/paysoff1-20261229-0915-wjf/cover.jpg",
+  "publishedAt": "2026-12-29T03:49:07.173Z",
+  "why": "Not enough results yet, so this is a fair test of \"consistency\".",
+  "sig": "2581f49402b2",
+  "creationId": "17907475569394268",
+  "metrics": null
  }
 ]
