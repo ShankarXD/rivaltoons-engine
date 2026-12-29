@@ -1322,7 +1322,11 @@
   "dur": 39.21,
   "style": "trap",
   "musicMood": "fight",
-  "song": null,
+  "song": {
+   "id": "1071923010640347",
+   "title": "Fight Or Flight",
+   "artist": "Adam Griffith"
+  },
   "scheduledAt": "2026-12-29T21:00:00.000Z",
   "slotKey": "2026-12-29T16:00",
   "status": "rendering",
@@ -1330,11 +1334,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-29/paysoff1-20261229-1600-ub1/cover.jpg",
   "publishedAt": null,
   "why": "Trying something less tested: \"anger\" with beaver vs panda.",
   "sig": "99783ed0de67",
-  "lockedAt": "2026-12-29T20:38:41.549Z"
+  "lockedAt": "2026-12-29T20:38:41.549Z",
+  "creationId": "17907650034394268"
  },
  {
   "id": "paysoff1-20261229-2100-qwb",
