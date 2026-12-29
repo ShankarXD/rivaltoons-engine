@@ -280,7 +280,7 @@
   ],
   "slotKey": "2026-12-29T07:00",
   "scheduledAt": "2026-12-29T12:00:00.000Z",
-  "status": "rendering",
+  "status": "failed",
   "attempts": 3,
   "error": "POST 17841471828019729/media_publish: Application request limit reached - We restrict certain activity to protect our community. Tell us if you think that we've made a mistake. (code 4/2207051)",
   "permalink": null,
@@ -288,7 +288,7 @@
   "creationId": "17907563223394268",
   "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-29/paysoff1-post-202612290700/1.jpg",
   "publishedAt": null,
-  "lockedAt": "2026-12-29T12:28:49.466Z"
+  "lockedAt": null
  },
  {
   "id": "paysoff1-post-202612300700",
