@@ -35,7 +35,7 @@
    "artist": "Trout Recording"
   },
   "scheduledAt": "2026-12-26T01:00:00.000Z",
-  "slotKey": "2026-12-26T06:45",
+  "slotKey": "2026-12-25T20:00",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -83,7 +83,7 @@
    "artist": "Jumbo"
   },
   "scheduledAt": "2026-12-26T03:30:00.000Z",
-  "slotKey": "2026-12-26T09:15",
+  "slotKey": "2026-12-25T22:30",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -132,7 +132,7 @@
    "artist": "SooK"
   },
   "scheduledAt": "2026-12-26T06:15:00.000Z",
-  "slotKey": "2026-12-26T12:00",
+  "slotKey": "2026-12-26T01:15",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -178,7 +178,7 @@
    "artist": "Trout Recording"
   },
   "scheduledAt": "2026-12-26T09:15:00.000Z",
-  "slotKey": "2026-12-26T15:00",
+  "slotKey": "2026-12-26T04:15",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -224,7 +224,7 @@
    "artist": "Fellow Travelers"
   },
   "scheduledAt": "2026-12-26T12:15:00.000Z",
-  "slotKey": "2026-12-26T18:00",
+  "slotKey": "2026-12-26T07:15",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -270,7 +270,7 @@
    "artist": "Mike Floss"
   },
   "scheduledAt": "2026-12-26T14:45:00.000Z",
-  "slotKey": "2026-12-26T20:30",
+  "slotKey": "2026-12-26T09:45",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -316,7 +316,7 @@
    "artist": "Tony Dark Eyes"
   },
   "scheduledAt": "2026-12-26T16:45:00.000Z",
-  "slotKey": "2026-12-26T22:30",
+  "slotKey": "2026-12-26T11:45",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -362,7 +362,7 @@
    "artist": "Rocky Dawuni"
   },
   "scheduledAt": "2026-12-26T18:05:00.000Z",
-  "slotKey": "2026-12-26T23:50",
+  "slotKey": "2026-12-26T13:05",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -408,7 +408,7 @@
    "artist": "Jumbo"
   },
   "scheduledAt": "2026-12-27T01:00:00.000Z",
-  "slotKey": "2026-12-27T06:45",
+  "slotKey": "2026-12-26T20:00",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -454,7 +454,7 @@
    "artist": "Tony Dark Eyes"
   },
   "scheduledAt": "2026-12-27T03:30:00.000Z",
-  "slotKey": "2026-12-27T09:15",
+  "slotKey": "2026-12-26T22:30",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -500,7 +500,7 @@
    "artist": "Jumbo"
   },
   "scheduledAt": "2026-12-27T06:15:00.000Z",
-  "slotKey": "2026-12-27T12:00",
+  "slotKey": "2026-12-27T01:15",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -546,7 +546,7 @@
    "artist": "Golden Braid Productions"
   },
   "scheduledAt": "2026-12-27T09:15:00.000Z",
-  "slotKey": "2026-12-27T15:00",
+  "slotKey": "2026-12-27T04:15",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -592,7 +592,7 @@
    "artist": "bbox"
   },
   "scheduledAt": "2026-12-27T12:15:00.000Z",
-  "slotKey": "2026-12-27T18:00",
+  "slotKey": "2026-12-27T07:15",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -638,7 +638,7 @@
    "artist": "Giulio Cercato"
   },
   "scheduledAt": "2026-12-27T14:45:00.000Z",
-  "slotKey": "2026-12-27T20:30",
+  "slotKey": "2026-12-27T09:45",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -684,7 +684,7 @@
    "artist": "Tony Dark Eyes"
   },
   "scheduledAt": "2026-12-27T16:45:00.000Z",
-  "slotKey": "2026-12-27T22:30",
+  "slotKey": "2026-12-27T11:45",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -730,7 +730,7 @@
    "artist": "Giulio Cercato"
   },
   "scheduledAt": "2026-12-27T18:05:00.000Z",
-  "slotKey": "2026-12-27T23:50",
+  "slotKey": "2026-12-27T13:05",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -776,7 +776,7 @@
    "artist": "Bloom"
   },
   "scheduledAt": "2026-12-28T01:00:00.000Z",
-  "slotKey": "2026-12-28T06:45",
+  "slotKey": "2026-12-27T20:00",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -822,7 +822,7 @@
    "artist": "Lyle Workman"
   },
   "scheduledAt": "2026-12-28T03:30:00.000Z",
-  "slotKey": "2026-12-28T09:15",
+  "slotKey": "2026-12-27T22:30",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -868,7 +868,7 @@
    "artist": "Bloom"
   },
   "scheduledAt": "2026-12-28T06:15:00.000Z",
-  "slotKey": "2026-12-28T12:00",
+  "slotKey": "2026-12-28T01:15",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -914,7 +914,7 @@
    "artist": "Jumbo"
   },
   "scheduledAt": "2026-12-28T09:15:00.000Z",
-  "slotKey": "2026-12-28T15:00",
+  "slotKey": "2026-12-28T04:15",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -960,7 +960,7 @@
    "artist": "G7MBL3"
   },
   "scheduledAt": "2026-12-28T12:15:00.000Z",
-  "slotKey": "2026-12-28T18:00",
+  "slotKey": "2026-12-28T07:15",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -1006,7 +1006,7 @@
    "artist": "d.higgs"
   },
   "scheduledAt": "2026-12-28T14:45:00.000Z",
-  "slotKey": "2026-12-28T20:30",
+  "slotKey": "2026-12-28T09:45",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -1052,7 +1052,7 @@
    "artist": "ill Think in ink"
   },
   "scheduledAt": "2026-12-28T16:45:00.000Z",
-  "slotKey": "2026-12-28T22:30",
+  "slotKey": "2026-12-28T11:45",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -1098,7 +1098,7 @@
    "artist": "Afterlight"
   },
   "scheduledAt": "2026-12-28T18:05:00.000Z",
-  "slotKey": "2026-12-28T23:50",
+  "slotKey": "2026-12-28T13:05",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -1144,7 +1144,7 @@
    "artist": "cloud cover"
   },
   "scheduledAt": "2026-12-29T01:00:00.000Z",
-  "slotKey": "2026-12-29T06:45",
+  "slotKey": "2026-12-28T20:00",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -1190,7 +1190,7 @@
    "artist": "Jamie West-Oram"
   },
   "scheduledAt": "2026-12-29T03:30:00.000Z",
-  "slotKey": "2026-12-29T09:15",
+  "slotKey": "2026-12-28T22:30",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -1236,7 +1236,7 @@
    "artist": "Shanice"
   },
   "scheduledAt": "2026-12-29T06:15:00.000Z",
-  "slotKey": "2026-12-29T12:00",
+  "slotKey": "2026-12-29T01:15",
   "status": "published",
   "attempts": 1,
   "error": null,
@@ -1247,538 +1247,5 @@
   "why": "Not enough results yet, so this is a fair test of \"preparation\".",
   "sig": "0d4b5f4ebf8a",
   "creationId": "17907496593394268"
- },
- {
-  "id": "paysoff1-20261229-1500-7o1",
-  "pageId": "paysoff1",
-  "storyId": "long-auto-highway-boulder-kite-coffee",
-  "theme": "sleep",
-  "seed": 1635283206,
-  "cast": {
-   "left": "cat",
-   "right": "dog"
-  },
-  "labels": [
-   "STRESS",
-   "LIFT OFF"
-  ],
-  "hook": "He had time. He spent it living on coffee.",
-  "caption": "He had time. He spent it living on coffee.\n\nWho survives the boulder?\n\nThe same wind that knocks you down can lift you.\n\nHow many hours did you sleep?\n\nWhat was the exact moment it went wrong?",
-  "hashtags": [
-   "sleep",
-   "burnout",
-   "selfcare",
-   "motivation",
-   "cartoon"
-  ],
-  "coverText": "NO SLEEP",
-  "coverT": 25,
-  "dur": 39.17,
-  "style": "drift",
-  "musicMood": "epic cinematic",
-  "song": null,
-  "scheduledAt": "2026-12-29T09:15:00.000Z",
-  "slotKey": "2026-12-29T15:00",
-  "status": "planned",
-  "attempts": 0,
-  "error": null,
-  "permalink": null,
-  "mediaId": null,
-  "coverUrl": null,
-  "publishedAt": null,
-  "why": "Not enough results yet, so this is a fair test of \"sleep\".",
-  "sig": "b3d7d93d85ca"
- },
- {
-  "id": "paysoff1-20261229-1800-7v8",
-  "pageId": "paysoff1",
-  "storyId": "long-auto-desk-trash-kite-shopping",
-  "theme": "discipline",
-  "seed": 1529360387,
-  "cast": {
-   "left": "panda",
-   "right": "penguin"
-  },
-  "labels": [
-   "TODAY",
-   "FUTURE"
-  ],
-  "hook": "Same trash ball. Two very different plans.",
-  "caption": "Same trash ball. Two very different plans.\n\nLater always sends the bill.\n\nThe same wind that knocks you down can lift you.\n\nWhat was your worst purchase?\n\nDid you see that ending coming?",
-  "hashtags": [
-   "money",
-   "saving",
-   "budget",
-   "motivation",
-   "cartoon"
-  ],
-  "coverText": "ADD TO CART",
-  "coverT": 24.85,
-  "dur": 39.02,
-  "style": "epic",
-  "musicMood": "hype",
-  "song": null,
-  "scheduledAt": "2026-12-29T12:15:00.000Z",
-  "slotKey": "2026-12-29T18:00",
-  "status": "planned",
-  "attempts": 0,
-  "error": null,
-  "permalink": null,
-  "mediaId": null,
-  "coverUrl": null,
-  "publishedAt": null,
-  "why": "Not enough results yet, so this is a fair test of \"discipline\".",
-  "sig": "7e0b0a6e29e2"
- },
- {
-  "id": "paysoff1-20261229-2030-ock",
-  "pageId": "paysoff1",
-  "storyId": "long-auto-desert-safe-dome-binoculars",
-  "theme": "focus",
-  "seed": 1793540227,
-  "cast": {
-   "left": "beaver",
-   "right": "raccoon"
-  },
-  "labels": [
-   "PROTECT",
-   "COPY"
-  ],
-  "hook": "Watch who is still smiling after the giant safe.",
-  "caption": "Watch who is still smiling after the giant safe.\n\nOne bad habit. One giant safe.\n\nEnvy never built anything.\n\nWho do you compare yourself to?\n\nWhat was the exact moment it went wrong?",
-  "hashtags": [
-   "comparison",
-   "confidence",
-   "selfgrowth",
-   "motivation",
-   "cartoon"
-  ],
-  "coverText": "COPY CAT",
-  "coverT": 24.81,
-  "dur": 38.98,
-  "style": "epic",
-  "musicMood": "rage",
-  "song": null,
-  "scheduledAt": "2026-12-29T14:45:00.000Z",
-  "slotKey": "2026-12-29T20:30",
-  "status": "planned",
-  "attempts": 0,
-  "error": null,
-  "permalink": null,
-  "mediaId": null,
-  "coverUrl": null,
-  "publishedAt": null,
-  "why": "Not enough results yet, so this is a fair test of \"focus\".",
-  "sig": "650578bde5c1"
- },
- {
-  "id": "paysoff1-20261229-2230-4l3",
-  "pageId": "paysoff1",
-  "storyId": "long-lie-vs-own",
-  "theme": "honesty",
-  "seed": 503486886,
-  "cast": {
-   "left": "rabbit",
-   "right": "dog"
-  },
-  "labels": [
-   "OWN UP",
-   "LIE"
-  ],
-  "hook": "He pointed. It dripped.",
-  "caption": "He pointed. It dripped.\n\nA small lie grows until it swallows you. 🟢\n\nWhat is harder: the truth or the cover-up?\n\nWhich one are you on a normal Monday?",
-  "hashtags": [
-   "honesty",
-   "truth",
-   "trust",
-   "integrity",
-   "motivation"
-  ],
-  "coverText": "STICKY STORY",
-  "coverT": 24.74,
-  "dur": 38.91,
-  "style": "epic",
-  "musicMood": "epic",
-  "song": null,
-  "scheduledAt": "2026-12-29T16:45:00.000Z",
-  "slotKey": "2026-12-29T22:30",
-  "status": "planned",
-  "attempts": 0,
-  "error": null,
-  "permalink": null,
-  "mediaId": null,
-  "coverUrl": null,
-  "publishedAt": null,
-  "why": "Not enough results yet, so this is a fair test of \"honesty\".",
-  "sig": "539c68da444a"
- },
- {
-  "id": "paysoff1-20261229-2350-hhj",
-  "pageId": "paysoff1",
-  "storyId": "long-greedy-vs-ready",
-  "theme": "planning",
-  "seed": 1163371450,
-  "cast": {
-   "left": "fox",
-   "right": "sloth"
-  },
-  "labels": [
-   "READY",
-   "GREEDY"
-  ],
-  "hook": "The floor shook. He kept counting.",
-  "caption": "The floor shook. He kept counting.\n\nPlan your exit before your party.\n\nSave this for the day you have to choose.",
-  "hashtags": [
-   "planning",
-   "money",
-   "greed",
-   "strategy",
-   "motivation"
-  ],
-  "coverText": "SO SHINY",
-  "coverT": 24.9,
-  "dur": 37.47,
-  "style": "epic",
-  "musicMood": "hype",
-  "song": null,
-  "scheduledAt": "2026-12-29T18:05:00.000Z",
-  "slotKey": "2026-12-29T23:50",
-  "status": "planned",
-  "attempts": 0,
-  "error": null,
-  "permalink": null,
-  "mediaId": null,
-  "coverUrl": null,
-  "publishedAt": null,
-  "why": "Not enough results yet, so this is a fair test of \"planning\".",
-  "sig": "1ffc6a7f6a48"
- },
- {
-  "id": "paysoff1-20261230-0645-nob",
-  "pageId": "paysoff1",
-  "storyId": "long-hate-vs-love",
-  "theme": "kindness",
-  "seed": 1490408928,
-  "cast": {
-   "left": "beaver",
-   "right": "panda"
-  },
-  "labels": [
-   "LOVE",
-   "HATE"
-  ],
-  "hook": "The monster was only hungry.",
-  "caption": "The monster was only hungry.\n\nKindness is a strategy.\n\nWhat would you have done in the beaver’s place?",
-  "hashtags": [
-   "kindness",
-   "love",
-   "empathy",
-   "peace",
-   "motivation"
-  ],
-  "coverText": "BE NICE",
-  "coverT": 25.02,
-  "dur": 39.19,
-  "style": "drift",
-  "musicMood": "workout",
-  "song": null,
-  "scheduledAt": "2026-12-30T01:00:00.000Z",
-  "slotKey": "2026-12-30T06:45",
-  "status": "planned",
-  "attempts": 0,
-  "error": null,
-  "permalink": null,
-  "mediaId": null,
-  "coverUrl": null,
-  "publishedAt": null,
-  "why": "Trying something less tested: \"kindness\" with beaver vs panda.",
-  "sig": "b3d69632b5c4"
- },
- {
-  "id": "paysoff1-20261230-0915-xqe",
-  "pageId": "paysoff1",
-  "storyId": "long-auto-jungle-goo-beanstalk-coffee",
-  "theme": "sleep",
-  "seed": 1586162905,
-  "cast": {
-   "left": "sloth",
-   "right": "tiger"
-  },
-  "labels": [
-   "OVERDRIVE",
-   "WATER IT"
-  ],
-  "hook": "Water it daily and one day it carries you.",
-  "caption": "Water it daily and one day it carries you.\n\nTired is not a trophy.\n\nWater it daily and one day it carries you.\n\nWhat is your battery at right now?\n\nWhich side would you pick, OVERDRIVE or WATER IT?",
-  "hashtags": [
-   "sleep",
-   "burnout",
-   "selfcare",
-   "motivation",
-   "cartoon"
-  ],
-  "coverText": "CUP NUMBER 9",
-  "coverT": 25.01,
-  "dur": 37.58,
-  "style": "epic",
-  "musicMood": "drift",
-  "song": null,
-  "scheduledAt": "2026-12-30T03:30:00.000Z",
-  "slotKey": "2026-12-30T09:15",
-  "status": "planned",
-  "attempts": 0,
-  "error": null,
-  "permalink": null,
-  "mediaId": null,
-  "coverUrl": null,
-  "publishedAt": null,
-  "why": "Not enough results yet, so this is a fair test of \"sleep\".",
-  "sig": "2e2bf629f186"
- },
- {
-  "id": "paysoff1-20261230-1200-hmr",
-  "pageId": "paysoff1",
-  "storyId": "long-hide-vs-fight",
-  "theme": "courage",
-  "seed": 1950844796,
-  "cast": {
-   "left": "wolf",
-   "right": "cat"
-  },
-  "labels": [
-   "FIGHT",
-   "HIDE"
-  ],
-  "hook": "Courage is scared but moving.",
-  "caption": "Courage is scared but moving.\n\nYou do not need less fear. You need a bigger suit.\n\nWhat was the exact moment it went wrong?",
-  "hashtags": [
-   "courage",
-   "fear",
-   "bravery",
-   "strong",
-   "motivation"
-  ],
-  "coverText": "TOO BIG?",
-  "coverT": 24.62,
-  "dur": 38.79,
-  "style": "trap",
-  "musicMood": "drift",
-  "song": null,
-  "scheduledAt": "2026-12-30T06:15:00.000Z",
-  "slotKey": "2026-12-30T12:00",
-  "status": "planned",
-  "attempts": 0,
-  "error": null,
-  "permalink": null,
-  "mediaId": null,
-  "coverUrl": null,
-  "publishedAt": null,
-  "why": "Not enough results yet, so this is a fair test of \"courage\".",
-  "sig": "d48f3bc4ef18"
- },
- {
-  "id": "paysoff1-20261230-1500-5yc",
-  "pageId": "paysoff1",
-  "storyId": "long-cheap-vs-quality",
-  "theme": "money",
-  "seed": 1336876437,
-  "cast": {
-   "left": "monkey",
-   "right": "dog"
-  },
-  "labels": [
-   "CHEAP",
-   "QUALITY"
-  ],
-  "hook": "Cheap gets expensive fast.",
-  "caption": "Cheap gets expensive fast.\n\nPay once for good or forever for bad.\n\nWould you risk it like the dog did?",
-  "hashtags": [
-   "money",
-   "quality",
-   "smartmoney",
-   "lifelessons",
-   "motivation"
-  ],
-  "coverText": "SO CHEAP",
-  "coverT": 24.83,
-  "dur": 39,
-  "style": "phonk",
-  "musicMood": "fight",
-  "song": null,
-  "scheduledAt": "2026-12-30T09:15:00.000Z",
-  "slotKey": "2026-12-30T15:00",
-  "status": "planned",
-  "attempts": 0,
-  "error": null,
-  "permalink": null,
-  "mediaId": null,
-  "coverUrl": null,
-  "publishedAt": null,
-  "why": "Trying something less tested: \"money\" with monkey vs dog.",
-  "sig": "639832129210"
- },
- {
-  "id": "paysoff1-20261230-1800-bud",
-  "pageId": "paysoff1",
-  "storyId": "long-auto-volcano-boulder-rocket-snacks",
-  "theme": "habits",
-  "seed": 112937181,
-  "cast": {
-   "left": "beaver",
-   "right": "lion"
-  },
-  "labels": [
-   "ENOUGH",
-   "TOO MUCH"
-  ],
-  "hook": "He did the work, then he took off.",
-  "caption": "He did the work, then he took off.\n\nNobody clapped when he built a rocket.\n\nHe did the work, then he took off.\n\nCheat day or cheat week?\n\nDid you see that ending coming?",
-  "hashtags": [
-   "health",
-   "healthyhabits",
-   "food",
-   "motivation",
-   "cartoon"
-  ],
-  "coverText": "SO FULL",
-  "coverT": 25,
-  "dur": 39.17,
-  "style": "phonk",
-  "musicMood": "drift",
-  "song": null,
-  "scheduledAt": "2026-12-30T12:15:00.000Z",
-  "slotKey": "2026-12-30T18:00",
-  "status": "planned",
-  "attempts": 0,
-  "error": null,
-  "permalink": null,
-  "mediaId": null,
-  "coverUrl": null,
-  "publishedAt": null,
-  "why": "Kept in the mix for variety; \"habits\" stories did about average or below so far (2 measured).",
-  "sig": "101f517e4ba5"
- },
- {
-  "id": "paysoff1-20261230-2030-bfx",
-  "pageId": "paysoff1",
-  "storyId": "long-temper-vs-cool",
-  "theme": "anger",
-  "seed": 779074475,
-  "cast": {
-   "left": "raccoon",
-   "right": "fox"
-  },
-  "labels": [
-   "COOL",
-   "TEMPER"
-  ],
-  "hook": "His temper boiled over.",
-  "caption": "His temper boiled over.\n\nHe broke the jar and wore what was inside.\n\nHow fast do you cool down?\n\nWhich one are you on a normal Monday?",
-  "hashtags": [
-   "anger",
-   "selfcontrol",
-   "calm",
-   "emotions",
-   "motivation"
-  ],
-  "coverText": "BLEW UP",
-  "coverT": 24.93,
-  "dur": 39.1,
-  "style": "trap",
-  "musicMood": "gym",
-  "song": null,
-  "scheduledAt": "2026-12-30T14:45:00.000Z",
-  "slotKey": "2026-12-30T20:30",
-  "status": "planned",
-  "attempts": 0,
-  "error": null,
-  "permalink": null,
-  "mediaId": null,
-  "coverUrl": null,
-  "publishedAt": null,
-  "why": "Not enough results yet, so this is a fair test of \"anger\".",
-  "sig": "0bfb40034755"
- },
- {
-  "id": "paysoff1-20261230-2230-9jf",
-  "pageId": "paysoff1",
-  "storyId": "long-selfie-vs-help",
-  "theme": "teamwork",
-  "seed": 1990402071,
-  "cast": {
-   "left": "tiger",
-   "right": "frog"
-  },
-  "labels": [
-   "WE",
-   "ME"
-  ],
-  "hook": "He posed. They pushed.",
-  "caption": "He posed. They pushed.\n\nMe is small. We is strong.\n\nWhat would you have done in the tiger’s place?",
-  "hashtags": [
-   "teamwork",
-   "friendship",
-   "together",
-   "leadership",
-   "motivation"
-  ],
-  "coverText": "ONE FOR ME",
-  "coverT": 24.63,
-  "dur": 37.2,
-  "style": "epic",
-  "musicMood": "hype",
-  "song": null,
-  "scheduledAt": "2026-12-30T16:45:00.000Z",
-  "slotKey": "2026-12-30T22:30",
-  "status": "planned",
-  "attempts": 0,
-  "error": null,
-  "permalink": null,
-  "mediaId": null,
-  "coverUrl": null,
-  "publishedAt": null,
-  "why": "Not enough results yet, so this is a fair test of \"teamwork\".",
-  "sig": "da132b33c9a9"
- },
- {
-  "id": "paysoff1-20261230-2350-zar",
-  "pageId": "paysoff1",
-  "storyId": "long-auto-snow-chicken-dome-cardboard",
-  "theme": "honesty",
-  "seed": 1981539559,
-  "cast": {
-   "left": "bear",
-   "right": "rabbit"
-  },
-  "labels": [
-   "CHEAP",
-   "QUALITY"
-  ],
-  "hook": "Pick a side before the giant chicken does.",
-  "caption": "Pick a side before the giant chicken does.\n\nHe saw the giant chicken and took the shortcut.\n\nPanel by panel, he stayed safe.\n\nWhen did a shortcut cost you?\n\nWhich one are you on a normal Monday?",
-  "hashtags": [
-   "patience",
-   "quality",
-   "honesty",
-   "motivation",
-   "cartoon"
-  ],
-  "coverText": "TOO CHEAP",
-  "coverT": 24.66,
-  "dur": 37.23,
-  "style": "epic",
-  "musicMood": "battle",
-  "song": null,
-  "scheduledAt": "2026-12-30T18:05:00.000Z",
-  "slotKey": "2026-12-30T23:50",
-  "status": "planned",
-  "attempts": 0,
-  "error": null,
-  "permalink": null,
-  "mediaId": null,
-  "coverUrl": null,
-  "publishedAt": null,
-  "why": "Trying something less tested: \"honesty\" with bear vs rabbit.",
-  "sig": "514115d92bba"
  }
 ]

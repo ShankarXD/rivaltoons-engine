@@ -1,15 +1,15 @@
 // Post what is due. Usage: node pipeline/publish.mjs [--due]   (REEL_ITEM=<queue id> posts that item now)
 import fs from 'node:fs';
 import path from 'node:path';
-import { sleep, commitState, readJson, getSettings, tokenFor, log, redact, isMain, ROOT, HOUR } from './lib.mjs';
+import { sleep, commitState, readJson, getSettings, tokenFor, log, redact, isMain, ROOT, HOUR, GAP, lastOut, hold } from './lib.mjs';
 import { render, pushMedia } from './media.mjs';
 import { servedQuality, pickSong, igContainer, igPublish, igDetails, igState, fbUpload, fbFinish, fbState, fbDetails } from './meta.mjs';
 
-const WINDOW = 6 * HOUR, STALE = 75 * 60e3, MAX_ATTEMPTS = 3;
+const LEAD = 25 * 60e3, WINDOW = 6 * HOUR, STALE = 100 * 60e3, MAX_ATTEMPTS = 3;
 const stale = (i, now) => i.status === 'rendering' && now - Date.parse(i.lockedAt || 0) > STALE;
 
 /** Pure choice of work: { take:[ids], expire:[ids] }. */
-export function choose({ queue, pages, settings, now, only }) {
+export function choose({ queue, pages, settings, now, only, last = () => 0 }) {
   if (only) {
     const i = queue.find(q => q.id === only), p = pages.find(x => x.id === i?.pageId);
     return { take: i && p?.mode === 'engine' && (['planned', 'failed', 'skipped'].includes(i.status) || stale(i, now)) ? [i.id] : [], expire: [] };
@@ -17,10 +17,11 @@ export function choose({ queue, pages, settings, now, only }) {
   const take = [], expire = [], busy = new Set(queue.filter(i => i.status === 'rendering' && !stale(i, now)).map(i => i.pageId));
   for (const i of [...queue].sort((a, b) => String(a.scheduledAt).localeCompare(String(b.scheduledAt)))) {
     const at = Date.parse(i.scheduledAt), started = i.creationId || i.fbVideoId;
-    if (!(i.status === 'planned' ? at <= now : stale(i, now))) continue;
+    if (!(i.status === 'planned' ? at <= now + LEAD : stale(i, now))) continue;
     if (now - at > WINDOW && !started) { expire.push(i.id); continue; }
     const p = pages.find(x => x.id === i.pageId);
     if (settings.paused || !p?.enabled || p.mode !== 'engine' || !p.metaId || busy.has(p.id)) continue;
+    if (!started && last(p.id) + GAP > now + LEAD) continue; // too close to the last post, a later check takes it
     busy.add(p.id); take.push(i.id);
   }
   return { take, expire };
@@ -45,13 +46,13 @@ const finish = (item, extra) => commitState(`published ${item.id}`, st => {
   if (!st.history.some(h => h.id === item.id)) st.history.push({ ...structuredClone(i), metrics: null });
 });
 
-async function process1(item, page, settings, now) {
+async function process1(item, page, settings, now, only) {
   const token = await tokenFor(page), ig = page.type !== 'facebook', id = String(page.metaId);
   if (ig && item.creationId) {
     const s = await igState(token, item.creationId);
     if (s === 'published') return finish(item, await igDetails({ token, igId: id, item }));
     if (s === 'wait') throw new Error('Instagram is still processing the earlier upload');
-    if (s === 'ready') return finish(item, await igPublish({ token, igId: id, item, creationId: item.creationId }));
+    if (s === 'ready') return await hold(item, only), finish(item, await igPublish({ token, igId: id, item, creationId: item.creationId }));
     item = await patch(item.id, { creationId: null });
   }
   if (!ig && item.fbVideoId) {
@@ -69,11 +70,11 @@ async function process1(item, page, settings, now) {
   if (ig) {
     const c = await igContainer({ token, igId: id, item, files, urls, song });
     item = await patch(item.id, { creationId: c.id, song: c.song, coverUrl });
-    await finish(item, await igPublish({ token, igId: id, item, creationId: c.id }));
+    await hold(item, only); await finish(item, await igPublish({ token, igId: id, item, creationId: c.id }));
   } else {
     const videoId = await fbUpload({ token, pageId: id, file: files.full });
     item = await patch(item.id, { fbVideoId: videoId, coverUrl });
-    await finish(item, await fbFinish({ token, pageId: id, item, videoId, cover: files.cover }));
+    await hold(item, only); await finish(item, await fbFinish({ token, pageId: id, item, videoId, cover: files.cover }));
   }
   fs.rmSync(path.dirname(out), { recursive: true, force: true });
   if (ig) await recordQuality(token, item.id).catch(e => log('Quality check:', e));
@@ -81,7 +82,7 @@ async function process1(item, page, settings, now) {
 
 export async function runPublish({ only = process.env.REEL_ITEM || '', now = Date.now() } = {}) {
   const claimed = await commitState('publish: start', st => {
-    const { take, expire } = choose({ queue: st.queue, pages: st.pages, settings: getSettings(), now, only });
+    const { take, expire } = choose({ queue: st.queue, pages: st.pages, settings: getSettings(), now, only, last: lastOut });
     for (const i of st.queue) {
       if (expire.includes(i.id)) Object.assign(i, { status: 'skipped', error: 'Missed its time by more than 6 hours, so it was not posted.' });
       if (take.includes(i.id)) Object.assign(i, { status: 'rendering', attempts: (only ? 0 : i.attempts || 0) + 1, lockedAt: new Date().toISOString(), error: null });
@@ -93,7 +94,7 @@ export async function runPublish({ only = process.env.REEL_ITEM || '', now = Dat
   for (const item of claimed) {
     try {
       const page = readJson('pages').find(p => p.id === item.pageId);
-      await process1(item, page, getSettings(), now); log(`Published ${item.id}`);
+      await process1(item, page, getSettings(), now, only); log(`Published ${item.id}`);
     } catch (e) {
       failed++; log(`Failed ${item.id}:`, e);
       await patch(item.id, i => i.status === 'published' ? {} : { status: i.attempts >= MAX_ATTEMPTS ? 'failed' : 'planned', error: redact(e), lockedAt: null }, `retry ${item.id}`).catch(x => log(x));
@@ -104,7 +105,7 @@ export async function runPublish({ only = process.env.REEL_ITEM || '', now = Dat
 
 if (isMain(import.meta.url)) {
   if (process.argv.includes('--due')) {
-    const only = process.env.REEL_ITEM || '', w = choose({ queue: readJson('queue'), pages: readJson('pages'), settings: getSettings(), now: Date.now(), only });
+    const only = process.env.REEL_ITEM || '', w = choose({ queue: readJson('queue'), pages: readJson('pages'), settings: getSettings(), now: Date.now(), only, last: lastOut });
     const due = w.take.length + w.expire.length > 0; log(`due=${due}`);
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `due=${due}\n`);
   } else runPublish().then(r => { if (r.failed) process.exitCode = 1; }, e => { log(e); process.exitCode = 1; });

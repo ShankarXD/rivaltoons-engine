@@ -1,11 +1,11 @@
 // Image posts (swipe comics, tips, quizzes, quotes) next to the reels. Own state file and own runs, so nothing here can hold up a reel.
 import fs from 'node:fs';
 import path from 'node:path';
-import { commitState, readJson, getSettings, tokenFor, graph, log, redact, sleep, isMain, ROOT, HOUR, DAY } from './lib.mjs';
+import { commitState, readJson, getSettings, tokenFor, graph, log, redact, sleep, isMain, ROOT, HOUR, DAY, GAP, lastOut, hold } from './lib.mjs';
 import { pushMedia } from './media.mjs';
 import { fullCaption, igState, igPublish, igDetails } from './meta.mjs';
 
-const WINDOW = 8 * HOUR, STALE = 40 * 60e3, MAX = 3, CYCLE = ['tips', 'quote', 'which', 'quote'];
+const LEAD = 15 * 60e3, WINDOW = 1.5 * HOUR, STALE = 40 * 60e3, MAX = 3, CYCLE = ['tips', 'quote', 'which', 'quote'];
 const isPostPage = p => p.type === 'instagram' && p.mode === 'engine' && p.enabled && p.metaId && (p.postsPerDay ?? 2) > 0;
 const slotsOf = p => (p.postSlots?.length ? p.postSlots : ['10:40', '19:10']).slice(0, p.postsPerDay ?? 2);
 const local = (t, tz) => Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(t).map(x => [x.type, x.value]));
@@ -44,7 +44,8 @@ export const duePost = (posts, pages, settings, now, only) => [...posts].sort((a
   const p = pages.find(q => q.id === x.pageId); if (!p) return false;
   if (only) return x.id === only && (['planned', 'failed', 'skipped'].includes(x.status) || stale(x, now));
   if (settings.paused || !isPostPage(p)) return false;
-  return (x.status === 'planned' && Date.parse(x.scheduledAt) <= now && now - Date.parse(x.scheduledAt) <= WINDOW) || stale(x, now);
+  if (!x.creationId && lastOut(x.pageId) + GAP > now + LEAD) return false; // never on top of the last reel
+  return (x.status === 'planned' && Date.parse(x.scheduledAt) <= now + LEAD && now - Date.parse(x.scheduledAt) <= WINDOW) || stale(x, now);
 });
 const patch = (id, change, msg) => commitState(msg, st => { const x = st.posts.find(q => q.id === id); if (x) Object.assign(x, typeof change === 'function' ? change(x) : change); return x && structuredClone(x); });
 async function ready(token, id) {
@@ -77,12 +78,12 @@ export async function publishPost({ now = Date.now(), only = process.env.POST_IT
     if (item.creationId) { // an earlier run stopped half-way: ask Instagram before doing anything again
       const s = await igState(token, item.creationId);
       if (s === 'published') return done(await igDetails({ token, igId, item }));
-      if (s === 'ready') return done(await igPublish({ token, igId, item, creationId: item.creationId }));
+      if (s === 'ready') return await hold(item, only), done(await igPublish({ token, igId, item, creationId: item.creationId }));
     }
     const files = await draw(item), urls = await pushMedia(item.id, files, { now });
     const creationId = await buildContainer(token, igId, item, files.map(f => urls[f.name]));
     item = await patch(item.id, { creationId, coverUrl: urls['1.jpg'] }, `post ready ${item.id}`);
-    return await done(await igPublish({ token, igId, item, creationId }));
+    await hold(item, only); return await done(await igPublish({ token, igId, item, creationId }));
   } catch (e) {
     log('Image post failed:', e);
     await patch(item.id, x => x.status === 'published' ? {} : { status: x.attempts >= MAX ? 'failed' : 'planned', error: redact(e), lockedAt: null }, `post retry ${item.id}`).catch(x => log(x));

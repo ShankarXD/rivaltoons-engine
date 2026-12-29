@@ -18,7 +18,7 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 100
     env:
       REEL_GIT: '1'
       REEL_BRANCH: ${{ github.event.repository.default_branch || 'main' }}

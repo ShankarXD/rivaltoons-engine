@@ -7,20 +7,24 @@
   "metaId": "17841471828019729",
   "tokenSecret": "TOKEN_PAGE_1",
   "enabled": true,
-  "reelsPerDay": 8,
-  "timezone": "Asia/Kathmandu",
+  "reelsPerDay": 7,
+  "timezone": "America/New_York",
   "slots": [
-   "06:45",
-   "09:15",
-   "12:00",
+   "07:00",
+   "09:00",
+   "13:00",
    "15:00",
-   "18:00",
-   "20:30",
-   "22:30",
-   "23:50"
+   "19:00",
+   "21:00",
+   "23:00"
   ],
   "themes": null,
-  "accent": "#ff5a36"
+  "accent": "#ff5a36",
+  "postsPerDay": 2,
+  "postSlots": [
+   "11:00",
+   "17:00"
+  ]
  },
  {
   "id": "paysoff1-fb",
@@ -31,15 +35,15 @@
   "tokenSecret": "TOKEN_PAGE_1",
   "enabled": false,
   "reelsPerDay": 7,
-  "timezone": "Asia/Kathmandu",
+  "timezone": "America/New_York",
   "slots": [
-   "07:30",
-   "10:00",
+   "07:00",
+   "09:00",
    "13:00",
-   "16:00",
+   "15:00",
    "19:00",
-   "21:15",
-   "23:10"
+   "21:00",
+   "23:00"
   ],
   "themes": null,
   "accent": "#2f6fd0"

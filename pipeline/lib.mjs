@@ -161,6 +161,14 @@ export async function tokenFor(page) {
 
 // ---------- time, randomness ----------
 export const HOUR = 36e5, DAY = 864e5;
+/** Breathing room: nothing new on a page until its last post has had about two hours to itself. */
+export const GAP = 115 * 60e3;
+export const lastOut = pageId => Math.max(0, ...[...readJson('history'), ...readJson('queue'), ...readJson('posts')].filter(x => x.pageId === pageId && x.publishedAt).map(x => Date.parse(x.publishedAt)));
+/** Made early, published at its exact time. The wait is capped, so a job can never hang. */
+export async function hold(item, only) {
+  if (only) return; const w = Math.max(Date.parse(item.scheduledAt), lastOut(item.pageId) + GAP) - Date.now();
+  if (w > 0) { log(`Ready, waiting ${Math.round(w / 60e3)} min.`); await sleep(Math.min(w, 45 * 60e3)); }
+}
 export function localParts(ms, tz) {
   const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(new Date(ms)).map(x => [x.type, x.value]));
   return { date: `${p.year}-${p.month}-${p.day}`, time: `${p.hour}:${p.minute}` };
