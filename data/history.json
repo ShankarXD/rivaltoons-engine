@@ -1976,5 +1976,52 @@
    "kbps": 1229,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261229-1600-ub1",
+  "pageId": "paysoff1",
+  "storyId": "long-drama-vs-peace",
+  "theme": "anger",
+  "seed": 38875737,
+  "cast": {
+   "left": "beaver",
+   "right": "panda"
+  },
+  "labels": [
+   "PEACE",
+   "DRAMA"
+  ],
+  "hook": "He stayed for the argument.",
+  "caption": "He stayed for the argument.\n\nYou do not have to attend every argument. 🚀\n\nCan you walk away?\n\nBe honest: PEACE or DRAMA?",
+  "hashtags": [
+   "peace",
+   "drama",
+   "selfrespect",
+   "calm",
+   "motivation"
+  ],
+  "coverText": "NOT AGAIN",
+  "coverT": 25.04,
+  "dur": 39.21,
+  "style": "trap",
+  "musicMood": "fight",
+  "song": {
+   "id": "1071923010640347",
+   "title": "Fight Or Flight",
+   "artist": "Adam Griffith"
+  },
+  "scheduledAt": "2026-12-29T21:00:00.000Z",
+  "slotKey": "2026-12-29T16:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/Dhi9X6DIJsh/",
+  "mediaId": "18187122229442325",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-29/paysoff1-20261229-1600-ub1/cover.jpg",
+  "publishedAt": "2026-12-29T21:00:10.969Z",
+  "why": "Trying something less tested: \"anger\" with beaver vs panda.",
+  "sig": "99783ed0de67",
+  "creationId": "17907650034394268",
+  "metrics": null
  }
 ]
