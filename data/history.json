@@ -1728,5 +1728,52 @@
    "kbps": 1444,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261229-1200-snw",
+  "pageId": "paysoff1",
+  "storyId": "long-party-vs-prepare",
+  "theme": "preparation",
+  "seed": 787647791,
+  "cast": {
+   "left": "bear",
+   "right": "frog"
+  },
+  "labels": [
+   "PARTY",
+   "PREPARE"
+  ],
+  "hook": "He danced until the sand came.",
+  "caption": "He danced until the sand came.\n\nHe heard the beat but not the wind. 🏜️\n\nParty first or work first?\n\nBe honest: PARTY or PREPARE?",
+  "hashtags": [
+   "preparation",
+   "discipline",
+   "party",
+   "priorities",
+   "motivation"
+  ],
+  "coverText": "LAST DANCE",
+  "coverT": 24.85,
+  "dur": 39.02,
+  "style": "chase",
+  "musicMood": "gym",
+  "song": {
+   "id": "851155007623622",
+   "title": "Battle",
+   "artist": "Shanice"
+  },
+  "scheduledAt": "2026-12-29T06:15:00.000Z",
+  "slotKey": "2026-12-29T12:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/Dhha9hvgb9y/",
+  "mediaId": "17999106029848878",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-29/paysoff1-20261229-1200-snw/cover.jpg",
+  "publishedAt": "2026-12-29T06:22:09.160Z",
+  "why": "Not enough results yet, so this is a fair test of \"preparation\".",
+  "sig": "0d4b5f4ebf8a",
+  "creationId": "17907496593394268",
+  "metrics": null
  }
 ]
