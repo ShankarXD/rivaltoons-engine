@@ -1247,5 +1247,538 @@
   "why": "Not enough results yet, so this is a fair test of \"preparation\".",
   "sig": "0d4b5f4ebf8a",
   "creationId": "17907496593394268"
+ },
+ {
+  "id": "paysoff1-20261229-0700-w5x",
+  "pageId": "paysoff1",
+  "storyId": "long-allnight-vs-sleep",
+  "theme": "sleep",
+  "seed": 299944886,
+  "cast": {
+   "left": "lion",
+   "right": "panda"
+  },
+  "labels": [
+   "PREPARED",
+   "ALL NIGHT"
+  ],
+  "hook": "Caffeine is not a shield.",
+  "caption": "Caffeine is not a shield.\n\nRest is part of the work.\n\nWho played this smarter, the lion or the panda?",
+  "hashtags": [
+   "sleep",
+   "rest",
+   "health",
+   "recovery",
+   "motivation"
+  ],
+  "coverText": "CUP NUMBER 9",
+  "coverT": 24.58,
+  "dur": 38.75,
+  "style": "epic",
+  "musicMood": "gym",
+  "song": null,
+  "scheduledAt": "2026-12-29T12:00:00.000Z",
+  "slotKey": "2026-12-29T07:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Trying something less tested: \"sleep\" with lion vs panda.",
+  "sig": "469f6cb97530"
+ },
+ {
+  "id": "paysoff1-20261229-0900-1q9",
+  "pageId": "paysoff1",
+  "storyId": "long-temper-vs-cool",
+  "theme": "anger",
+  "seed": 356573579,
+  "cast": {
+   "left": "beaver",
+   "right": "fox"
+  },
+  "labels": [
+   "COOL",
+   "TEMPER"
+  ],
+  "hook": "He smashed the jar. It was full.",
+  "caption": "He smashed the jar. It was full.\n\nHe broke the jar and wore what was inside.\n\nHow fast do you cool down?\n\nWhich side would you pick, COOL or TEMPER?",
+  "hashtags": [
+   "anger",
+   "selfcontrol",
+   "calm",
+   "emotions",
+   "motivation"
+  ],
+  "coverText": "BLEW UP",
+  "coverT": 24.93,
+  "dur": 39.1,
+  "style": "drift",
+  "musicMood": "drift",
+  "song": null,
+  "scheduledAt": "2026-12-29T14:00:00.000Z",
+  "slotKey": "2026-12-29T09:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"anger\".",
+  "sig": "6e07a2a069e4"
+ },
+ {
+  "id": "paysoff1-20261229-1300-khg",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-rooftop-ufo-dome-party",
+  "theme": "consistency",
+  "seed": 537958038,
+  "cast": {
+   "left": "wolf",
+   "right": "raccoon"
+  },
+  "labels": [
+   "BUILD",
+   "IGNORE"
+  ],
+  "hook": "Seven seconds until the UFO.",
+  "caption": "Seven seconds until the UFO.\n\nWatch who is still smiling after the UFO.\n\nPanel by panel, he stayed safe.\n\nWhose advice do you wish you had taken?\n\nWhat was the exact moment it went wrong?",
+  "hashtags": [
+   "preparation",
+   "priorities",
+   "discipline",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "TURN IT UP",
+  "coverT": 24.85,
+  "dur": 39.02,
+  "style": "trap",
+  "musicMood": "gym",
+  "song": null,
+  "scheduledAt": "2026-12-29T18:00:00.000Z",
+  "slotKey": "2026-12-29T13:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"consistency\".",
+  "sig": "36c03ed44f4f"
+ },
+ {
+  "id": "paysoff1-20261229-1500-ot7",
+  "pageId": "paysoff1",
+  "storyId": "long-junk-vs-garden",
+  "theme": "health",
+  "seed": 764564960,
+  "cast": {
+   "left": "penguin",
+   "right": "sloth"
+  },
+  "labels": [
+   "GREENS",
+   "JUNK"
+  ],
+  "hook": "Your snack is watching you.",
+  "caption": "Your snack is watching you.\n\nEverything he ate came back for him. 🍔\n\nBe honest: what did you eat today?\n\nWhich side would you pick, GREENS or JUNK?",
+  "hashtags": [
+   "health",
+   "food",
+   "healthyhabits",
+   "nutrition",
+   "motivation"
+  ],
+  "coverText": "HE ATE WHAT?!",
+  "coverT": 24.7,
+  "dur": 38.87,
+  "style": "phonk",
+  "musicMood": "gym",
+  "song": null,
+  "scheduledAt": "2026-12-29T20:00:00.000Z",
+  "slotKey": "2026-12-29T15:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"health\".",
+  "sig": "92f031ea8215"
+ },
+ {
+  "id": "paysoff1-20261229-2100-thw",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-highway-safe-catapult-party",
+  "theme": "listening",
+  "seed": 821229270,
+  "cast": {
+   "left": "pig",
+   "right": "bear"
+  },
+  "labels": [
+   "PARTY",
+   "TAKE AIM"
+  ],
+  "hook": "Everyone sees the giant safe. Only one gets ready.",
+  "caption": "Everyone sees the giant safe. Only one gets ready.\n\nThis is what dancing to loud music costs.\n\nEvery party ends. Then what?\n\nTag the friend who is always out.\n\nWould you risk it like the bear did?",
+  "hashtags": [
+   "preparation",
+   "priorities",
+   "discipline",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "TURN IT UP",
+  "coverT": 24.96,
+  "dur": 39.13,
+  "style": "chase",
+  "musicMood": "trap",
+  "song": null,
+  "scheduledAt": "2026-12-30T02:00:00.000Z",
+  "slotKey": "2026-12-29T21:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"listening\".",
+  "sig": "1e5bef8e5d58"
+ },
+ {
+  "id": "paysoff1-20261229-2300-bgx",
+  "pageId": "paysoff1",
+  "storyId": "long-shortcut-vs-solid",
+  "theme": "patience",
+  "seed": 1057988013,
+  "cast": {
+   "left": "fox",
+   "right": "beaver"
+  },
+  "labels": [
+   "SHORTCUT",
+   "SOLID"
+  ],
+  "hook": "Cardboard looks strong until winter.",
+  "caption": "Cardboard looks strong until winter.\n\nDo it right or do it twice.\n\nWhat would you have done in the fox’s place?",
+  "hashtags": [
+   "patience",
+   "quality",
+   "hardwork",
+   "lifelessons",
+   "motivation"
+  ],
+  "coverText": "PAPER WALLS",
+  "coverT": 24.9,
+  "dur": 37.47,
+  "style": "chase",
+  "musicMood": "phonk",
+  "song": null,
+  "scheduledAt": "2026-12-30T04:00:00.000Z",
+  "slotKey": "2026-12-29T23:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"patience\".",
+  "sig": "324f3c37e0a7"
+ },
+ {
+  "id": "paysoff1-20261230-0700-rc7",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-highway-tornado-umbrella-party",
+  "theme": "preparation",
+  "seed": 953135192,
+  "cast": {
+   "left": "lion",
+   "right": "tiger"
+  },
+  "labels": [
+   "FUN NOW",
+   "PREPARE"
+  ],
+  "hook": "He saw the tornado and turned the music up.",
+  "caption": "He saw the tornado and turned the music up.\n\nSeven seconds until the tornado.\n\nBuild the umbrella before the rain.\n\nParty first or work first?\n\nDid you see that ending coming?",
+  "hashtags": [
+   "preparation",
+   "priorities",
+   "discipline",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "LAST DANCE",
+  "coverT": 25.02,
+  "dur": 37.59,
+  "style": "chase",
+  "musicMood": "fight",
+  "song": null,
+  "scheduledAt": "2026-12-30T12:00:00.000Z",
+  "slotKey": "2026-12-30T07:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Trying something less tested: \"preparation\" with lion vs tiger.",
+  "sig": "15adc7088d92"
+ },
+ {
+  "id": "paysoff1-20261230-0900-37g",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-castle-boulder-drill-cardboard",
+  "theme": "honesty",
+  "seed": 847239596,
+  "cast": {
+   "left": "frog",
+   "right": "monkey"
+  },
+  "labels": [
+   "KEEP GOING",
+   "FAKE IT"
+  ],
+  "hook": "Go deep and the noise passes over you.",
+  "caption": "Go deep and the noise passes over you.\n\nGo deep and the noise passes over you.\n\nGo deep and the noise passes over you.\n\nWho played this smarter, the frog or the monkey?",
+  "hashtags": [
+   "patience",
+   "quality",
+   "honesty",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "PAPER WALLS",
+  "coverT": 24.9,
+  "dur": 39.07,
+  "style": "drift",
+  "musicMood": "drift",
+  "song": null,
+  "scheduledAt": "2026-12-30T14:00:00.000Z",
+  "slotKey": "2026-12-30T09:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Trying something less tested: \"honesty\" with frog vs monkey.",
+  "sig": "988c13827394"
+ },
+ {
+  "id": "paysoff1-20261230-1300-b5l",
+  "pageId": "paysoff1",
+  "storyId": "long-show-vs-grow",
+  "theme": "humility",
+  "seed": 1611385823,
+  "cast": {
+   "left": "beaver",
+   "right": "sloth"
+  },
+  "labels": [
+   "SHOW UP",
+   "SHOW OFF"
+  ],
+  "hook": "He smiled for the camera, not the storm.",
+  "caption": "He smiled for the camera, not the storm.\n\nQuiet work gets loud results.\n\nWhat would you have done in the beaver’s place?",
+  "hashtags": [
+   "humility",
+   "ego",
+   "hardwork",
+   "confidence",
+   "motivation"
+  ],
+  "coverText": "SMILE!",
+  "coverT": 25.05,
+  "dur": 39.22,
+  "style": "phonk",
+  "musicMood": "phonk",
+  "song": null,
+  "scheduledAt": "2026-12-30T18:00:00.000Z",
+  "slotKey": "2026-12-30T13:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"humility\".",
+  "sig": "b858713ed37f"
+ },
+ {
+  "id": "paysoff1-20261230-1500-wwd",
+  "pageId": "paysoff1",
+  "storyId": "long-copy-vs-own",
+  "theme": "comparison",
+  "seed": 87241470,
+  "cast": {
+   "left": "dog",
+   "right": "fox"
+  },
+  "labels": [
+   "ORIGINAL",
+   "COPY"
+  ],
+  "hook": "Be the first you, not the next him.",
+  "caption": "Be the first you, not the next him.\n\nHe studied someone else until he was gone. 🛸\n\nWhat makes you different?\n\nWhich one are you on a normal Monday?",
+  "hashtags": [
+   "original",
+   "confidence",
+   "beyourself",
+   "comparison",
+   "motivation"
+  ],
+  "coverText": "COPY CAT",
+  "coverT": 24.65,
+  "dur": 38.82,
+  "style": "phonk",
+  "musicMood": "fight",
+  "song": null,
+  "scheduledAt": "2026-12-30T20:00:00.000Z",
+  "slotKey": "2026-12-30T15:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"comparison\".",
+  "sig": "4ca9b0430f5c"
+ },
+ {
+  "id": "paysoff1-20261230-1900-jej",
+  "pageId": "paysoff1",
+  "storyId": "long-cheap-vs-quality",
+  "theme": "money",
+  "seed": 1809775637,
+  "cast": {
+   "left": "monkey",
+   "right": "penguin"
+  },
+  "labels": [
+   "CHEAP",
+   "QUALITY"
+  ],
+  "hook": "Cheap gets expensive fast.",
+  "caption": "Cheap gets expensive fast.\n\nBuy cheap, cry twice. 📦\n\nWhat cheap thing cost you the most?\n\nWhat was the exact moment it went wrong?",
+  "hashtags": [
+   "money",
+   "quality",
+   "smartmoney",
+   "lifelessons",
+   "motivation"
+  ],
+  "coverText": "SO CHEAP",
+  "coverT": 24.83,
+  "dur": 39,
+  "style": "phonk",
+  "musicMood": "intense phonk",
+  "song": null,
+  "scheduledAt": "2026-12-31T00:00:00.000Z",
+  "slotKey": "2026-12-30T19:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"money\".",
+  "sig": "957cd5691353"
+ },
+ {
+  "id": "paysoff1-20261230-2100-r8g",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-highway-donut-tower-juggle",
+  "theme": "planning",
+  "seed": 808746640,
+  "cast": {
+   "left": "raccoon",
+   "right": "bear"
+  },
+  "labels": [
+   "ONE THING",
+   "EVERYTHING"
+  ],
+  "hook": "Don't blink when the giant donut lands.",
+  "caption": "Don't blink when the giant donut lands.\n\nWatch who is still smiling after the giant donut.\n\nDo one thing until it is done.\n\nHow many tabs are open in your head?\n\nWhat was the exact moment it went wrong?",
+  "hashtags": [
+   "focus",
+   "deepwork",
+   "goals",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "DROPPED IT",
+  "coverT": 24.59,
+  "dur": 38.76,
+  "style": "phonk",
+  "musicMood": "battle",
+  "song": null,
+  "scheduledAt": "2026-12-31T02:00:00.000Z",
+  "slotKey": "2026-12-30T21:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"planning\".",
+  "sig": "aafb7d6d3508"
+ },
+ {
+  "id": "paysoff1-20261230-2300-vuq",
+  "pageId": "paysoff1",
+  "storyId": "long-hate-vs-love",
+  "theme": "kindness",
+  "seed": 1644847954,
+  "cast": {
+   "left": "beaver",
+   "right": "lion"
+  },
+  "labels": [
+   "LOVE",
+   "HATE"
+  ],
+  "hook": "The monster was only hungry.",
+  "caption": "The monster was only hungry.\n\nKindness is a strategy.\n\nWould you risk it like the lion did?",
+  "hashtags": [
+   "kindness",
+   "love",
+   "empathy",
+   "peace",
+   "motivation"
+  ],
+  "coverText": "BE NICE",
+  "coverT": 25.02,
+  "dur": 39.19,
+  "style": "epic",
+  "musicMood": "hype",
+  "song": null,
+  "scheduledAt": "2026-12-31T04:00:00.000Z",
+  "slotKey": "2026-12-30T23:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"kindness\".",
+  "sig": "301902fff4a7"
  }
 ]
