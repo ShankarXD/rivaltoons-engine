@@ -2022,6 +2022,13 @@
   "why": "Trying something less tested: \"anger\" with beaver vs panda.",
   "sig": "99783ed0de67",
   "creationId": "17907650034394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 1213,
+   "codec": "h264"
+  }
  }
 ]
