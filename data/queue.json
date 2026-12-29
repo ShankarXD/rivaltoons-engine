@@ -1276,7 +1276,11 @@
   "dur": 39.02,
   "style": "trap",
   "musicMood": "techno",
-  "song": null,
+  "song": {
+   "id": "1758844222197863",
+   "title": "Driftwood Morning",
+   "artist": "Fellow Travelers"
+  },
   "scheduledAt": "2026-12-29T16:00:00.000Z",
   "slotKey": "2026-12-29T11:00",
   "status": "rendering",
@@ -1284,11 +1288,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-29/paysoff1-20261229-1100-vy8/cover.jpg",
   "publishedAt": null,
   "why": "Kept in the mix for variety; \"discipline\" stories did about average or below so far (2 measured).",
   "sig": "8cb6f520e670",
-  "lockedAt": "2026-12-29T15:48:04.372Z"
+  "lockedAt": "2026-12-29T15:48:04.372Z",
+  "creationId": "17907599919394268"
  },
  {
   "id": "paysoff1-20261229-1600-ub1",
