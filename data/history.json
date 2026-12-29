@@ -1862,5 +1862,52 @@
    "kbps": 1441,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261229-1100-vy8",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-kitchen-trash-bridge-megaphone",
+  "theme": "discipline",
+  "seed": 453834403,
+  "cast": {
+   "left": "dog",
+   "right": "lion"
+  },
+  "labels": [
+   "WORDS",
+   "WORK"
+  ],
+  "hook": "He saw the trash ball and just shouted.",
+  "caption": "He saw the trash ball and just shouted.\n\nProblems do not have ears.\n\nBuild the bridge before you need to cross.\n\nWho talks more than they work?\n\nWhich one are you on a normal Monday?",
+  "hashtags": [
+   "discipline",
+   "actions",
+   "results",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "ALL TALK",
+  "coverT": 24.85,
+  "dur": 39.02,
+  "style": "trap",
+  "musicMood": "techno",
+  "song": {
+   "id": "1758844222197863",
+   "title": "Driftwood Morning",
+   "artist": "Fellow Travelers"
+  },
+  "scheduledAt": "2026-12-29T16:00:00.000Z",
+  "slotKey": "2026-12-29T11:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhicBtpKrSI/",
+  "mediaId": "18132724174928790",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-29/paysoff1-20261229-1100-vy8/cover.jpg",
+  "publishedAt": "2026-12-29T16:00:11.124Z",
+  "why": "Kept in the mix for variety; \"discipline\" stories did about average or below so far (2 measured).",
+  "sig": "8cb6f520e670",
+  "creationId": "17907599919394268",
+  "metrics": null
  }
 ]
