@@ -1908,6 +1908,13 @@
   "why": "Kept in the mix for variety; \"discipline\" stories did about average or below so far (2 measured).",
   "sig": "8cb6f520e670",
   "creationId": "17907599919394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 1229,
+   "codec": "h264"
+  }
  }
 ]
