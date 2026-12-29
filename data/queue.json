@@ -1230,7 +1230,11 @@
   "dur": 39.02,
   "style": "chase",
   "musicMood": "gym",
-  "song": null,
+  "song": {
+   "id": "851155007623622",
+   "title": "Battle",
+   "artist": "Shanice"
+  },
   "scheduledAt": "2026-12-29T06:15:00.000Z",
   "slotKey": "2026-12-29T12:00",
   "status": "rendering",
@@ -1238,11 +1242,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-29/paysoff1-20261229-1200-snw/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"preparation\".",
   "sig": "0d4b5f4ebf8a",
-  "lockedAt": "2026-12-29T06:19:07.976Z"
+  "lockedAt": "2026-12-29T06:19:07.976Z",
+  "creationId": "17907496593394268"
  },
  {
   "id": "paysoff1-20261229-1500-7o1",
