@@ -2030,5 +2030,52 @@
    "kbps": 1213,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261229-2100-qwb",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-highway-tornado-umbrella-party",
+  "theme": "preparation",
+  "seed": 671558718,
+  "cast": {
+   "left": "lion",
+   "right": "raccoon"
+  },
+  "labels": [
+   "FUN NOW",
+   "PREPARE"
+  ],
+  "hook": "Seven seconds until the tornado.",
+  "caption": "Seven seconds until the tornado.\n\nEvery party ends. Then what?\n\nBuild the umbrella before the rain.\n\nTag the friend who is always out.\n\nBe honest: FUN NOW or PREPARE?",
+  "hashtags": [
+   "preparation",
+   "priorities",
+   "discipline",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "LAST DANCE",
+  "coverT": 25.02,
+  "dur": 37.59,
+  "style": "drift",
+  "musicMood": "battle",
+  "song": {
+   "id": "2154720224824190",
+   "title": "Battle Ground",
+   "artist": "Jumbo"
+  },
+  "scheduledAt": "2026-12-30T02:00:00.000Z",
+  "slotKey": "2026-12-29T21:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhjgUgOhM4S/",
+  "mediaId": "18103309673396392",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-30/paysoff1-20261229-2100-qwb/cover.jpg",
+  "publishedAt": "2026-12-30T02:00:13.161Z",
+  "why": "Trying something less tested: \"preparation\" with lion vs raccoon.",
+  "sig": "7037890703d0",
+  "creationId": "17907690393394268",
+  "metrics": null
  }
 ]
