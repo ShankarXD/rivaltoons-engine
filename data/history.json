@@ -2076,6 +2076,13 @@
   "why": "Trying something less tested: \"preparation\" with lion vs raccoon.",
   "sig": "7037890703d0",
   "creationId": "17907690393394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 1523,
+   "codec": "h264"
+  }
  }
 ]
