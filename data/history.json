@@ -2238,5 +2238,52 @@
    "kbps": 1441,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261230-1600-faq",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-undersea-slime-catapult-selfie",
+  "theme": "consistency",
+  "seed": 320136106,
+  "cast": {
+   "left": "rabbit",
+   "right": "sloth"
+  },
+  "labels": [
+   "DO GOOD",
+   "LOOK GOOD"
+  ],
+  "hook": "Everyone sees the slime monster. Only one gets ready.",
+  "caption": "Everyone sees the slime monster. Only one gets ready.\n\nLooking ready is not being ready.\n\nHe sent the problem back where it came from.\n\nWhat was the exact moment it went wrong?",
+  "hashtags": [
+   "humility",
+   "hardwork",
+   "socialmedia",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "NO FILTER",
+  "coverT": 24.91,
+  "dur": 39.08,
+  "style": "trap",
+  "musicMood": "phonk",
+  "song": {
+   "id": "2091179171467889",
+   "title": "Hyperlane",
+   "artist": "Bloom"
+  },
+  "scheduledAt": "2026-12-30T21:00:00.000Z",
+  "slotKey": "2026-12-30T16:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhlhvrwxEhZ/",
+  "mediaId": "18509443687105270",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-30/paysoff1-20261230-1600-faq/cover.jpg",
+  "publishedAt": "2026-12-30T21:00:11.039Z",
+  "why": "Not enough results yet, so this is a fair test of \"consistency\".",
+  "sig": "c7aded7a1385",
+  "creationId": "17907886728394268",
+  "metrics": null
  }
 ]
