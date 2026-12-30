@@ -1508,5 +1508,128 @@
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"listening\".",
   "sig": "38e8fcbdb701"
+ },
+ {
+  "id": "paysoff1-20261231-1100-z5y",
+  "pageId": "paysoff1",
+  "storyId": "long-fomo-vs-focus",
+  "theme": "focus",
+  "seed": 998151237,
+  "cast": {
+   "left": "rabbit",
+   "right": "raccoon"
+  },
+  "labels": [
+   "FOCUS",
+   "FOMO"
+  ],
+  "hook": "He was at every party except his own life.",
+  "caption": "He was at every party except his own life.\n\nMissing one party is not missing your life.\n\nSave this for the day you have to choose.",
+  "hashtags": [
+   "focus",
+   "fomo",
+   "goals",
+   "selfcontrol",
+   "motivation"
+  ],
+  "coverText": "EVERY PARTY",
+  "coverT": 24.98,
+  "dur": 39.15,
+  "style": "epic",
+  "musicMood": "battle",
+  "song": null,
+  "scheduledAt": "2026-12-31T16:00:00.000Z",
+  "slotKey": "2026-12-31T11:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"focus\".",
+  "sig": "7fbe4c650986"
+ },
+ {
+  "id": "paysoff1-20261231-1600-ovx",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-rooftop-slime-bakery-megaphone",
+  "theme": "listening",
+  "seed": 1313792803,
+  "cast": {
+   "left": "dog",
+   "right": "cat"
+  },
+  "labels": [
+   "SHARE",
+   "COMPLAIN"
+  ],
+  "hook": "The monster was only hungry. Kindness is a strategy.",
+  "caption": "The monster was only hungry. Kindness is a strategy.\n\nProblems do not have ears.\n\nThe monster was only hungry. Kindness is a strategy.\n\nSave it and look at it before your next big decision.",
+  "hashtags": [
+   "discipline",
+   "actions",
+   "results",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "NOT FAIR!",
+  "coverT": 24.62,
+  "dur": 38.79,
+  "style": "drift",
+  "musicMood": "epic",
+  "song": null,
+  "scheduledAt": "2026-12-31T21:00:00.000Z",
+  "slotKey": "2026-12-31T16:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Not enough results yet, so this is a fair test of \"listening\".",
+  "sig": "beb0f510de21"
+ },
+ {
+  "id": "paysoff1-20261231-2100-1zp",
+  "pageId": "paysoff1",
+  "storyId": "long-fake-vs-honest",
+  "theme": "honesty",
+  "seed": 1608634968,
+  "cast": {
+   "left": "fox",
+   "right": "penguin"
+  },
+  "labels": [
+   "FAKE",
+   "REAL"
+  ],
+  "hook": "Fake walls meet real rocks.",
+  "caption": "Fake walls meet real rocks.\n\nReality always checks your work.\n\nWould you risk it like the penguin did?",
+  "hashtags": [
+   "honesty",
+   "truth",
+   "character",
+   "integrity",
+   "motivation"
+  ],
+  "coverText": "IT WAS PAPER",
+  "coverT": 25.07,
+  "dur": 37.64,
+  "style": "drift",
+  "musicMood": "techno",
+  "song": null,
+  "scheduledAt": "2027-01-01T02:00:00.000Z",
+  "slotKey": "2026-12-31T21:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": null,
+  "publishedAt": null,
+  "why": "Trying something less tested: \"honesty\" with fox vs penguin.",
+  "sig": "bdc0f62159fa"
  }
 ]
