@@ -2190,6 +2190,13 @@
   "why": "Not enough results yet, so this is a fair test of \"procrastination\".",
   "sig": "d4f0192850dd",
   "creationId": "17907837402394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 1441,
+   "codec": "h264"
+  }
  }
 ]
