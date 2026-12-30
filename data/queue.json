@@ -1368,7 +1368,11 @@
   "dur": 37.59,
   "style": "drift",
   "musicMood": "battle",
-  "song": null,
+  "song": {
+   "id": "2154720224824190",
+   "title": "Battle Ground",
+   "artist": "Jumbo"
+  },
   "scheduledAt": "2026-12-30T02:00:00.000Z",
   "slotKey": "2026-12-29T21:00",
   "status": "rendering",
@@ -1376,11 +1380,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-30/paysoff1-20261229-2100-qwb/cover.jpg",
   "publishedAt": null,
   "why": "Trying something less tested: \"preparation\" with lion vs raccoon.",
   "sig": "7037890703d0",
-  "lockedAt": "2026-12-30T01:44:12.302Z"
+  "lockedAt": "2026-12-30T01:44:12.302Z",
+  "creationId": "17907690393394268"
  },
  {
   "id": "paysoff1-20261230-1100-lnb",
