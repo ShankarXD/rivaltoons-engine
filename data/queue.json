@@ -1460,7 +1460,11 @@
   "dur": 39.08,
   "style": "trap",
   "musicMood": "phonk",
-  "song": null,
+  "song": {
+   "id": "2091179171467889",
+   "title": "Hyperlane",
+   "artist": "Bloom"
+  },
   "scheduledAt": "2026-12-30T21:00:00.000Z",
   "slotKey": "2026-12-30T16:00",
   "status": "rendering",
@@ -1468,11 +1472,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-30/paysoff1-20261230-1600-faq/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"consistency\".",
   "sig": "c7aded7a1385",
-  "lockedAt": "2026-12-30T20:35:17.550Z"
+  "lockedAt": "2026-12-30T20:35:17.550Z",
+  "creationId": "17907886728394268"
  },
  {
   "id": "paysoff1-20261230-2100-zdf",
