@@ -2366,5 +2366,52 @@
    "kbps": 1561,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261231-1100-z5y",
+  "pageId": "paysoff1",
+  "storyId": "long-fomo-vs-focus",
+  "theme": "focus",
+  "seed": 998151237,
+  "cast": {
+   "left": "rabbit",
+   "right": "raccoon"
+  },
+  "labels": [
+   "FOCUS",
+   "FOMO"
+  ],
+  "hook": "He was at every party except his own life.",
+  "caption": "He was at every party except his own life.\n\nMissing one party is not missing your life.\n\nSave this for the day you have to choose.",
+  "hashtags": [
+   "focus",
+   "fomo",
+   "goals",
+   "selfcontrol",
+   "motivation"
+  ],
+  "coverText": "EVERY PARTY",
+  "coverT": 24.98,
+  "dur": 39.15,
+  "style": "epic",
+  "musicMood": "battle",
+  "song": {
+   "id": "2015615558473529",
+   "title": "World Champions",
+   "artist": "Jumbo"
+  },
+  "scheduledAt": "2026-12-31T16:00:00.000Z",
+  "slotKey": "2026-12-31T11:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/Dhnk9UXhAJc/",
+  "mediaId": "18143623612649113",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-31/paysoff1-20261231-1100-z5y/cover.jpg",
+  "publishedAt": "2026-12-31T16:00:11.003Z",
+  "why": "Not enough results yet, so this is a fair test of \"focus\".",
+  "sig": "7fbe4c650986",
+  "creationId": "17908084563394268",
+  "metrics": null
  }
 ]
