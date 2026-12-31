@@ -1552,7 +1552,11 @@
   "dur": 39.15,
   "style": "epic",
   "musicMood": "battle",
-  "song": null,
+  "song": {
+   "id": "2015615558473529",
+   "title": "World Champions",
+   "artist": "Jumbo"
+  },
   "scheduledAt": "2026-12-31T16:00:00.000Z",
   "slotKey": "2026-12-31T11:00",
   "status": "rendering",
@@ -1560,11 +1564,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-31/paysoff1-20261231-1100-z5y/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"focus\".",
   "sig": "7fbe4c650986",
-  "lockedAt": "2026-12-31T15:40:11.536Z"
+  "lockedAt": "2026-12-31T15:40:11.536Z",
+  "creationId": "17908084563394268"
  },
  {
   "id": "paysoff1-20261231-1600-ovx",
