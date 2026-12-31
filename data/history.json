@@ -2412,6 +2412,13 @@
   "why": "Not enough results yet, so this is a fair test of \"focus\".",
   "sig": "7fbe4c650986",
   "creationId": "17908084563394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 1477,
+   "codec": "h264"
+  }
  }
 ]
