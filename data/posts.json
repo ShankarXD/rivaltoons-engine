@@ -342,5 +342,31 @@
   "creationId": null,
   "coverUrl": null,
   "publishedAt": null
+ },
+ {
+  "id": "paysoff1-post-202701010700",
+  "pageId": "paysoff1",
+  "key": "quote-3",
+  "type": "quote",
+  "title": "Stay cool and blow the problem away.",
+  "slides": 1,
+  "caption": "Stay cool and blow the problem away.\n\nWhat is your next small step?",
+  "hashtags": [
+   "quotes",
+   "dailymotivation",
+   "motivation",
+   "mindset",
+   "discipline"
+  ],
+  "slotKey": "2027-01-01T07:00",
+  "scheduledAt": "2027-01-01T12:00:00.000Z",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "creationId": null,
+  "coverUrl": null,
+  "publishedAt": null
  }
 ]
