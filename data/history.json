@@ -2460,5 +2460,52 @@
    "kbps": 1477,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261231-1600-ovx",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-rooftop-slime-bakery-megaphone",
+  "theme": "listening",
+  "seed": 1313792803,
+  "cast": {
+   "left": "dog",
+   "right": "cat"
+  },
+  "labels": [
+   "SHARE",
+   "COMPLAIN"
+  ],
+  "hook": "The monster was only hungry. Kindness is a strategy.",
+  "caption": "The monster was only hungry. Kindness is a strategy.\n\nProblems do not have ears.\n\nThe monster was only hungry. Kindness is a strategy.\n\nSave it and look at it before your next big decision.",
+  "hashtags": [
+   "discipline",
+   "actions",
+   "results",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "NOT FAIR!",
+  "coverT": 24.62,
+  "dur": 38.79,
+  "style": "drift",
+  "musicMood": "epic",
+  "song": {
+   "id": "1546949504135842",
+   "title": "Drop It",
+   "artist": "cloud cover"
+  },
+  "scheduledAt": "2026-12-31T21:00:00.000Z",
+  "slotKey": "2026-12-31T16:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhoG6vphxrj/",
+  "mediaId": "18659977939021516",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-31/paysoff1-20261231-1600-ovx/cover.jpg",
+  "publishedAt": "2026-12-31T21:00:10.796Z",
+  "why": "Not enough results yet, so this is a fair test of \"listening\".",
+  "sig": "beb0f510de21",
+  "creationId": "17908161729394268",
+  "metrics": null
  }
 ]
