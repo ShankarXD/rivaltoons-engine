@@ -1598,7 +1598,11 @@
   "dur": 38.79,
   "style": "drift",
   "musicMood": "epic",
-  "song": null,
+  "song": {
+   "id": "1546949504135842",
+   "title": "Drop It",
+   "artist": "cloud cover"
+  },
   "scheduledAt": "2026-12-31T21:00:00.000Z",
   "slotKey": "2026-12-31T16:00",
   "status": "rendering",
@@ -1606,11 +1610,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2026-12-31/paysoff1-20261231-1600-ovx/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"listening\".",
   "sig": "beb0f510de21",
-  "lockedAt": "2026-12-31T20:38:23.798Z"
+  "lockedAt": "2026-12-31T20:38:23.798Z",
+  "creationId": "17908161729394268"
  },
  {
   "id": "paysoff1-20261231-2100-1zp",
