@@ -1555,15 +1555,16 @@
   "song": null,
   "scheduledAt": "2026-12-31T16:00:00.000Z",
   "slotKey": "2026-12-31T11:00",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"focus\".",
-  "sig": "7fbe4c650986"
+  "sig": "7fbe4c650986",
+  "lockedAt": "2026-12-31T15:40:11.536Z"
  },
  {
   "id": "paysoff1-20261231-1600-ovx",
