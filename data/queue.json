@@ -1601,15 +1601,16 @@
   "song": null,
   "scheduledAt": "2026-12-31T21:00:00.000Z",
   "slotKey": "2026-12-31T16:00",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"listening\".",
-  "sig": "beb0f510de21"
+  "sig": "beb0f510de21",
+  "lockedAt": "2026-12-31T20:38:23.798Z"
  },
  {
   "id": "paysoff1-20261231-2100-1zp",
