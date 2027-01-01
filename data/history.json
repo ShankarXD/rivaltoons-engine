@@ -2514,5 +2514,52 @@
    "kbps": 1355,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20261231-2100-1zp",
+  "pageId": "paysoff1",
+  "storyId": "long-fake-vs-honest",
+  "theme": "honesty",
+  "seed": 1608634968,
+  "cast": {
+   "left": "fox",
+   "right": "penguin"
+  },
+  "labels": [
+   "FAKE",
+   "REAL"
+  ],
+  "hook": "Fake walls meet real rocks.",
+  "caption": "Fake walls meet real rocks.\n\nReality always checks your work.\n\nWould you risk it like the penguin did?",
+  "hashtags": [
+   "honesty",
+   "truth",
+   "character",
+   "integrity",
+   "motivation"
+  ],
+  "coverText": "IT WAS PAPER",
+  "coverT": 25.07,
+  "dur": 37.64,
+  "style": "drift",
+  "musicMood": "techno",
+  "song": {
+   "id": "1051454999537982",
+   "title": "Balearic Mood",
+   "artist": "Jeremy Black"
+  },
+  "scheduledAt": "2027-01-01T02:00:00.000Z",
+  "slotKey": "2026-12-31T21:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/Dhoqf89xX9Z/",
+  "mediaId": "17961135369337499",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2027-01-01/paysoff1-20261231-2100-1zp/cover.jpg",
+  "publishedAt": "2027-01-01T02:00:10.474Z",
+  "why": "Trying something less tested: \"honesty\" with fox vs penguin.",
+  "sig": "bdc0f62159fa",
+  "creationId": "17908219629394268",
+  "metrics": null
  }
 ]
