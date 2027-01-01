@@ -2729,6 +2729,13 @@
   "why": "Block Town, comedy. The moods take turns; what people watch longest comes more often.",
   "sig": "6bf424ae52fe",
   "creationId": "17908449024394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 871,
+   "codec": "h264"
+  }
  }
 ]
