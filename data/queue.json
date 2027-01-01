@@ -1709,33 +1709,38 @@
   "creationId": "17908389423394268"
  },
  {
-  "id": "paysoff1-20270101-1600-0oj",
+  "id": "paysoff1-20270101-1600-p002",
   "pageId": "paysoff1",
-  "storyId": "long-show-vs-grow",
-  "theme": "humility",
-  "seed": 170352218,
+  "storyId": "p002",
+  "title": "EVERY LIE MAKES YOUR HEAD GROW",
+  "film": {
+   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p002.mp4",
+   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p002.jpg"
+  },
+  "theme": "comedy",
+  "seed": 1,
   "cast": {
-   "left": "wolf",
-   "right": "monkey"
+   "left": "block_town",
+   "right": "comedy"
   },
   "labels": [
-   "SHOW UP",
-   "SHOW OFF"
+   "",
+   ""
   ],
-  "hook": "Show up beats show off.",
-  "caption": "Show up beats show off.\n\nQuiet work gets loud results.\n\nBe honest: SHOW UP or SHOW OFF?",
+  "hook": "In this town: every lie grows your head",
+  "caption": "One small lie is fine. Nobody notices one small lie. Right?\n\nCould you live with this rule for one week?",
   "hashtags": [
-   "humility",
-   "ego",
-   "hardwork",
-   "confidence",
-   "motivation"
+   "animation",
+   "3danimation",
+   "animatedstory",
+   "funnyanimation",
+   "comedy"
   ],
-  "coverText": "SMILE!",
-  "coverT": 25.05,
-  "dur": 39.22,
-  "style": "drift",
-  "musicMood": "drift",
+  "coverText": "HE LIED",
+  "coverT": 0,
+  "dur": 26.05,
+  "style": "block_town",
+  "musicMood": "comedy",
   "song": null,
   "scheduledAt": "2027-01-01T21:00:00.000Z",
   "slotKey": "2027-01-01T16:00",
@@ -1744,10 +1749,10 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p002.jpg",
   "publishedAt": null,
-  "why": "Trying something less tested: \"humility\" with wolf vs monkey.",
-  "sig": "b6edfec9de2f"
+  "why": "Block Town, comedy. The moods take turns; what people watch longest comes more often.",
+  "sig": "6bf424ae52fe"
  },
  {
   "id": "paysoff1-20270101-2100-grv",
