@@ -2588,5 +2588,52 @@
    "kbps": 1278,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20270101-1100-c7n",
+  "pageId": "paysoff1",
+  "storyId": "long-auto-space-goo-rocket-gold",
+  "theme": "money",
+  "seed": 1136848196,
+  "cast": {
+   "left": "tiger",
+   "right": "bear"
+  },
+  "labels": [
+   "WISE",
+   "RICH"
+  ],
+  "hook": "He laughed. Then the goo wave got bigger.",
+  "caption": "He laughed. Then the goo wave got bigger.\n\nHe built a rocket while everyone laughed.\n\nHe did the work, then he took off.\n\nWhat matters more than money to you?\n\nWhat would you have done in the tiger’s place?",
+  "hashtags": [
+   "money",
+   "greed",
+   "gratitude",
+   "motivation",
+   "cartoon"
+  ],
+  "coverText": "MINE! MINE!",
+  "coverT": 24.79,
+  "dur": 38.96,
+  "style": "epic",
+  "musicMood": "gym",
+  "song": {
+   "id": "400847786393251",
+   "title": "We Got The Vision",
+   "artist": "Ecklectic Music"
+  },
+  "scheduledAt": "2027-01-01T16:00:00.000Z",
+  "slotKey": "2027-01-01T11:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhqKa8ZtfAG/",
+  "mediaId": "17937493860163469",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2027-01-01/paysoff1-20270101-1100-c7n/cover.jpg",
+  "publishedAt": "2027-01-01T16:00:11.895Z",
+  "why": "Not enough results yet, so this is a fair test of \"money\".",
+  "sig": "0231db89318f",
+  "creationId": "17908389423394268",
+  "metrics": null
  }
 ]
