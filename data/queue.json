@@ -1690,7 +1690,11 @@
   "dur": 38.96,
   "style": "epic",
   "musicMood": "gym",
-  "song": null,
+  "song": {
+   "id": "400847786393251",
+   "title": "We Got The Vision",
+   "artist": "Ecklectic Music"
+  },
   "scheduledAt": "2027-01-01T16:00:00.000Z",
   "slotKey": "2027-01-01T11:00",
   "status": "rendering",
@@ -1698,11 +1702,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2027-01-01/paysoff1-20270101-1100-c7n/cover.jpg",
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"money\".",
   "sig": "0231db89318f",
-  "lockedAt": "2027-01-01T15:46:57.877Z"
+  "lockedAt": "2027-01-01T15:46:57.877Z",
+  "creationId": "17908389423394268"
  },
  {
   "id": "paysoff1-20270101-1600-0oj",
