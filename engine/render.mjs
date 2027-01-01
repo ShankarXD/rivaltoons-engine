@@ -19,6 +19,9 @@ let studio=false;try{const G={phonk:['phonk'],drift:['phonk'],rage:['phonk'],gym
 for(const k of['full','sfx']){if(!studio)writeWav(`${tmp}/${k}.wav`,au[k]);const o=out+(k=='sfx'?'_sfx':'')+'.mp4';execFileSync('ffmpeg',['-y','-v','error','-i',tmp+'/v.mp4','-i',`${tmp}/${k}.wav`,'-af','volume=-1dB,alimiter=limit=0.84:level=disabled','-c:v','copy','-c:a','aac','-b:a','256k','-ar','48000','-t',st.dur,'-movflags','+faststart',o])}
 // cover: dramatic frame + short punchy words
 env.plain=true;draw(st.coverT??st.dur*.7);const ct=(a.cover||st.coverText||'').toUpperCase();if(ct){const s=fitSize(c,ct,900,190);label(c,ct,540,1560,s,{rot:-.04,fill:'#ffe23a'})}
-fs.writeFileSync(out+'.jpg',cv.toBuffer('image/jpeg',92));fs.rmSync(tmp,{recursive:true});// Refuse to hand over anything that is not the full 1080x1920 at the wanted frame rate.
+fs.writeFileSync(out+'.jpg',cv.toBuffer('image/jpeg',92));fs.rmSync(tmp,{recursive:true});
+// every label inside the films goes: program names, encoder settings, dates
+try{execFileSync('python3',[new URL('./bare.py',import.meta.url).pathname,out+'.mp4',out+'_sfx.mp4'],{stdio:['ignore',2,2],timeout:600000})}catch(e){console.error('metadata step skipped:',String(e.message||e).slice(0,160))}
+// Refuse to hand over anything that is not the full 1080x1920 at the wanted frame rate.
 for(const f of[out+'.mp4',out+'_sfx.mp4']){const q=execFileSync('ffprobe',['-v','error','-select_streams','v:0','-show_entries','stream=width,height,avg_frame_rate,nb_frames','-of','csv=p=0',f]).toString().trim().split(','),fr=q[2].split('/').reduce((x,y)=>x/y);if(+q[0]!==1080||+q[1]!==1920||Math.abs(fr-FPS)>.1||+q[3]!==N){console.error('quality check failed: '+q.join(' '));process.exit(3)}}
 console.log(JSON.stringify({ok:true,out,frames:N,fps:FPS,dur:st.dur,mb:+(fs.statSync(out+'.mp4').size/1e6).toFixed(1)}));
