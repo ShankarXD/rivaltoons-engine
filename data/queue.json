@@ -1693,15 +1693,16 @@
   "song": null,
   "scheduledAt": "2027-01-01T16:00:00.000Z",
   "slotKey": "2027-01-01T11:00",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": null,
   "publishedAt": null,
   "why": "Not enough results yet, so this is a fair test of \"money\".",
-  "sig": "0231db89318f"
+  "sig": "0231db89318f",
+  "lockedAt": "2027-01-01T15:46:57.877Z"
  },
  {
   "id": "paysoff1-20270101-1600-0oj",
