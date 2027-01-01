@@ -1644,7 +1644,11 @@
   "dur": 37.64,
   "style": "drift",
   "musicMood": "techno",
-  "song": null,
+  "song": {
+   "id": "1051454999537982",
+   "title": "Balearic Mood",
+   "artist": "Jeremy Black"
+  },
   "scheduledAt": "2027-01-01T02:00:00.000Z",
   "slotKey": "2026-12-31T21:00",
   "status": "rendering",
@@ -1652,11 +1656,12 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2027-01-01/paysoff1-20261231-2100-1zp/cover.jpg",
   "publishedAt": null,
   "why": "Trying something less tested: \"honesty\" with fox vs penguin.",
   "sig": "bdc0f62159fa",
-  "lockedAt": "2027-01-01T01:49:52.264Z"
+  "lockedAt": "2027-01-01T01:49:52.264Z",
+  "creationId": "17908219629394268"
  },
  {
   "id": "paysoff1-20270101-1100-c7n",
