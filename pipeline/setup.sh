@@ -13,3 +13,5 @@ if ! command -v ffmpeg >/dev/null; then
 fi
 ffmpeg -hide_banner -version | head -n 1
 npm ci
+# the sound kit: real music and recorded effects. Without it the built-in sound is used, so a failure here never stops a reel
+(pip install -q --break-system-packages numpy scipy soundfile && python3 engine/kit.py get) || echo 'no sound kit this time'
