@@ -1,1068 +1,1117 @@
 {
  "arms": {
   "theme:procrastination": {
-   "a": 2.986,
-   "b": 2.515,
+   "a": 2.941,
+   "b": 2.517,
    "n": 2,
-   "mean": 0.543,
-   "mult": 1.19
+   "mean": 0.539,
+   "mult": 1.17
   },
   "story:islands-later-now": {
-   "a": 1.99,
-   "b": 1.62,
+   "a": 1.969,
+   "b": 1.621,
    "n": 1,
-   "mean": 0.551,
-   "mult": 1.34
+   "mean": 0.548,
+   "mult": 1.32
   },
   "cast:sloth-beaver": {
-   "a": 2.809,
+   "a": 2.768,
    "b": 2.541,
    "n": 2,
-   "mean": 0.525,
-   "mult": 1.11
-  },
-  "style:phonk": {
-   "a": 5.206,
-   "b": 5.133,
-   "n": 5,
-   "mean": 0.504,
-   "mult": 1.01
-  },
-  "mood:phonk": {
-   "a": 4.45,
-   "b": 4.356,
-   "n": 4,
-   "mean": 0.505,
-   "mult": 1.02
-  },
-  "hook:statement": {
-   "a": 23.714,
-   "b": 23.337,
-   "n": 26,
-   "mean": 0.504,
-   "mult": 1.01
-  },
-  "slot:06": {
-   "a": 4.883,
-   "b": 3.933,
-   "n": 4,
-   "mean": 0.554,
-   "mult": 1.19
-  },
-  "song:2173371459664032": {
-   "a": 1.99,
-   "b": 1.62,
-   "n": 1,
-   "mean": 0.551,
-   "mult": 1.34
-  },
-  "theme:saving": {
-   "a": 1.855,
-   "b": 1.775,
-   "n": 1,
-   "mean": 0.511,
-   "mult": 1.06
-  },
-  "story:long-splurge-vs-stack": {
-   "a": 1.855,
-   "b": 1.775,
-   "n": 1,
-   "mean": 0.511,
-   "mult": 1.06
-  },
-  "cast:dog-frog": {
-   "a": 1.855,
-   "b": 1.775,
-   "n": 1,
-   "mean": 0.511,
-   "mult": 1.06
-  },
-  "style:trap": {
-   "a": 7.822,
-   "b": 8.241,
-   "n": 8,
-   "mean": 0.487,
-   "mult": 0.96
-  },
-  "mood:fight": {
-   "a": 4.834,
-   "b": 4.24,
-   "n": 4,
-   "mean": 0.533,
-   "mult": 1.11
-  },
-  "slot:09": {
-   "a": 4.38,
-   "b": 4.475,
-   "n": 4,
-   "mean": 0.495,
-   "mult": 0.98
-  },
-  "song:710139809801795": {
-   "a": 1.855,
-   "b": 1.775,
-   "n": 1,
-   "mean": 0.511,
-   "mult": 1.06
-  },
-  "theme:learning": {
-   "a": 1.512,
-   "b": 2.124,
-   "n": 1,
-   "mean": 0.416,
-   "mult": 0.61
-  },
-  "story:long-luck-vs-skill": {
-   "a": 1.512,
-   "b": 2.124,
-   "n": 1,
-   "mean": 0.416,
-   "mult": 0.61
-  },
-  "cast:penguin-fox": {
-   "a": 1.512,
-   "b": 2.124,
-   "n": 1,
-   "mean": 0.416,
-   "mult": 0.61
-  },
-  "mood:trap": {
-   "a": 3.26,
-   "b": 3.814,
-   "n": 3,
-   "mean": 0.461,
-   "mult": 0.87
-  },
-  "slot:12": {
-   "a": 4.069,
-   "b": 4.811,
-   "n": 4,
-   "mean": 0.458,
-   "mult": 0.87
-  },
-  "song:787229985250001": {
-   "a": 1.512,
-   "b": 2.124,
-   "n": 1,
-   "mean": 0.416,
-   "mult": 0.61
-  },
-  "theme:habits": {
-   "a": 2.47,
-   "b": 2.863,
-   "n": 2,
-   "mean": 0.463,
-   "mult": 0.86
-  },
-  "story:long-messy-vs-tidy": {
-   "a": 1.706,
-   "b": 1.937,
-   "n": 1,
-   "mean": 0.468,
-   "mult": 0.84
-  },
-  "cast:pig-frog": {
-   "a": 2.701,
-   "b": 2.639,
-   "n": 2,
-   "mean": 0.506,
-   "mult": 1.02
-  },
-  "style:drift": {
-   "a": 4.383,
-   "b": 4.754,
-   "n": 4,
-   "mean": 0.48,
-   "mult": 0.94
-  },
-  "slot:15": {
-   "a": 3.666,
-   "b": 3.429,
-   "n": 3,
-   "mean": 0.517,
-   "mult": 1.06
-  },
-  "song:552294292287280": {
-   "a": 1.706,
-   "b": 1.937,
-   "n": 1,
-   "mean": 0.468,
-   "mult": 0.84
-  },
-  "theme:comparison": {
-   "a": 1.825,
-   "b": 1.824,
-   "n": 1,
-   "mean": 0.5,
-   "mult": 1
-  },
-  "story:long-auto-village-meteor-rocket-binoculars": {
-   "a": 1.825,
-   "b": 1.824,
-   "n": 1,
-   "mean": 0.5,
-   "mult": 1
-  },
-  "cast:tiger-raccoon": {
-   "a": 1.825,
-   "b": 1.824,
-   "n": 1,
-   "mean": 0.5,
-   "mult": 1
-  },
-  "slot:18": {
-   "a": 3.465,
-   "b": 3.65,
-   "n": 3,
-   "mean": 0.487,
-   "mult": 0.96
-  },
-  "song:1582849070288093": {
-   "a": 1.825,
-   "b": 1.824,
-   "n": 1,
-   "mean": 0.5,
-   "mult": 1
-  },
-  "theme:fitness": {
-   "a": 3.337,
-   "b": 3.795,
-   "n": 3,
-   "mean": 0.468,
-   "mult": 0.89
-  },
-  "story:long-junkfood-vs-fit": {
-   "a": 1.697,
-   "b": 1.958,
-   "n": 1,
-   "mean": 0.464,
-   "mult": 0.82
-  },
-  "cast:wolf-fox": {
-   "a": 1.697,
-   "b": 1.958,
-   "n": 1,
-   "mean": 0.464,
-   "mult": 0.82
-  },
-  "mood:techno": {
-   "a": 2.562,
-   "b": 2.923,
-   "n": 2,
-   "mean": 0.467,
-   "mult": 0.88
-  },
-  "slot:20": {
-   "a": 3.689,
-   "b": 3.445,
-   "n": 3,
-   "mean": 0.517,
-   "mult": 1.06
-  },
-  "song:523966117385305": {
-   "a": 1.697,
-   "b": 1.958,
-   "n": 1,
-   "mean": 0.464,
-   "mult": 0.82
-  },
-  "theme:responsibility": {
-   "a": 4.697,
-   "b": 4.217,
-   "n": 4,
-   "mean": 0.527,
+   "mean": 0.521,
    "mult": 1.09
   },
-  "story:long-auto-desk-slime-rocket-blame": {
-   "a": 1.925,
-   "b": 1.735,
-   "n": 1,
-   "mean": 0.526,
-   "mult": 1.15
-  },
-  "cast:lion-dog": {
-   "a": 1.925,
-   "b": 1.735,
-   "n": 1,
-   "mean": 0.526,
-   "mult": 1.15
-  },
-  "mood:workout": {
-   "a": 5.565,
-   "b": 5.037,
+  "style:phonk": {
+   "a": 5.106,
+   "b": 5.131,
    "n": 5,
-   "mean": 0.525,
-   "mult": 1.08
+   "mean": 0.499,
+   "mult": 1
   },
-  "slot:22": {
-   "a": 3.615,
-   "b": 3.533,
-   "n": 3,
-   "mean": 0.506,
+  "mood:phonk": {
+   "a": 4.367,
+   "b": 4.355,
+   "n": 4,
+   "mean": 0.501,
+   "mult": 1
+  },
+  "hook:statement": {
+   "a": 25.521,
+   "b": 24.852,
+   "n": 28,
+   "mean": 0.507,
    "mult": 1.02
   },
-  "song:2797624833755821": {
-   "a": 1.925,
-   "b": 1.735,
-   "n": 1,
-   "mean": 0.526,
-   "mult": 1.15
+  "slot:06": {
+   "a": 4.796,
+   "b": 3.937,
+   "n": 4,
+   "mean": 0.549,
+   "mult": 1.17
   },
-  "theme:health": {
-   "a": 1.813,
-   "b": 1.849,
+  "song:2173371459664032": {
+   "a": 1.969,
+   "b": 1.621,
    "n": 1,
-   "mean": 0.495,
-   "mult": 0.97
+   "mean": 0.548,
+   "mult": 1.32
   },
-  "story:long-stress-vs-breathe": {
-   "a": 1.813,
-   "b": 1.849,
+  "theme:saving": {
+   "a": 1.835,
+   "b": 1.775,
    "n": 1,
-   "mean": 0.495,
-   "mult": 0.97
+   "mean": 0.508,
+   "mult": 1.05
   },
-  "cast:raccoon-cat": {
-   "a": 1.813,
-   "b": 1.849,
+  "story:long-splurge-vs-stack": {
+   "a": 1.835,
+   "b": 1.775,
    "n": 1,
-   "mean": 0.495,
-   "mult": 0.97
+   "mean": 0.508,
+   "mult": 1.05
   },
-  "style:chase": {
-   "a": 8.137,
-   "b": 7.965,
+  "cast:dog-frog": {
+   "a": 1.835,
+   "b": 1.775,
+   "n": 1,
+   "mean": 0.508,
+   "mult": 1.05
+  },
+  "style:trap": {
+   "a": 7.656,
+   "b": 8.235,
    "n": 8,
-   "mean": 0.505,
-   "mult": 1.02
+   "mean": 0.482,
+   "mult": 0.95
   },
-  "slot:23": {
-   "a": 3.667,
-   "b": 3.49,
+  "mood:fight": {
+   "a": 4.746,
+   "b": 4.241,
+   "n": 4,
+   "mean": 0.528,
+   "mult": 1.1
+  },
+  "slot:09": {
+   "a": 4.298,
+   "b": 4.472,
+   "n": 4,
+   "mean": 0.49,
+   "mult": 0.97
+  },
+  "song:710139809801795": {
+   "a": 1.835,
+   "b": 1.775,
+   "n": 1,
+   "mean": 0.508,
+   "mult": 1.05
+  },
+  "theme:learning": {
+   "a": 1.496,
+   "b": 2.119,
+   "n": 1,
+   "mean": 0.414,
+   "mult": 0.6
+  },
+  "story:long-luck-vs-skill": {
+   "a": 1.496,
+   "b": 2.119,
+   "n": 1,
+   "mean": 0.414,
+   "mult": 0.6
+  },
+  "cast:penguin-fox": {
+   "a": 1.496,
+   "b": 2.119,
+   "n": 1,
+   "mean": 0.414,
+   "mult": 0.6
+  },
+  "mood:trap": {
+   "a": 3.203,
+   "b": 3.809,
+   "n": 3,
+   "mean": 0.457,
+   "mult": 0.85
+  },
+  "slot:12": {
+   "a": 3.991,
+   "b": 4.804,
+   "n": 4,
+   "mean": 0.454,
+   "mult": 0.86
+  },
+  "song:787229985250001": {
+   "a": 1.496,
+   "b": 2.119,
+   "n": 1,
+   "mean": 0.414,
+   "mult": 0.6
+  },
+  "theme:habits": {
+   "a": 2.433,
+   "b": 2.86,
+   "n": 2,
+   "mean": 0.46,
+   "mult": 0.85
+  },
+  "story:long-messy-vs-tidy": {
+   "a": 1.688,
+   "b": 1.935,
+   "n": 1,
+   "mean": 0.466,
+   "mult": 0.83
+  },
+  "cast:pig-frog": {
+   "a": 2.661,
+   "b": 2.638,
+   "n": 2,
+   "mean": 0.502,
+   "mult": 1.01
+  },
+  "style:drift": {
+   "a": 5.6,
+   "b": 5.393,
+   "n": 5,
+   "mean": 0.509,
+   "mult": 1.03
+  },
+  "slot:15": {
+   "a": 3.604,
+   "b": 3.428,
    "n": 3,
    "mean": 0.512,
    "mult": 1.04
   },
-  "song:2314774218570119": {
-   "a": 1.813,
-   "b": 1.849,
+  "song:552294292287280": {
+   "a": 1.688,
+   "b": 1.935,
    "n": 1,
-   "mean": 0.495,
-   "mult": 0.97
+   "mean": 0.466,
+   "mult": 0.83
   },
-  "theme:gratitude": {
-   "a": 1.964,
-   "b": 1.714,
+  "theme:comparison": {
+   "a": 1.805,
+   "b": 1.824,
    "n": 1,
-   "mean": 0.534,
-   "mult": 1.21
-  },
-  "story:long-greed-vs-gratitude": {
-   "a": 1.964,
-   "b": 1.714,
-   "n": 1,
-   "mean": 0.534,
-   "mult": 1.21
-  },
-  "cast:fox-panda": {
-   "a": 1.964,
-   "b": 1.714,
-   "n": 1,
-   "mean": 0.534,
-   "mult": 1.21
-  },
-  "style:epic": {
-   "a": 8.312,
-   "b": 7.488,
-   "n": 8,
-   "mean": 0.526,
-   "mult": 1.08
-  },
-  "song:893846284593181": {
-   "a": 1.964,
-   "b": 1.714,
-   "n": 1,
-   "mean": 0.534,
-   "mult": 1.21
-  },
-  "story:long-complain-vs-solve": {
-   "a": 1.875,
-   "b": 1.81,
-   "n": 1,
-   "mean": 0.509,
-   "mult": 1.05
-  },
-  "cast:monkey-wolf": {
-   "a": 1.875,
-   "b": 1.81,
-   "n": 1,
-   "mean": 0.509,
-   "mult": 1.05
-  },
-  "mood:rage": {
-   "a": 2.791,
-   "b": 2.811,
-   "n": 2,
-   "mean": 0.498,
+   "mean": 0.497,
    "mult": 0.99
   },
-  "song:1347176186322399": {
-   "a": 1.875,
-   "b": 1.81,
+  "story:long-auto-village-meteor-rocket-binoculars": {
+   "a": 1.805,
+   "b": 1.824,
    "n": 1,
-   "mean": 0.509,
-   "mult": 1.05
+   "mean": 0.497,
+   "mult": 0.99
   },
-  "story:long-snooze-vs-rise": {
-   "a": 1.765,
-   "b": 1.926,
+  "cast:tiger-raccoon": {
+   "a": 1.805,
+   "b": 1.824,
    "n": 1,
-   "mean": 0.478,
-   "mult": 0.89
+   "mean": 0.497,
+   "mult": 0.99
   },
-  "cast:rabbit-bear": {
-   "a": 2.683,
-   "b": 2.727,
+  "slot:18": {
+   "a": 3.405,
+   "b": 3.648,
+   "n": 3,
+   "mean": 0.483,
+   "mult": 0.94
+  },
+  "song:1582849070288093": {
+   "a": 1.805,
+   "b": 1.824,
+   "n": 1,
+   "mean": 0.497,
+   "mult": 0.99
+  },
+  "theme:fitness": {
+   "a": 3.278,
+   "b": 3.791,
+   "n": 3,
+   "mean": 0.464,
+   "mult": 0.88
+  },
+  "story:long-junkfood-vs-fit": {
+   "a": 1.679,
+   "b": 1.956,
+   "n": 1,
+   "mean": 0.462,
+   "mult": 0.81
+  },
+  "cast:wolf-fox": {
+   "a": 1.679,
+   "b": 1.956,
+   "n": 1,
+   "mean": 0.462,
+   "mult": 0.81
+  },
+  "mood:techno": {
+   "a": 2.523,
+   "b": 2.92,
    "n": 2,
-   "mean": 0.496,
-   "mult": 0.98
+   "mean": 0.464,
+   "mult": 0.86
   },
-  "mood:epic": {
-   "a": 2.556,
-   "b": 2.839,
-   "n": 2,
-   "mean": 0.474,
-   "mult": 0.9
-  },
-  "song:1278124710189739": {
-   "a": 1.765,
-   "b": 1.926,
-   "n": 1,
-   "mean": 0.478,
-   "mult": 0.89
-  },
-  "theme:planning": {
-   "a": 1.995,
-   "b": 1.703,
-   "n": 1,
-   "mean": 0.54,
-   "mult": 1.24
-  },
-  "story:long-auto-rooftop-piano-bunker-coffee": {
-   "a": 1.995,
-   "b": 1.703,
-   "n": 1,
-   "mean": 0.54,
-   "mult": 1.24
-  },
-  "mood:dark trap": {
-   "a": 1.995,
-   "b": 1.703,
-   "n": 1,
-   "mean": 0.54,
-   "mult": 1.24
-  },
-  "song:453655116173299": {
-   "a": 1.995,
-   "b": 1.703,
-   "n": 1,
-   "mean": 0.54,
-   "mult": 1.24
-  },
-  "story:long-auto-village-boulder-pillowfort-game": {
-   "a": 1.792,
-   "b": 1.913,
-   "n": 1,
-   "mean": 0.484,
-   "mult": 0.92
-  },
-  "cast:penguin-panda": {
-   "a": 1.792,
-   "b": 1.913,
-   "n": 1,
-   "mean": 0.484,
-   "mult": 0.92
-  },
-  "hook:question": {
-   "a": 2.64,
-   "b": 2.837,
-   "n": 2,
-   "mean": 0.482,
-   "mult": 0.93
-  },
-  "song:6909262049112583": {
-   "a": 1.792,
-   "b": 1.913,
-   "n": 1,
-   "mean": 0.484,
-   "mult": 0.92
-  },
-  "theme:teamwork": {
-   "a": 2.1,
-   "b": 1.61,
-   "n": 1,
-   "mean": 0.566,
-   "mult": 1.45
-  },
-  "story:long-auto-desk-robot-bunker-blame": {
-   "a": 2.1,
-   "b": 1.61,
-   "n": 1,
-   "mean": 0.566,
-   "mult": 1.45
-  },
-  "cast:rabbit-fox": {
-   "a": 2.1,
-   "b": 1.61,
-   "n": 1,
-   "mean": 0.566,
-   "mult": 1.45
-  },
-  "song:1005838691067398": {
-   "a": 2.1,
-   "b": 1.61,
-   "n": 1,
-   "mean": 0.566,
-   "mult": 1.45
-  },
-  "theme:patience": {
-   "a": 1.842,
-   "b": 1.873,
-   "n": 1,
-   "mean": 0.496,
-   "mult": 0.98
-  },
-  "story:long-rush-vs-patience": {
-   "a": 1.842,
-   "b": 1.873,
-   "n": 1,
-   "mean": 0.496,
-   "mult": 0.98
-  },
-  "cast:beaver-monkey": {
-   "a": 1.842,
-   "b": 1.873,
-   "n": 1,
-   "mean": 0.496,
-   "mult": 0.98
-  },
-  "mood:hype": {
-   "a": 2.804,
-   "b": 2.704,
-   "n": 2,
-   "mean": 0.509,
-   "mult": 1.04
-  },
-  "song:1625610581413864": {
-   "a": 1.842,
-   "b": 1.873,
-   "n": 1,
-   "mean": 0.496,
-   "mult": 0.98
-  },
-  "theme:discipline": {
-   "a": 3.749,
-   "b": 3.554,
+  "slot:20": {
+   "a": 3.626,
+   "b": 3.444,
    "n": 3,
    "mean": 0.513,
    "mult": 1.05
   },
-  "story:long-auto-desert-boulder-dome-shopping": {
-   "a": 1.918,
-   "b": 1.8,
+  "song:523966117385305": {
+   "a": 1.679,
+   "b": 1.956,
    "n": 1,
-   "mean": 0.516,
-   "mult": 1.09
+   "mean": 0.462,
+   "mult": 0.81
   },
-  "mood:epic cinematic": {
-   "a": 1.918,
-   "b": 1.8,
-   "n": 1,
-   "mean": 0.516,
-   "mult": 1.09
-  },
-  "song:1223134719013093": {
-   "a": 1.918,
-   "b": 1.8,
-   "n": 1,
-   "mean": 0.516,
-   "mult": 1.09
-  },
-  "theme:study": {
-   "a": 1.966,
-   "b": 1.768,
-   "n": 1,
-   "mean": 0.527,
-   "mult": 1.15
-  },
-  "story:long-auto-space-boulder-beanstalk-phone": {
-   "a": 1.966,
-   "b": 1.768,
-   "n": 1,
-   "mean": 0.527,
-   "mult": 1.15
-  },
-  "cast:cat-wolf": {
-   "a": 1.966,
-   "b": 1.768,
-   "n": 1,
-   "mean": 0.527,
-   "mult": 1.15
-  },
-  "mood:bass drop": {
-   "a": 2.797,
-   "b": 2.737,
-   "n": 2,
-   "mean": 0.505,
-   "mult": 1.02
-  },
-  "hook:wait-for-it": {
-   "a": 4.687,
-   "b": 4.485,
+  "theme:responsibility": {
+   "a": 4.611,
+   "b": 4.218,
    "n": 4,
-   "mean": 0.511,
-   "mult": 1.04
+   "mean": 0.522,
+   "mult": 1.07
   },
-  "song:1342795691309863": {
-   "a": 1.966,
-   "b": 1.768,
-   "n": 1,
-   "mean": 0.527,
-   "mult": 1.15
-  },
-  "theme:money": {
-   "a": 1.819,
-   "b": 1.921,
-   "n": 1,
-   "mean": 0.486,
-   "mult": 0.93
-  },
-  "story:long-spend-vs-save": {
-   "a": 1.819,
-   "b": 1.921,
-   "n": 1,
-   "mean": 0.486,
-   "mult": 0.93
-  },
-  "hook:warning": {
-   "a": 1.819,
-   "b": 1.921,
-   "n": 1,
-   "mean": 0.486,
-   "mult": 0.93
-  },
-  "song:349991522078777": {
-   "a": 1.819,
-   "b": 1.921,
-   "n": 1,
-   "mean": 0.486,
-   "mult": 0.93
-  },
-  "theme:kindness": {
-   "a": 1.844,
-   "b": 1.903,
-   "n": 1,
-   "mean": 0.492,
-   "mult": 0.96
-  },
-  "story:long-hoard-vs-share": {
-   "a": 1.844,
-   "b": 1.903,
-   "n": 1,
-   "mean": 0.492,
-   "mult": 0.96
-  },
-  "cast:fox-rabbit": {
-   "a": 1.844,
-   "b": 1.903,
-   "n": 1,
-   "mean": 0.492,
-   "mult": 0.96
-  },
-  "mood:intense phonk": {
-   "a": 1.844,
-   "b": 1.903,
-   "n": 1,
-   "mean": 0.492,
-   "mult": 0.96
-  },
-  "song:1375849874508217": {
-   "a": 1.844,
-   "b": 1.903,
-   "n": 1,
-   "mean": 0.492,
-   "mult": 0.96
-  },
-  "story:long-auto-kitchen-robot-rocket-hammock": {
-   "a": 1.965,
-   "b": 1.789,
+  "story:long-auto-desk-slime-rocket-blame": {
+   "a": 1.903,
+   "b": 1.736,
    "n": 1,
    "mean": 0.523,
-   "mult": 1.13
+   "mult": 1.14
   },
-  "cast:raccoon-frog": {
-   "a": 1.965,
-   "b": 1.789,
+  "cast:lion-dog": {
+   "a": 1.903,
+   "b": 1.736,
    "n": 1,
    "mean": 0.523,
-   "mult": 1.13
+   "mult": 1.14
   },
-  "song:612291812716191": {
-   "a": 1.965,
-   "b": 1.789,
-   "n": 1,
-   "mean": 0.523,
-   "mult": 1.13
+  "mood:workout": {
+   "a": 5.459,
+   "b": 5.038,
+   "n": 5,
+   "mean": 0.52,
+   "mult": 1.06
   },
-  "theme:courage": {
-   "a": 1.848,
-   "b": 1.913,
-   "n": 1,
-   "mean": 0.491,
-   "mult": 0.95
-  },
-  "story:long-auto-undersea-trash-trampoline-hide": {
-   "a": 1.848,
-   "b": 1.913,
-   "n": 1,
-   "mean": 0.491,
-   "mult": 0.95
-  },
-  "cast:pig-beaver": {
-   "a": 1.848,
-   "b": 1.913,
-   "n": 1,
-   "mean": 0.491,
-   "mult": 0.95
-  },
-  "mood:drift": {
-   "a": 1.848,
-   "b": 1.913,
-   "n": 1,
-   "mean": 0.491,
-   "mult": 0.95
-  },
-  "song:624153045900123": {
-   "a": 1.848,
-   "b": 1.913,
-   "n": 1,
-   "mean": 0.491,
-   "mult": 0.95
-  },
-  "theme:consistency": {
-   "a": 3.651,
-   "b": 3.821,
+  "slot:22": {
+   "a": 3.553,
+   "b": 3.532,
    "n": 3,
-   "mean": 0.489,
-   "mult": 0.96
-  },
-  "story:long-auto-snow-piano-drill-party": {
-   "a": 1.892,
-   "b": 1.876,
-   "n": 1,
-   "mean": 0.502,
-   "mult": 1.01
-  },
-  "cast:lion-sloth": {
-   "a": 1.892,
-   "b": 1.876,
-   "n": 1,
-   "mean": 0.502,
-   "mult": 1.01
-  },
-  "song:665804988807148": {
-   "a": 1.892,
-   "b": 1.876,
-   "n": 1,
-   "mean": 0.502,
-   "mult": 1.01
-  },
-  "story:long-auto-highway-meteor-drill-game": {
-   "a": 1.848,
-   "b": 1.924,
-   "n": 1,
-   "mean": 0.49,
-   "mult": 0.95
-  },
-  "cast:frog-raccoon": {
-   "a": 1.848,
-   "b": 1.924,
-   "n": 1,
-   "mean": 0.49,
-   "mult": 0.95
-  },
-  "mood:gym": {
-   "a": 2.797,
-   "b": 2.782,
-   "n": 2,
    "mean": 0.501,
    "mult": 1.01
   },
-  "song:980079847595892": {
-   "a": 1.848,
-   "b": 1.924,
+  "song:2797624833755821": {
+   "a": 1.903,
+   "b": 1.736,
    "n": 1,
-   "mean": 0.49,
-   "mult": 0.95
+   "mean": 0.523,
+   "mult": 1.14
   },
-  "story:long-auto-castle-ufo-drill-blame": {
-   "a": 1.935,
-   "b": 1.841,
+  "theme:health": {
+   "a": 1.793,
+   "b": 1.849,
    "n": 1,
-   "mean": 0.512,
+   "mean": 0.492,
+   "mult": 0.96
+  },
+  "story:long-stress-vs-breathe": {
+   "a": 1.793,
+   "b": 1.849,
+   "n": 1,
+   "mean": 0.492,
+   "mult": 0.96
+  },
+  "cast:raccoon-cat": {
+   "a": 1.793,
+   "b": 1.849,
+   "n": 1,
+   "mean": 0.492,
+   "mult": 0.96
+  },
+  "style:chase": {
+   "a": 7.966,
+   "b": 7.962,
+   "n": 8,
+   "mean": 0.5,
+   "mult": 1
+  },
+  "slot:23": {
+   "a": 3.603,
+   "b": 3.49,
+   "n": 3,
+   "mean": 0.508,
+   "mult": 1.03
+  },
+  "song:2314774218570119": {
+   "a": 1.793,
+   "b": 1.849,
+   "n": 1,
+   "mean": 0.492,
+   "mult": 0.96
+  },
+  "theme:gratitude": {
+   "a": 1.943,
+   "b": 1.715,
+   "n": 1,
+   "mean": 0.531,
+   "mult": 1.19
+  },
+  "story:long-greed-vs-gratitude": {
+   "a": 1.943,
+   "b": 1.715,
+   "n": 1,
+   "mean": 0.531,
+   "mult": 1.19
+  },
+  "cast:fox-panda": {
+   "a": 1.943,
+   "b": 1.715,
+   "n": 1,
+   "mean": 0.531,
+   "mult": 1.19
+  },
+  "style:epic": {
+   "a": 9.19,
+   "b": 8.371,
+   "n": 9,
+   "mean": 0.523,
    "mult": 1.07
   },
-  "cast:pig-lion": {
-   "a": 1.935,
-   "b": 1.841,
+  "song:893846284593181": {
+   "a": 1.943,
+   "b": 1.715,
    "n": 1,
-   "mean": 0.512,
-   "mult": 1.07
+   "mean": 0.531,
+   "mult": 1.19
   },
-  "song:4548216012158972": {
-   "a": 1.935,
-   "b": 1.841,
+  "story:long-complain-vs-solve": {
+   "a": 1.854,
+   "b": 1.81,
    "n": 1,
-   "mean": 0.512,
-   "mult": 1.07
+   "mean": 0.506,
+   "mult": 1.03
   },
-  "story:long-auto-highway-robot-tower-megaphone": {
-   "a": 1.962,
-   "b": 1.831,
+  "cast:monkey-wolf": {
+   "a": 1.854,
+   "b": 1.81,
    "n": 1,
-   "mean": 0.517,
-   "mult": 1.1
+   "mean": 0.506,
+   "mult": 1.03
   },
-  "cast:raccoon-wolf": {
-   "a": 1.962,
-   "b": 1.831,
+  "mood:rage": {
+   "a": 2.748,
+   "b": 2.81,
+   "n": 2,
+   "mean": 0.494,
+   "mult": 0.98
+  },
+  "song:1347176186322399": {
+   "a": 1.854,
+   "b": 1.81,
    "n": 1,
-   "mean": 0.517,
-   "mult": 1.1
+   "mean": 0.506,
+   "mult": 1.03
   },
-  "song:3100149430316741": {
-   "a": 1.962,
-   "b": 1.831,
+  "story:long-snooze-vs-rise": {
+   "a": 1.745,
+   "b": 1.925,
    "n": 1,
-   "mean": 0.517,
-   "mult": 1.1
+   "mean": 0.476,
+   "mult": 0.87
   },
-  "story:long-quit-vs-steady": {
-   "a": 1.831,
-   "b": 1.969,
-   "n": 1,
-   "mean": 0.482,
-   "mult": 0.91
-  },
-  "cast:panda-beaver": {
-   "a": 1.831,
-   "b": 1.969,
-   "n": 1,
-   "mean": 0.482,
-   "mult": 0.91
-  },
-  "song:556944786364191": {
-   "a": 1.831,
-   "b": 1.969,
-   "n": 1,
-   "mean": 0.482,
-   "mult": 0.91
-  },
-  "theme:preparation": {
-   "a": 2.785,
-   "b": 2.876,
+  "cast:rabbit-bear": {
+   "a": 2.642,
+   "b": 2.725,
    "n": 2,
    "mean": 0.492,
    "mult": 0.97
   },
-  "story:long-party-vs-prepare": {
-   "a": 1.948,
-   "b": 1.858,
-   "n": 1,
-   "mean": 0.512,
-   "mult": 1.06
+  "mood:epic": {
+   "a": 3.818,
+   "b": 3.48,
+   "n": 3,
+   "mean": 0.523,
+   "mult": 1.09
   },
-  "cast:bear-frog": {
-   "a": 1.948,
-   "b": 1.858,
-   "n": 1,
-   "mean": 0.512,
-   "mult": 1.06
-  },
-  "song:851155007623622": {
-   "a": 1.948,
-   "b": 1.858,
-   "n": 1,
-   "mean": 0.512,
-   "mult": 1.06
-  },
-  "story:long-auto-kitchen-trash-bridge-megaphone": {
-   "a": 1.865,
-   "b": 1.965,
-   "n": 1,
-   "mean": 0.487,
-   "mult": 0.93
-  },
-  "cast:dog-lion": {
-   "a": 1.865,
-   "b": 1.965,
-   "n": 1,
-   "mean": 0.487,
-   "mult": 0.93
-  },
-  "slot:11": {
-   "a": 2.861,
-   "b": 2.86,
-   "n": 2,
-   "mean": 0.5,
-   "mult": 1
-  },
-  "song:1758844222197863": {
-   "a": 1.865,
-   "b": 1.965,
-   "n": 1,
-   "mean": 0.487,
-   "mult": 0.93
-  },
-  "theme:anger": {
-   "a": 1.883,
-   "b": 1.959,
-   "n": 1,
-   "mean": 0.49,
-   "mult": 0.95
-  },
-  "story:long-drama-vs-peace": {
-   "a": 1.883,
-   "b": 1.959,
-   "n": 1,
-   "mean": 0.49,
-   "mult": 0.95
-  },
-  "cast:beaver-panda": {
-   "a": 1.883,
-   "b": 1.959,
-   "n": 1,
-   "mean": 0.49,
-   "mult": 0.95
-  },
-  "slot:16": {
-   "a": 2.812,
-   "b": 2.935,
-   "n": 2,
-   "mean": 0.489,
-   "mult": 0.96
-  },
-  "song:1071923010640347": {
-   "a": 1.883,
-   "b": 1.959,
-   "n": 1,
-   "mean": 0.49,
-   "mult": 0.95
-  },
-  "story:long-auto-highway-tornado-umbrella-party": {
-   "a": 1.837,
-   "b": 2.019,
+  "song:1278124710189739": {
+   "a": 1.745,
+   "b": 1.925,
    "n": 1,
    "mean": 0.476,
-   "mult": 0.88
+   "mult": 0.87
   },
-  "cast:lion-raccoon": {
-   "a": 1.837,
-   "b": 2.019,
+  "theme:planning": {
+   "a": 1.973,
+   "b": 1.704,
    "n": 1,
-   "mean": 0.476,
-   "mult": 0.88
+   "mean": 0.537,
+   "mult": 1.22
   },
-  "mood:battle": {
-   "a": 1.837,
-   "b": 2.019,
+  "story:long-auto-rooftop-piano-bunker-coffee": {
+   "a": 1.973,
+   "b": 1.704,
    "n": 1,
-   "mean": 0.476,
-   "mult": 0.88
+   "mean": 0.537,
+   "mult": 1.22
   },
-  "slot:21": {
-   "a": 2.753,
-   "b": 3.02,
+  "mood:dark trap": {
+   "a": 1.973,
+   "b": 1.704,
+   "n": 1,
+   "mean": 0.537,
+   "mult": 1.22
+  },
+  "song:453655116173299": {
+   "a": 1.973,
+   "b": 1.704,
+   "n": 1,
+   "mean": 0.537,
+   "mult": 1.22
+  },
+  "story:long-auto-village-boulder-pillowfort-game": {
+   "a": 1.772,
+   "b": 1.912,
+   "n": 1,
+   "mean": 0.481,
+   "mult": 0.9
+  },
+  "cast:penguin-panda": {
+   "a": 1.772,
+   "b": 1.912,
+   "n": 1,
+   "mean": 0.481,
+   "mult": 0.9
+  },
+  "hook:question": {
+   "a": 2.6,
+   "b": 2.835,
    "n": 2,
-   "mean": 0.477,
+   "mean": 0.478,
    "mult": 0.92
   },
-  "song:2154720224824190": {
-   "a": 1.837,
-   "b": 2.019,
+  "song:6909262049112583": {
+   "a": 1.772,
+   "b": 1.912,
    "n": 1,
-   "mean": 0.476,
-   "mult": 0.88
+   "mean": 0.481,
+   "mult": 0.9
+  },
+  "theme:teamwork": {
+   "a": 2.077,
+   "b": 1.612,
+   "n": 1,
+   "mean": 0.563,
+   "mult": 1.42
+  },
+  "story:long-auto-desk-robot-bunker-blame": {
+   "a": 2.077,
+   "b": 1.612,
+   "n": 1,
+   "mean": 0.563,
+   "mult": 1.42
+  },
+  "cast:rabbit-fox": {
+   "a": 2.077,
+   "b": 1.612,
+   "n": 1,
+   "mean": 0.563,
+   "mult": 1.42
+  },
+  "song:1005838691067398": {
+   "a": 2.077,
+   "b": 1.612,
+   "n": 1,
+   "mean": 0.563,
+   "mult": 1.42
+  },
+  "theme:patience": {
+   "a": 1.822,
+   "b": 1.873,
+   "n": 1,
+   "mean": 0.493,
+   "mult": 0.96
+  },
+  "story:long-rush-vs-patience": {
+   "a": 1.822,
+   "b": 1.873,
+   "n": 1,
+   "mean": 0.493,
+   "mult": 0.96
+  },
+  "cast:beaver-monkey": {
+   "a": 1.822,
+   "b": 1.873,
+   "n": 1,
+   "mean": 0.493,
+   "mult": 0.96
+  },
+  "mood:hype": {
+   "a": 2.762,
+   "b": 2.704,
+   "n": 2,
+   "mean": 0.505,
+   "mult": 1.02
+  },
+  "song:1625610581413864": {
+   "a": 1.822,
+   "b": 1.873,
+   "n": 1,
+   "mean": 0.493,
+   "mult": 0.96
+  },
+  "theme:discipline": {
+   "a": 3.684,
+   "b": 3.554,
+   "n": 3,
+   "mean": 0.509,
+   "mult": 1.03
+  },
+  "story:long-auto-desert-boulder-dome-shopping": {
+   "a": 1.897,
+   "b": 1.801,
+   "n": 1,
+   "mean": 0.513,
+   "mult": 1.07
+  },
+  "mood:epic cinematic": {
+   "a": 1.897,
+   "b": 1.801,
+   "n": 1,
+   "mean": 0.513,
+   "mult": 1.07
+  },
+  "song:1223134719013093": {
+   "a": 1.897,
+   "b": 1.801,
+   "n": 1,
+   "mean": 0.513,
+   "mult": 1.07
+  },
+  "theme:study": {
+   "a": 1.944,
+   "b": 1.769,
+   "n": 1,
+   "mean": 0.524,
+   "mult": 1.14
+  },
+  "story:long-auto-space-boulder-beanstalk-phone": {
+   "a": 1.944,
+   "b": 1.769,
+   "n": 1,
+   "mean": 0.524,
+   "mult": 1.14
+  },
+  "cast:cat-wolf": {
+   "a": 1.944,
+   "b": 1.769,
+   "n": 1,
+   "mean": 0.524,
+   "mult": 1.14
+  },
+  "mood:bass drop": {
+   "a": 2.755,
+   "b": 2.736,
+   "n": 2,
+   "mean": 0.502,
+   "mult": 1.01
+  },
+  "hook:wait-for-it": {
+   "a": 4.599,
+   "b": 4.485,
+   "n": 4,
+   "mean": 0.506,
+   "mult": 1.02
+  },
+  "song:1342795691309863": {
+   "a": 1.944,
+   "b": 1.769,
+   "n": 1,
+   "mean": 0.524,
+   "mult": 1.14
+  },
+  "theme:money": {
+   "a": 1.799,
+   "b": 1.92,
+   "n": 1,
+   "mean": 0.484,
+   "mult": 0.92
+  },
+  "story:long-spend-vs-save": {
+   "a": 1.799,
+   "b": 1.92,
+   "n": 1,
+   "mean": 0.484,
+   "mult": 0.92
+  },
+  "hook:warning": {
+   "a": 1.799,
+   "b": 1.92,
+   "n": 1,
+   "mean": 0.484,
+   "mult": 0.92
+  },
+  "song:349991522078777": {
+   "a": 1.799,
+   "b": 1.92,
+   "n": 1,
+   "mean": 0.484,
+   "mult": 0.92
+  },
+  "theme:kindness": {
+   "a": 1.824,
+   "b": 1.902,
+   "n": 1,
+   "mean": 0.489,
+   "mult": 0.94
+  },
+  "story:long-hoard-vs-share": {
+   "a": 1.824,
+   "b": 1.902,
+   "n": 1,
+   "mean": 0.489,
+   "mult": 0.94
+  },
+  "cast:fox-rabbit": {
+   "a": 1.824,
+   "b": 1.902,
+   "n": 1,
+   "mean": 0.489,
+   "mult": 0.94
+  },
+  "mood:intense phonk": {
+   "a": 1.824,
+   "b": 1.902,
+   "n": 1,
+   "mean": 0.489,
+   "mult": 0.94
+  },
+  "song:1375849874508217": {
+   "a": 1.824,
+   "b": 1.902,
+   "n": 1,
+   "mean": 0.489,
+   "mult": 0.94
+  },
+  "story:long-auto-kitchen-robot-rocket-hammock": {
+   "a": 1.943,
+   "b": 1.79,
+   "n": 1,
+   "mean": 0.521,
+   "mult": 1.12
+  },
+  "cast:raccoon-frog": {
+   "a": 1.943,
+   "b": 1.79,
+   "n": 1,
+   "mean": 0.521,
+   "mult": 1.12
+  },
+  "song:612291812716191": {
+   "a": 1.943,
+   "b": 1.79,
+   "n": 1,
+   "mean": 0.521,
+   "mult": 1.12
+  },
+  "theme:courage": {
+   "a": 1.827,
+   "b": 1.913,
+   "n": 1,
+   "mean": 0.489,
+   "mult": 0.94
+  },
+  "story:long-auto-undersea-trash-trampoline-hide": {
+   "a": 1.827,
+   "b": 1.913,
+   "n": 1,
+   "mean": 0.489,
+   "mult": 0.94
+  },
+  "cast:pig-beaver": {
+   "a": 1.827,
+   "b": 1.913,
+   "n": 1,
+   "mean": 0.489,
+   "mult": 0.94
+  },
+  "mood:drift": {
+   "a": 1.827,
+   "b": 1.913,
+   "n": 1,
+   "mean": 0.489,
+   "mult": 0.94
+  },
+  "song:624153045900123": {
+   "a": 1.827,
+   "b": 1.913,
+   "n": 1,
+   "mean": 0.489,
+   "mult": 0.94
+  },
+  "theme:consistency": {
+   "a": 3.586,
+   "b": 3.819,
+   "n": 3,
+   "mean": 0.484,
+   "mult": 0.95
+  },
+  "story:long-auto-snow-piano-drill-party": {
+   "a": 1.87,
+   "b": 1.876,
+   "n": 1,
+   "mean": 0.499,
+   "mult": 1
+  },
+  "cast:lion-sloth": {
+   "a": 1.87,
+   "b": 1.876,
+   "n": 1,
+   "mean": 0.499,
+   "mult": 1
+  },
+  "song:665804988807148": {
+   "a": 1.87,
+   "b": 1.876,
+   "n": 1,
+   "mean": 0.499,
+   "mult": 1
+  },
+  "story:long-auto-highway-meteor-drill-game": {
+   "a": 1.827,
+   "b": 1.924,
+   "n": 1,
+   "mean": 0.487,
+   "mult": 0.93
+  },
+  "cast:frog-raccoon": {
+   "a": 1.827,
+   "b": 1.924,
+   "n": 1,
+   "mean": 0.487,
+   "mult": 0.93
+  },
+  "mood:gym": {
+   "a": 2.753,
+   "b": 2.781,
+   "n": 2,
+   "mean": 0.497,
+   "mult": 0.99
+  },
+  "song:980079847595892": {
+   "a": 1.827,
+   "b": 1.924,
+   "n": 1,
+   "mean": 0.487,
+   "mult": 0.93
+  },
+  "story:long-auto-castle-ufo-drill-blame": {
+   "a": 1.913,
+   "b": 1.841,
+   "n": 1,
+   "mean": 0.51,
+   "mult": 1.05
+  },
+  "cast:pig-lion": {
+   "a": 1.913,
+   "b": 1.841,
+   "n": 1,
+   "mean": 0.51,
+   "mult": 1.05
+  },
+  "song:4548216012158972": {
+   "a": 1.913,
+   "b": 1.841,
+   "n": 1,
+   "mean": 0.51,
+   "mult": 1.05
+  },
+  "story:long-auto-highway-robot-tower-megaphone": {
+   "a": 1.94,
+   "b": 1.831,
+   "n": 1,
+   "mean": 0.514,
+   "mult": 1.08
+  },
+  "cast:raccoon-wolf": {
+   "a": 1.94,
+   "b": 1.831,
+   "n": 1,
+   "mean": 0.514,
+   "mult": 1.08
+  },
+  "song:3100149430316741": {
+   "a": 1.94,
+   "b": 1.831,
+   "n": 1,
+   "mean": 0.514,
+   "mult": 1.08
+  },
+  "story:long-quit-vs-steady": {
+   "a": 1.81,
+   "b": 1.967,
+   "n": 1,
+   "mean": 0.479,
+   "mult": 0.9
+  },
+  "cast:panda-beaver": {
+   "a": 1.81,
+   "b": 1.967,
+   "n": 1,
+   "mean": 0.479,
+   "mult": 0.9
+  },
+  "song:556944786364191": {
+   "a": 1.81,
+   "b": 1.967,
+   "n": 1,
+   "mean": 0.479,
+   "mult": 0.9
+  },
+  "theme:preparation": {
+   "a": 2.742,
+   "b": 2.875,
+   "n": 2,
+   "mean": 0.488,
+   "mult": 0.95
+  },
+  "story:long-party-vs-prepare": {
+   "a": 1.926,
+   "b": 1.858,
+   "n": 1,
+   "mean": 0.509,
+   "mult": 1.05
+  },
+  "cast:bear-frog": {
+   "a": 1.926,
+   "b": 1.858,
+   "n": 1,
+   "mean": 0.509,
+   "mult": 1.05
+  },
+  "song:851155007623622": {
+   "a": 1.926,
+   "b": 1.858,
+   "n": 1,
+   "mean": 0.509,
+   "mult": 1.05
+  },
+  "story:long-auto-kitchen-trash-bridge-megaphone": {
+   "a": 1.844,
+   "b": 1.964,
+   "n": 1,
+   "mean": 0.484,
+   "mult": 0.92
+  },
+  "cast:dog-lion": {
+   "a": 1.844,
+   "b": 1.964,
+   "n": 1,
+   "mean": 0.484,
+   "mult": 0.92
+  },
+  "slot:11": {
+   "a": 3.865,
+   "b": 3.742,
+   "n": 3,
+   "mean": 0.508,
+   "mult": 1.03
+  },
+  "song:1758844222197863": {
+   "a": 1.844,
+   "b": 1.964,
+   "n": 1,
+   "mean": 0.484,
+   "mult": 0.92
+  },
+  "theme:anger": {
+   "a": 1.862,
+   "b": 1.958,
+   "n": 1,
+   "mean": 0.487,
+   "mult": 0.94
+  },
+  "story:long-drama-vs-peace": {
+   "a": 1.862,
+   "b": 1.958,
+   "n": 1,
+   "mean": 0.487,
+   "mult": 0.94
+  },
+  "cast:beaver-panda": {
+   "a": 1.862,
+   "b": 1.958,
+   "n": 1,
+   "mean": 0.487,
+   "mult": 0.94
+  },
+  "slot:16": {
+   "a": 4.068,
+   "b": 3.577,
+   "n": 3,
+   "mean": 0.532,
+   "mult": 1.12
+  },
+  "song:1071923010640347": {
+   "a": 1.862,
+   "b": 1.958,
+   "n": 1,
+   "mean": 0.487,
+   "mult": 0.94
+  },
+  "story:long-auto-highway-tornado-umbrella-party": {
+   "a": 1.816,
+   "b": 2.017,
+   "n": 1,
+   "mean": 0.474,
+   "mult": 0.87
+  },
+  "cast:lion-raccoon": {
+   "a": 1.816,
+   "b": 2.017,
+   "n": 1,
+   "mean": 0.474,
+   "mult": 0.87
+  },
+  "mood:battle": {
+   "a": 2.864,
+   "b": 2.899,
+   "n": 2,
+   "mean": 0.497,
+   "mult": 0.99
+  },
+  "slot:21": {
+   "a": 2.71,
+   "b": 3.017,
+   "n": 2,
+   "mean": 0.473,
+   "mult": 0.9
+  },
+  "song:2154720224824190": {
+   "a": 1.816,
+   "b": 2.017,
+   "n": 1,
+   "mean": 0.474,
+   "mult": 0.87
   },
   "story:long-wait-vs-start": {
-   "a": 1.996,
+   "a": 1.972,
    "b": 1.896,
    "n": 1,
-   "mean": 0.513,
-   "mult": 1.07
+   "mean": 0.51,
+   "mult": 1.05
   },
   "cast:pig-penguin": {
-   "a": 1.996,
+   "a": 1.972,
    "b": 1.896,
    "n": 1,
-   "mean": 0.513,
-   "mult": 1.07
+   "mean": 0.51,
+   "mult": 1.05
   },
   "song:5996085227156818": {
-   "a": 1.996,
+   "a": 1.972,
    "b": 1.896,
    "n": 1,
-   "mean": 0.513,
-   "mult": 1.07
+   "mean": 0.51,
+   "mult": 1.05
   },
   "story:long-auto-undersea-slime-catapult-selfie": {
-   "a": 1.928,
-   "b": 1.976,
+   "a": 1.906,
+   "b": 1.975,
    "n": 1,
-   "mean": 0.494,
-   "mult": 0.97
+   "mean": 0.491,
+   "mult": 0.95
   },
   "cast:rabbit-sloth": {
-   "a": 1.928,
-   "b": 1.976,
+   "a": 1.906,
+   "b": 1.975,
    "n": 1,
-   "mean": 0.494,
-   "mult": 0.97
+   "mean": 0.491,
+   "mult": 0.95
   },
   "song:2091179171467889": {
-   "a": 1.928,
-   "b": 1.976,
+   "a": 1.906,
+   "b": 1.975,
    "n": 1,
-   "mean": 0.494,
-   "mult": 0.97
+   "mean": 0.491,
+   "mult": 0.95
   },
   "theme:listening": {
-   "a": 1.917,
-   "b": 2.001,
-   "n": 1,
-   "mean": 0.489,
-   "mult": 0.95
+   "a": 3.195,
+   "b": 2.644,
+   "n": 2,
+   "mean": 0.547,
+   "mult": 1.21
   },
   "story:long-ignore-vs-listen": {
-   "a": 1.917,
-   "b": 2.001,
+   "a": 1.894,
+   "b": 2,
    "n": 1,
-   "mean": 0.489,
-   "mult": 0.95
+   "mean": 0.486,
+   "mult": 0.93
   },
   "cast:dog-tiger": {
-   "a": 1.917,
-   "b": 2.001,
+   "a": 1.894,
+   "b": 2,
    "n": 1,
-   "mean": 0.489,
-   "mult": 0.95
+   "mean": 0.486,
+   "mult": 0.93
   },
   "song:1060525546662743": {
-   "a": 1.917,
-   "b": 2.001,
+   "a": 1.894,
+   "b": 2,
    "n": 1,
-   "mean": 0.489,
-   "mult": 0.95
+   "mean": 0.486,
+   "mult": 0.93
+  },
+  "theme:focus": {
+   "a": 2.049,
+   "b": 1.882,
+   "n": 1,
+   "mean": 0.521,
+   "mult": 1.11
+  },
+  "story:long-fomo-vs-focus": {
+   "a": 2.049,
+   "b": 1.882,
+   "n": 1,
+   "mean": 0.521,
+   "mult": 1.11
+  },
+  "cast:rabbit-raccoon": {
+   "a": 2.049,
+   "b": 1.882,
+   "n": 1,
+   "mean": 0.521,
+   "mult": 1.11
+  },
+  "song:2015615558473529": {
+   "a": 2.049,
+   "b": 1.882,
+   "n": 1,
+   "mean": 0.521,
+   "mult": 1.11
+  },
+  "story:long-auto-rooftop-slime-bakery-megaphone": {
+   "a": 2.301,
+   "b": 1.644,
+   "n": 1,
+   "mean": 0.583,
+   "mult": 1.55
+  },
+  "cast:dog-cat": {
+   "a": 2.301,
+   "b": 1.644,
+   "n": 1,
+   "mean": 0.583,
+   "mult": 1.55
+  },
+  "song:1546949504135842": {
+   "a": 2.301,
+   "b": 1.644,
+   "n": 1,
+   "mean": 0.583,
+   "mult": 1.55
   }
  },
  "notes": [
