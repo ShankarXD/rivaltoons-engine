@@ -2634,6 +2634,13 @@
   "why": "Not enough results yet, so this is a fair test of \"money\".",
   "sig": "0231db89318f",
   "creationId": "17908389423394268",
-  "metrics": null
+  "metrics": null,
+  "served": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "kbps": 1259,
+   "codec": "h264"
+  }
  }
 ]
