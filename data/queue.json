@@ -1757,33 +1757,38 @@
   "creationId": "17908449024394268"
  },
  {
-  "id": "paysoff1-20270101-2100-grv",
+  "id": "paysoff1-20270101-2100-p004",
   "pageId": "paysoff1",
-  "storyId": "long-auto-volcano-boulder-rocket-snacks",
-  "theme": "habits",
-  "seed": 259032956,
+  "storyId": "p004",
+  "title": "THE FLOOR IS LAVA AT NINE",
+  "film": {
+   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p004.mp4",
+   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p004.jpg"
+  },
+  "theme": "motivation",
+  "seed": 1,
   "cast": {
-   "left": "bear",
-   "right": "panda"
+   "left": "block_town",
+   "right": "motivation"
   },
   "labels": [
-   "ENOUGH",
-   "TOO MUCH"
+   "",
+   ""
   ],
-  "hook": "A rocket against a boulder. Watch.",
-  "caption": "A rocket against a boulder. Watch.\n\nNobody clapped when he built a rocket.\n\nHe did the work, then he took off.\n\nCheat day or cheat week?\n\nDid you see that ending coming?",
+  "hook": "In this town: at 9 the floor turns to lava",
+  "caption": "Everyone in town built walls. I had a different plan.\n\nHow close were you the last time you stopped?",
   "hashtags": [
-   "health",
-   "healthyhabits",
-   "food",
+   "animation",
+   "3danimation",
+   "animatedstory",
    "motivation",
-   "cartoon"
+   "nevergiveup"
   ],
-  "coverText": "SO FULL",
-  "coverT": 25,
-  "dur": 39.17,
-  "style": "epic",
-  "musicMood": "fast drift phonk",
+  "coverText": "9:00 PM LAVA",
+  "coverT": 0,
+  "dur": 26.12,
+  "style": "block_town",
+  "musicMood": "motivation",
   "song": null,
   "scheduledAt": "2027-01-02T02:00:00.000Z",
   "slotKey": "2027-01-01T21:00",
@@ -1792,39 +1797,44 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p004.jpg",
   "publishedAt": null,
-  "why": "Kept in the mix for variety; \"habits\" stories did about average or below so far (2 measured).",
-  "sig": "3994ea9e0263"
+  "why": "Block Town, motivation. The moods take turns; what people watch longest comes more often.",
+  "sig": "1ebc57e7a0ff"
  },
  {
-  "id": "paysoff1-20270102-1100-rjy",
+  "id": "paysoff1-20270102-1100-p008",
   "pageId": "paysoff1",
-  "storyId": "long-auto-volcano-robot-kite-smash",
-  "theme": "anger",
-  "seed": 1587434712,
+  "storyId": "p008",
+  "title": "THE TALLEST IS THE MAYOR",
+  "film": {
+   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p008.mp4",
+   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p008.jpg"
+  },
+  "theme": "comedy",
+  "seed": 1,
   "cast": {
-   "left": "sloth",
-   "right": "penguin"
+   "left": "block_town",
+   "right": "comedy"
   },
   "labels": [
-   "RAGE",
-   "CALM"
+   "",
+   ""
   ],
-  "hook": "Same giant robot. Two very different plans.",
-  "caption": "Same giant robot. Two very different plans.\n\nHe broke everything except the problem.\n\nThe same wind that knocks you down can lift you.\n\nSave this for the day you have to choose.",
+  "hook": "In this town: the tallest is the mayor",
+  "caption": "We needed a new mayor. The tape measure decided.\n\nWhat would your first day here look like?",
   "hashtags": [
-   "anger",
-   "selfcontrol",
-   "calm",
-   "motivation",
-   "cartoon"
+   "animation",
+   "3danimation",
+   "animatedstory",
+   "funnyanimation",
+   "comedy"
   ],
-  "coverText": "BLEW UP",
-  "coverT": 25.07,
-  "dur": 37.64,
-  "style": "epic",
-  "musicMood": "intense phonk",
+  "coverText": "OUR NEW MAYOR",
+  "coverT": 0,
+  "dur": 24.01,
+  "style": "block_town",
+  "musicMood": "comedy",
   "song": null,
   "scheduledAt": "2027-01-02T16:00:00.000Z",
   "slotKey": "2027-01-02T11:00",
@@ -1833,39 +1843,44 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p008.jpg",
   "publishedAt": null,
-  "why": "Not enough results yet, so this is a fair test of \"anger\".",
-  "sig": "d6507dff47b5"
+  "why": "Block Town, comedy. The moods take turns; what people watch longest comes more often.",
+  "sig": "eade0cb208b8"
  },
  {
-  "id": "paysoff1-20270102-1600-co8",
+  "id": "paysoff1-20270102-1600-p003",
   "pageId": "paysoff1",
-  "storyId": "long-alone-vs-crew",
-  "theme": "teamwork",
-  "seed": 680631430,
+  "storyId": "p003",
+  "title": "MY MOM IS ALWAYS AT 20",
+  "film": {
+   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p003.mp4",
+   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p003.jpg"
+  },
+  "theme": "serious",
+  "seed": 1,
   "cast": {
-   "left": "wolf",
-   "right": "bear"
+   "left": "block_town",
+   "right": "serious"
   },
   "labels": [
-   "JOINED",
-   "JEALOUS"
+   "",
+   ""
   ],
-  "hook": "Help was one step away.",
-  "caption": "Help was one step away.\n\nThey invited him. He only watched. 👀\n\nDo you ask for help or do it alone?\n\nSave this for the day you have to choose.",
+  "hook": "In this town: everyone has a life bar",
+  "caption": "I thought my mom was just weak. Then I woke up at night.\n\nWould you still want to live in this town?",
   "hashtags": [
-   "teamwork",
-   "friends",
-   "support",
-   "community",
-   "motivation"
+   "animation",
+   "3danimation",
+   "animatedstory",
+   "emotionalstory",
+   "family"
   ],
-  "coverText": "ONE VS ALL",
-  "coverT": 24.68,
-  "dur": 38.85,
-  "style": "phonk",
-  "musicMood": "intense phonk",
+  "coverText": "WHY IS MOM ALWAYS LOW?",
+  "coverT": 0,
+  "dur": 30.97,
+  "style": "block_town",
+  "musicMood": "serious",
   "song": null,
   "scheduledAt": "2027-01-02T21:00:00.000Z",
   "slotKey": "2027-01-02T16:00",
@@ -1874,39 +1889,44 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p003.jpg",
   "publishedAt": null,
-  "why": "Not enough results yet, so this is a fair test of \"teamwork\".",
-  "sig": "396468f97542"
+  "why": "Block Town, serious. The moods take turns; what people watch longest comes more often.",
+  "sig": "cb825bb05f60"
  },
  {
-  "id": "paysoff1-20270102-2100-vyn",
+  "id": "paysoff1-20270102-2100-p001",
   "pageId": "paysoff1",
-  "storyId": "long-auto-jungle-goo-beanstalk-coffee",
-  "theme": "sleep",
-  "seed": 1982125901,
+  "storyId": "p001",
+  "title": "EVERYONE CAN SEE YOUR FAILS",
+  "film": {
+   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p001.mp4",
+   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p001.jpg"
+  },
+  "theme": "motivation",
+  "seed": 1,
   "cast": {
-   "left": "sloth",
-   "right": "dog"
+   "left": "block_town",
+   "right": "motivation"
   },
   "labels": [
-   "OVERDRIVE",
-   "WATER IT"
+   "",
+   ""
   ],
-  "hook": "Water it daily and one day it carries you.",
-  "caption": "Water it daily and one day it carries you.\n\nThe goo wave was always coming.\n\nCoffee is not a plan.\n\nHow many hours did you sleep?\n\nWhich side would you pick, OVERDRIVE or WATER IT?",
+  "hook": "In this town: everyone can see your fails",
+  "caption": "The highest number in town belonged to me. I was ashamed of it, until contest day.\n\nWhat would you start today if nobody laughed?",
   "hashtags": [
-   "sleep",
-   "burnout",
-   "selfcare",
+   "animation",
+   "3danimation",
+   "animatedstory",
    "motivation",
-   "cartoon"
+   "nevergiveup"
   ],
-  "coverText": "CUP NUMBER 9",
-  "coverT": 25.01,
-  "dur": 37.58,
-  "style": "trap",
-  "musicMood": "rage",
+  "coverText": "1,204 FAILS",
+  "coverT": 0,
+  "dur": 26.93,
+  "style": "block_town",
+  "musicMood": "motivation",
   "song": null,
   "scheduledAt": "2027-01-03T02:00:00.000Z",
   "slotKey": "2027-01-02T21:00",
@@ -1915,9 +1935,9 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": null,
+  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p001.jpg",
   "publishedAt": null,
-  "why": "Not enough results yet, so this is a fair test of \"sleep\".",
-  "sig": "47336f1de692"
+  "why": "Block Town, motivation. The moods take turns; what people watch longest comes more often.",
+  "sig": "a2ef97493c55"
  }
 ]
