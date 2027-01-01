@@ -147,3 +147,17 @@ test('Image posts: paused or late posts do not go out, failures stop after 3 tri
   seed({ posts: [{ ...base, scheduledAt: new Date(now - 10 * HOUR).toISOString() }] }); await publishPost({ now }); assert.equal(readJson('posts')[0].status, 'skipped');
   seed({ posts: [base] }); m.expired = true; for (let i = 0; i < 4; i++) await publishPost({ now }).catch(() => {}); const x = readJson('posts')[0]; assert.equal(x.status, 'failed'); assert.equal(x.attempts, 3); assert.ok(!x.error.includes(TOKEN));
 });
+
+test('finished films fill the slots, take the place of planned cartoons and are never used twice', async () => {
+  const { planFilms } = await import('../plan.mjs');
+  const now = Date.parse('2027-01-01T17:30:00Z'), page = { id: 'p', reelsPerDay: 3, slots: ['11:00', '16:00', '21:00'], timezone: 'America/New_York', source: 'blox' };
+  const film = (id, mood) => ({ id, mood, title: id.toUpperCase(), rule: ['A', 'B'], caption: 'Text.', cover: ['X'], dur: 25, mp4: `https://x/${id}.mp4`, jpg: `https://x/${id}.jpg` });
+  const films = [film('p1', 'comedy'), film('p2', 'motivation'), film('p3', 'serious'), film('p4', 'comedy')];
+  const queue = [{ id: 'old', pageId: 'p', storyId: 'cartoon', status: 'planned', attempts: 0, scheduledAt: '2027-01-01T21:00:00.000Z', slotKey: '2027-01-01T16:00', cast: { left: 'a', right: 'b' }, caption: 'c' }];
+  const history = [{ id: 'h', pageId: 'p', storyId: 'p1', film: {}, theme: 'comedy', status: 'published', scheduledAt: '2026-12-31T21:00:00.000Z', slotKey: '2026-12-31T16:00', caption: 'z' }];
+  let s = 1; const random = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const r = planFilms({ page, films, settings: { planDaysAhead: 3 }, queue, history, learn: { arms: {} }, now, random });
+  assert.equal(r.items.length, 3); assert.deepEqual(r.swapped, ['old']); assert.ok(!r.items.some(i => i.storyId === 'p1'));
+  assert.equal(new Set(r.items.map(i => i.storyId)).size, 3); assert.equal(r.items[0].slotKey, '2027-01-01T16:00'); assert.ok(r.items.every(i => i.film.mp4 && i.caption && i.hashtags.length === 5));
+  const again = planFilms({ page, films, settings: { planDaysAhead: 3 }, queue: r.items, history, learn: { arms: {} }, now, random }); assert.equal(again.items.length, 0);
+});

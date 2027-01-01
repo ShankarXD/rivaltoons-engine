@@ -9,7 +9,7 @@ export const pip = s => h('span', { class: 'pip st-' + s, title: (ST[s] || ST.pl
 export const demoTag = () => S.mode === 'demo' && h('span', { class: 'demo' }, 'Demo data');
 export const dot = p => h('i', { class: 'dot', style: { background: safeHex(p?.accent) } });
 const KIND = { comic: 'Comic story', tips: 'Tips', quote: 'Quote', which: 'Quiz' };
-export const nameOf = it => it.post ? it.title : it.ext ? (it.message || 'Post without text') : storyName(it.storyId);
+export const nameOf = it => it.post || it.film ? it.title : it.ext ? (it.message || 'Post without text') : storyName(it.storyId);
 export const casts = it => `${title(it.cast?.left)} against ${(it.cast?.right || '').replace(/[_-]/g, ' ')}`;
 export const pageStatus = p => p.mode === 'monitor' ? 'Watch only' : p.enabled ? `${plural(p.reelsPerDay || 0, 'reel')} a day` : 'Turned off';
 

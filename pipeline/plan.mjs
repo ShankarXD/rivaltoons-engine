@@ -184,17 +184,60 @@ Stories: ${JSON.stringify(batch.map(b => ({ theme: b.theme, animals: [nice(b.cas
   return n;
 }
 
+// ---- finished films from Block Town (repo two-coffees, folder blox). A page with "source": "blox" posts these instead of the cartoon stories.
+export const FILMS = process.env.FILMS_URL || 'https://raw.githubusercontent.com/ShankarXD/two-coffees/main/blox/films.json';
+const ASK = {
+  comedy: ['How long would you last in this town?', 'What would your first day here look like?', 'Would you move here?', 'Which rule would you add?', 'Could you live with this rule for one week?'],
+  motivation: ['What are you practicing when nobody is watching?', 'What number would be over your head?', 'What would you start today if nobody laughed?', 'How close were you the last time you stopped?', 'What is your plus one today?'],
+  serious: ['Who came to your mind first?', 'What would you have done?', 'When did you last call them?', 'Would you still want to live in this town?', 'Did you see the ending coming?'],
+};
+const FILM_TAGS = { comedy: ['funnyanimation', 'comedy'], motivation: ['motivation', 'nevergiveup'], serious: ['emotionalstory', 'family'] };
+/** Put ready films into the open slots and into slots that still hold an old cartoon. Pure. Returns { items, swapped:[ids], warnings, combosLeft }. */
+export function planFilms({ page, films, settings, queue, history, learn, now, random }) {
+  const r = random, arms = learn?.arms || {}, tz = page.timezone || 'Asia/Kathmandu', time = i => Date.parse(i.scheduledAt || i.publishedAt);
+  const mine = queue.filter(q => q.pageId === page.id), past = [...new Map([...history.filter(h => h.pageId === page.id), ...mine.filter(i => LIVE.has(i.status))].map(i => [i.id, i])).values()];
+  const used = new Set(past.filter(i => i.film).map(i => i.storyId)), ready = films.filter(f => f.mp4 && f.jpg && !used.has(f.id)), items = [], swapped = [], warnings = [];
+  const { n, slots } = slotsFor(page), captions = new Set([...queue, ...history].map(i => captionKey(i.caption || ''))), today = Date.parse(`${localParts(now, tz).date}T12:00:00Z`);
+  for (let d = 0; d < Math.max(1, Math.min(14, settings.planDaysAhead)) && ready.length; d++) {
+    const date = new Date(today + d * DAY).toISOString().slice(0, 10);
+    for (const slot of slots.slice(0, n).sort()) {
+      const at = zonedToUtc(date, slot, tz), key = `${date}T${slot}`, there = mine.find(i => i.slotKey === key || time(i) === at);
+      if (!ready.length || at <= now + 30 * 60e3 || (there && (there.film || there.status !== 'planned' || there.attempts || there.creationId))) continue;
+      const line = [...past.filter(i => i.film), ...items].sort((a, b) => time(a) - time(b)), prev = line.filter(i => time(i) < at).at(-1), next = line.find(i => time(i) > at);
+      // what works comes more often, but the mood still changes from reel to reel and older films go first
+      const best = ready.map((f, k) => [sampleArm(arms, `theme:${f.mood}`, r) - (prev?.theme === f.mood || next?.theme === f.mood ? 2 : 0) - 0.08 * k, f]).sort((a, b) => b[0] - a[0])[0][1];
+      ready.splice(ready.indexOf(best), 1);
+      const asks = ASK[best.mood] || ASK.comedy, hook = `In this town: ${String((best.rule || [best.title]).join(' ')).toLowerCase()}`, text = unbait(best.caption || '') || cap(String(best.title).toLowerCase());
+      let caption = '', k = Math.floor(r() * asks.length); for (let j = 0; j < asks.length; j++) { caption = `${text}\n\n${asks[(k + j) % asks.length]}`; if (!captions.has(captionKey(caption))) break; }
+      const item = {
+        id: `${page.id}-${date.replaceAll('-', '')}-${slot.replace(':', '')}-${best.id}`, pageId: page.id, storyId: best.id, title: best.title, film: { mp4: best.mp4, jpg: best.jpg }, theme: best.mood, seed: 1,
+        cast: { left: 'block_town', right: best.mood }, labels: ['', ''], hook, caption, hashtags: ['animation', '3danimation', 'animatedstory', ...(FILM_TAGS[best.mood] || ['storytime', 'shortstory'])],
+        coverText: (best.cover || []).join(' '), coverT: 0, dur: best.dur, style: 'block_town', musicMood: best.mood, song: null, scheduledAt: new Date(at).toISOString(), slotKey: key, status: 'planned', attempts: 0,
+        error: null, permalink: null, mediaId: null, coverUrl: best.jpg, publishedAt: null, why: `Block Town, ${best.mood}. The moods take turns; what people watch longest comes more often.`,
+      };
+      item.sig = signature(item); items.push(item); captions.add(captionKey(caption)); if (there) swapped.push(there.id);
+    }
+  }
+  if (films.length - used.size - items.length < 2) warnings.push('Few Block Town films are waiting. The film robot makes new ones on its own.');
+  return { items, swapped, warnings, combosLeft: ready.length };
+}
+async function loadFilms() {
+  for (let i = 0; i < 3; i++) try { const x = await fetch(`${FILMS}?${Date.now()}`, { signal: AbortSignal.timeout(30000) }); if (x.ok) { const f = await x.json(); if (Array.isArray(f)) return f; } } catch { await sleep(3000); }
+  return [];
+}
+
 export async function runPlan({ now = Date.now(), random = rng((now ^ (Math.random() * 2 ** 31)) >>> 0) } = {}) {
   const settings = getSettings(), stories = await loadStories(), styles = await loadStyles();
   const queue = readJson('queue'), history = readJson('history'), learn = readJson('learn'), out = [], status = {};
   if (!settings.paused) for (const page of readJson('pages').filter(p => p.enabled && p.mode === 'engine')) {
     try {
-      const res = planPage({ page, stories, styles, settings, queue: [...queue, ...out.flatMap(o => o.items)], history, learn, now, random });
+      const more = [...queue, ...out.flatMap(o => o.items)];
+      const res = page.source === 'blox' ? planFilms({ page, films: await loadFilms(), settings, queue: more, history, learn, now, random }) : planPage({ page, stories, styles, settings, queue: more, history, learn, now, random });
       out.push(res); status[page.id] = { planned: res.items.length, replaced: res.swapped.length, combosLeft: res.combosLeft, warnings: res.warnings };
     } catch (e) { status[page.id] = { planned: 0, warnings: [`Planning failed: ${redact(e)}`] }; }
   }
   const items = out.flatMap(o => o.items), swapped = new Set(out.flatMap(o => o.swapped));
-  await aiPolish(items, settings, new Set([...queue, ...history].map(i => captionKey(i.caption || ''))));
+  await aiPolish(items.filter(i => !i.film), settings, new Set([...queue, ...history].map(i => captionKey(i.caption || ''))));
   await commitState(`plan: ${items.length} reels`, st => {
     const drop = i => swapped.has(i.id) && i.status === 'planned' && i.sig === signature(i);
     const old = i => ['published', 'failed', 'skipped'].includes(i.status) && Date.parse(i.scheduledAt) < now - 14 * DAY;

@@ -79,7 +79,7 @@ export async function igContainer({ token, igId, item, files, urls, song }) {
   for (const t of tries) {
     try {
       const c = await graph(token, 'POST', `${igId}/media`, {
-        media_type: 'REELS', caption: fullCaption(item), share_to_feed: true, audio_configuration: t.song ? audio : undefined,
+        media_type: 'REELS', caption: fullCaption(item), share_to_feed: true, is_ai_generated: item.film ? true : undefined, audio_configuration: t.song ? audio : undefined,
         ...(t.noCover ? { thumb_offset: Math.round((item.coverT || 0) * 1000) } : { cover_url: cover }),
         ...(t.file ? { upload_type: 'resumable' } : { video_url: t.video_url }),
       }, { retries: 2 });

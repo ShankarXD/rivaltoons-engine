@@ -6,8 +6,21 @@ import { ROOT, cleanEnv, git, sleep, redact, DAY } from './lib.mjs';
 
 const KEEP_VIDEO_DAYS = 3, KEEP_COVER_DAYS = 30;
 
+/** A finished film is only fetched, nothing is drawn. */
+async function fetchFilm(item, outBase) {
+  const files = { full: `${outBase}.mp4`, sfx: `${outBase}.mp4`, cover: `${outBase}.jpg` };
+  for (const [url, file, min] of [[item.film.mp4, files.full, 3e5], [item.film.jpg, files.cover, 2e4]]) for (let i = 0; ; i++) {
+    try {
+      const r = await fetch(url, { signal: AbortSignal.timeout(180000) }); if (!r.ok) throw new Error(`film download: ${r.status}`);
+      const b = Buffer.from(await r.arrayBuffer()); if (b.length < min) throw new Error('film download: file too small');
+      fs.writeFileSync(file, b); break;
+    } catch (e) { if (i >= 3) throw e; await sleep(4000 * 2 ** i); }
+  }
+  return files;
+}
 export function render(item, outBase) {
   fs.mkdirSync(path.dirname(outBase), { recursive: true });
+  if (item.film) return fetchFilm(item, outBase);
   const args = [process.env.REEL_RENDER || path.join(ROOT, 'engine/render.mjs'), '--story', item.storyId, '--seed', String(item.seed ?? 1)];
   if (item.cast) args.push('--left', item.cast.left, '--right', item.cast.right);
   if (item.labels) args.push('--labels', item.labels.join('|'));

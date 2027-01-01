@@ -19,7 +19,8 @@
   "postsPerDay": 0,
   "postSlots": [
    "07:00"
-  ]
+  ],
+  "source": "blox"
  },
  {
   "id": "paysoff1-fb",

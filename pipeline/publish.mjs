@@ -63,7 +63,7 @@ async function process1(item, page, settings, now, only) {
   }
   const out = path.join(process.env.REEL_OUT || path.join(ROOT, 'out'), item.id.replace(/[^\w.-]/g, '_'), 'reel');
   const files = await render(item, out);
-  const song = ig ? await pickSong({ token, igId: id, item, settings, history: readJson('history'), learn: readJson('learn') }) : null;
+  const song = ig && !item.film ? await pickSong({ token, igId: id, item, settings, history: readJson('history'), learn: readJson('learn') }) : null;
   const urls = await pushMedia(path.basename(path.dirname(out)), [{ name: 'cover.jpg', file: files.cover }, song ? { name: 'sfx.mp4', file: files.sfx } : { name: 'full.mp4', file: files.full }], { now });
   const coverUrl = urls['cover.jpg'];
   // The upload id is saved before publishing, so a crash after this point can be checked instead of posted twice.
