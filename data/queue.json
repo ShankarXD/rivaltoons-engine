@@ -1744,15 +1744,16 @@
   "song": null,
   "scheduledAt": "2027-01-01T21:00:00.000Z",
   "slotKey": "2027-01-01T16:00",
-  "status": "planned",
-  "attempts": 0,
+  "status": "rendering",
+  "attempts": 1,
   "error": null,
   "permalink": null,
   "mediaId": null,
   "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p002.jpg",
   "publishedAt": null,
   "why": "Block Town, comedy. The moods take turns; what people watch longest comes more often.",
-  "sig": "6bf424ae52fe"
+  "sig": "6bf424ae52fe",
+  "lockedAt": "2027-01-01T20:50:23.972Z"
  },
  {
   "id": "paysoff1-20270101-2100-grv",
