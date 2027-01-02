@@ -2083,5 +2083,52 @@
   "publishedAt": null,
   "why": "Judge: 94 of 100. Block Town, serious. The moods take turns; what people watch longest comes more often.",
   "sig": "774500aa1871"
+ },
+ {
+  "id": "paysoff1-20270102-2200-p010",
+  "pageId": "paysoff1",
+  "storyId": "p010",
+  "title": "THE LAST STEP",
+  "film": {
+   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p010.mp4",
+   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p010.jpg"
+  },
+  "theme": "motivation",
+  "seed": 1,
+  "cast": {
+   "left": "block_town",
+   "right": "motivation"
+  },
+  "labels": [
+   "",
+   ""
+  ],
+  "hook": "In this town: nobody ever finished the stairs",
+  "caption": "These motivational short stories explore a town where no one ever reaches the top.\n\nEveryone quits at the same step. I wanted to know why.\n\nWhat number would be over your head?\n\nWatch our 3d animated stories for a dose of inspirational animation when you feel like giving up.",
+  "hashtags": [
+   "motivationalstory",
+   "inspiration",
+   "3danimation",
+   "animatedstories",
+   "storytelling"
+  ],
+  "judge": 91,
+  "coverText": "STEP 999 LAVA",
+  "coverT": 0,
+  "dur": 46.39,
+  "style": "block_town",
+  "musicMood": "motivation",
+  "song": null,
+  "scheduledAt": "2027-01-03T03:00:00.000Z",
+  "slotKey": "2027-01-02T22:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p010.jpg",
+  "publishedAt": null,
+  "why": "Judge: 91 of 100. Block Town, motivation. The moods take turns; what people watch longest comes more often.",
+  "sig": "5cdf8360c97b"
  }
 ]
