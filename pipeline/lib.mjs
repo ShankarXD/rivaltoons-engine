@@ -162,7 +162,7 @@ export async function tokenFor(page) {
 // ---------- time, randomness ----------
 export const HOUR = 36e5, DAY = 864e5;
 /** Breathing room: nothing new on a page until its last post has had about four hours to itself. */
-export const GAP = 235 * 60e3;
+export const GAP = 150 * 60e3;
 export const lastOut = pageId => Math.max(0, ...[...readJson('history'), ...readJson('queue'), ...readJson('posts')].filter(x => x.pageId === pageId && x.publishedAt).map(x => Date.parse(x.publishedAt)));
 /** Made early, published at its exact time. The wait is capped, so a job can never hang. */
 export async function hold(item, only) {

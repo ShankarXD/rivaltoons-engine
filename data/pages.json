@@ -7,12 +7,14 @@
   "metaId": "17841471828019729",
   "tokenSecret": "TOKEN_PAGE_1",
   "enabled": true,
-  "reelsPerDay": 3,
+  "reelsPerDay": 5,
   "timezone": "America/New_York",
   "slots": [
-   "11:00",
+   "10:00",
+   "13:00",
    "16:00",
-   "21:00"
+   "19:00",
+   "22:00"
   ],
   "themes": null,
   "accent": "#ff5a36",

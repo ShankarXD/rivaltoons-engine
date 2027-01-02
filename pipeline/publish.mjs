@@ -19,7 +19,7 @@ export function choose({ queue, pages, settings, now, only, last = () => 0 }) {
     const at = Date.parse(i.scheduledAt), started = i.creationId || i.fbVideoId;
     if (!(i.status === 'planned' ? at <= now + LEAD : stale(i, now))) continue;
     if (now - at > WINDOW && !started) { expire.push(i.id); continue; }
-    if (i.film && !(i.judge >= 90)) continue; // the judge has the last word: below 90 of 100 nothing goes out
+    if (i.film && !(i.judge >= 80)) continue; // the judge has the last word: 90, or the best spare film of at least 80 when a place would stay empty
     const p = pages.find(x => x.id === i.pageId);
     if (settings.paused || !p?.enabled || p.mode !== 'engine' || !p.metaId || busy.has(p.id)) continue;
     if (!started && last(p.id) + GAP > now + LEAD) continue; // too close to the last post, a later check takes it

@@ -192,26 +192,29 @@ const ASK = {
   serious: ['Who came to your mind first?', 'What would you have done?', 'When did you last call them?', 'Would you still want to live in this town?', 'Did you see the ending coming?'],
 };
 const FILM_TAGS = { comedy: ['funnyanimation', 'comedy'], motivation: ['motivation', 'nevergiveup'], serious: ['emotionalstory', 'family'] };
-export const JUDGE = 90; // only films with this score from the judge are ever planned or posted
+export const JUDGE = 90; // films with this score from the judge are planned
+export const SPARE = 80; // the best of the others, without a real fault, only for a place of the next three hours that would stay empty
 // the question stands before the last paragraph, which holds the search words
 const withAsk = (t, q) => { const p = t.split('\n\n'); return p.length > 2 ? [...p.slice(0, -1), q, p.at(-1)].join('\n\n') : `${t}\n\n${q}`; };
 /** Put ready films into the open slots and into slots that still hold an old cartoon. Pure. Returns { items, swapped:[ids], warnings, combosLeft }. */
 export function planFilms({ page, films, settings, queue, history, learn, now, random }) {
   const r = random, arms = learn?.arms || {}, tz = page.timezone || 'Asia/Kathmandu', time = i => Date.parse(i.scheduledAt || i.publishedAt);
   const mine = queue.filter(q => q.pageId === page.id), past = [...new Map([...history.filter(h => h.pageId === page.id), ...mine.filter(i => LIVE.has(i.status))].map(i => [i.id, i])).values()];
-  const good = new Map(films.filter(f => f.mp4 && f.jpg && (f.score ?? 0) >= JUDGE).map(f => [f.id, f]));
-  const keep = i => i.film && (i.status !== 'planned' || (good.has(i.storyId) && i.judge >= JUDGE));
-  const used = new Set(past.filter(keep).map(i => i.storyId)), ready = [...good.values()].filter(f => !used.has(f.id)), items = [], swapped = [], warnings = [];
+  const good = new Map(films.filter(f => f.mp4 && f.jpg && (f.score ?? 0) >= JUDGE && !f.spare).map(f => [f.id, f]));
+  const second = new Map(films.filter(f => f.mp4 && f.jpg && f.spare && (f.score ?? 0) >= SPARE).map(f => [f.id, f]));
+  const keep = i => i.film && (i.status !== 'planned' || (good.has(i.storyId) && i.judge >= JUDGE) || (second.has(i.storyId) && i.judge >= SPARE));
+  const used = new Set(past.filter(keep).map(i => i.storyId)), ready = [...good.values()].filter(f => !used.has(f.id)), spares = [...second.values()].filter(f => !used.has(f.id)).sort((a, b) => b.score - a.score), items = [], swapped = [], warnings = [];
   const { n, slots } = slotsFor(page), captions = new Set([...queue, ...history].map(i => captionKey(i.caption || ''))), today = Date.parse(`${localParts(now, tz).date}T12:00:00Z`);
-  for (let d = 0; d < Math.max(1, Math.min(14, settings.planDaysAhead)) && ready.length; d++) {
+  for (let d = 0; d < Math.max(1, Math.min(14, settings.planDaysAhead)) && (ready.length || (spares.length && d < 2)); d++) {
     const date = new Date(today + d * DAY).toISOString().slice(0, 10);
     for (const slot of slots.slice(0, n).sort()) {
       const at = zonedToUtc(date, slot, tz), key = `${date}T${slot}`, there = mine.find(i => i.slotKey === key || time(i) === at);
-      if (!ready.length || at <= now + 30 * 60e3 || (there && (keep(there) || there.status !== 'planned' || there.attempts || there.creationId))) continue;
+      const from = ready.length ? ready : at <= now + 3 * 3600e3 ? spares : [];
+      if (!from.length || at <= now + 30 * 60e3 || (there && (keep(there) || there.status !== 'planned' || there.attempts || there.creationId))) continue;
       const line = [...past.filter(keep), ...items].sort((a, b) => time(a) - time(b)), prev = line.filter(i => time(i) < at).at(-1), next = line.find(i => time(i) > at);
       // what works comes more often, but the mood still changes from reel to reel and older films go first
-      const best = ready.map((f, k) => [sampleArm(arms, `theme:${f.mood}`, r) - (prev?.theme === f.mood || next?.theme === f.mood ? 2 : 0) - 0.08 * k, f]).sort((a, b) => b[0] - a[0])[0][1];
-      ready.splice(ready.indexOf(best), 1);
+      const best = from === spares ? spares[0] : ready.map((f, k) => [sampleArm(arms, `theme:${f.mood}`, r) - (prev?.theme === f.mood || next?.theme === f.mood ? 2 : 0) - 0.08 * k, f]).sort((a, b) => b[0] - a[0])[0][1];
+      from.splice(from.indexOf(best), 1);
       const asks = ASK[best.mood] || ASK.comedy, hook = `In this town: ${String((best.rule || [best.title]).join(' ')).toLowerCase()}`, text = unbait(best.caption || '') || cap(String(best.title).toLowerCase());
       let caption = '', k = Math.floor(r() * asks.length); for (let j = 0; j < asks.length; j++) { caption = withAsk(text, asks[(k + j) % asks.length]); if (!captions.has(captionKey(caption))) break; }
       const item = {
