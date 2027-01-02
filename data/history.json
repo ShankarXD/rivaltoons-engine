@@ -2737,5 +2737,53 @@
    "kbps": 871,
    "codec": "h264"
   }
+ },
+ {
+  "id": "paysoff1-20270101-2100-p004",
+  "pageId": "paysoff1",
+  "storyId": "p004",
+  "title": "THE FLOOR IS LAVA AT NINE",
+  "film": {
+   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p004.mp4",
+   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p004.jpg"
+  },
+  "theme": "motivation",
+  "seed": 1,
+  "cast": {
+   "left": "block_town",
+   "right": "motivation"
+  },
+  "labels": [
+   "",
+   ""
+  ],
+  "hook": "In this town: at 9 the floor turns to lava",
+  "caption": "Everyone in town built walls. I had a different plan.\n\nHow close were you the last time you stopped?",
+  "hashtags": [
+   "animation",
+   "3danimation",
+   "animatedstory",
+   "motivation",
+   "nevergiveup"
+  ],
+  "coverText": "9:00 PM LAVA",
+  "coverT": 0,
+  "dur": 26.12,
+  "style": "block_town",
+  "musicMood": "motivation",
+  "song": null,
+  "scheduledAt": "2027-01-02T02:00:00.000Z",
+  "slotKey": "2027-01-01T21:00",
+  "status": "published",
+  "attempts": 1,
+  "error": null,
+  "permalink": "https://www.instagram.com/reel/DhrOBWGO0P7/",
+  "mediaId": "18672721306047978",
+  "coverUrl": "https://raw.githubusercontent.com/ShankarXD/rivaltoons-engine/media/2027-01-02/paysoff1-20270101-2100-p004/cover.jpg",
+  "publishedAt": "2027-01-02T02:00:25.156Z",
+  "why": "Block Town, motivation. The moods take turns; what people watch longest comes more often.",
+  "sig": "1ebc57e7a0ff",
+  "creationId": "17908484835394268",
+  "metrics": null
  }
 ]
