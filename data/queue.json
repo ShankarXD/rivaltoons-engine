@@ -2271,5 +2271,99 @@
   "publishedAt": null,
   "why": "Judge: 96 of 100. Block Town, motivation. The moods take turns; what people watch longest comes more often.",
   "sig": "b9696c3c98c4"
+ },
+ {
+  "id": "paysoff1-20270103-1900-p015",
+  "pageId": "paysoff1",
+  "storyId": "p015",
+  "title": "NOBODY OPENS THE PURPLE DOOR",
+  "film": {
+   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p015.mp4",
+   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p015.jpg"
+  },
+  "theme": "serious",
+  "seed": 1,
+  "cast": {
+   "left": "block_town",
+   "right": "serious"
+  },
+  "labels": [
+   "",
+   ""
+  ],
+  "hook": "In this town: nobody opens the purple door",
+  "caption": "A scary animated story about a town where nobody is allowed to open the purple door.\n\nThey told me never to look. They didn't say what was looking back.\n\nWho came to your mind first?\n\nThis 3d animated short film explores a forbidden door mystery that changes everything.",
+  "hashtags": [
+   "purpledoor",
+   "doppelganger",
+   "scaryanimation",
+   "3danimation",
+   "storytelling"
+  ],
+  "judge": 92,
+  "coverText": "KEEP OUT PURPLE DOOR",
+  "coverT": 0,
+  "dur": 55.89,
+  "style": "block_town",
+  "musicMood": "serious",
+  "song": null,
+  "scheduledAt": "2027-01-04T00:00:00.000Z",
+  "slotKey": "2027-01-03T19:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p015.jpg",
+  "publishedAt": null,
+  "why": "Judge: 92 of 100. Block Town, serious. The moods take turns; what people watch longest comes more often.",
+  "sig": "7eae831cbfb4"
+ },
+ {
+  "id": "paysoff1-20270103-2200-p014",
+  "pageId": "paysoff1",
+  "storyId": "p014",
+  "title": "THE GRAVITY OF TEARS",
+  "film": {
+   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p014.mp4",
+   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p014.jpg"
+  },
+  "theme": "comedy",
+  "seed": 1,
+  "cast": {
+   "left": "block_town",
+   "right": "comedy"
+  },
+  "labels": [
+   "",
+   ""
+  ],
+  "hook": "In this town: sadness lifts you up crying makes you float",
+  "caption": "These 3d animated short stories are about a town where crying makes you float.\n\nDo not peel onions in this town. Just do not.\n\nCould you live with this rule for one week?\n\nThis funny 3d animation is one of the weird world stories from this strange town.",
+  "hashtags": [
+   "crying",
+   "floating",
+   "3danimation",
+   "animatedshorts",
+   "storytelling"
+  ],
+  "judge": 94,
+  "coverText": "THE HEAVIEST TEARS",
+  "coverT": 0,
+  "dur": 51.68,
+  "style": "block_town",
+  "musicMood": "comedy",
+  "song": null,
+  "scheduledAt": "2027-01-04T03:00:00.000Z",
+  "slotKey": "2027-01-03T22:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p014.jpg",
+  "publishedAt": null,
+  "why": "Judge: 94 of 100. Block Town, comedy. The moods take turns; what people watch longest comes more often.",
+  "sig": "9bad88d4f72d"
  }
 ]
