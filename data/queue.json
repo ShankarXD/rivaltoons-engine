@@ -1803,6 +1803,53 @@
   "creationId": "17908484835394268"
  },
  {
+  "id": "paysoff1-20270102-1000-p005",
+  "pageId": "paysoff1",
+  "storyId": "p005",
+  "title": "ZERO PERCENT",
+  "film": {
+   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p005.mp4",
+   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p005.jpg"
+  },
+  "theme": "comedy",
+  "seed": 1,
+  "cast": {
+   "left": "block_town",
+   "right": "comedy"
+  },
+  "labels": [
+   "",
+   ""
+  ],
+  "hook": "In this town: 0% battery = you fall asleep",
+  "caption": "A 3d animated story about a town where everyone falls asleep when their phone hits zero percent.\n\nZero percent battery. I had one percent left and the whole exam to go.\n\nCould you live with this rule for one week?\n\nThis strange town story explores life without phones in a world where screens control everything.",
+  "hashtags": [
+   "zeropercentbattery",
+   "strangetown",
+   "3danimatedstory",
+   "animatedstorytime",
+   "animation"
+  ],
+  "judge": 91,
+  "coverText": "ONE PERCENT LEFT",
+  "coverT": 0,
+  "dur": 48.67,
+  "style": "block_town",
+  "musicMood": "comedy",
+  "song": null,
+  "scheduledAt": "2027-01-02T15:00:00.000Z",
+  "slotKey": "2027-01-02T10:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p005.jpg",
+  "publishedAt": null,
+  "why": "Judge: 91 of 100. Block Town, comedy. The moods take turns; what people watch longest comes more often.",
+  "sig": "2283d538eb6b"
+ },
+ {
   "id": "paysoff1-20270102-1100-p009",
   "pageId": "paysoff1",
   "storyId": "p009",
@@ -1848,6 +1895,53 @@
   "publishedAt": null,
   "why": "Judge: 91 of 100. Block Town, serious. The moods take turns; what people watch longest comes more often.",
   "sig": "6a03cdfa4d11"
+ },
+ {
+  "id": "paysoff1-20270102-1300-p006",
+  "pageId": "paysoff1",
+  "storyId": "p006",
+  "title": "THE BUTTON THAT PAYS",
+  "film": {
+   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p006.mp4",
+   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p006.jpg"
+  },
+  "theme": "serious",
+  "seed": 1,
+  "cast": {
+   "left": "block_town",
+   "right": "serious"
+  },
+  "labels": [
+   "",
+   ""
+  ],
+  "hook": "In this town: one press = $1,000",
+  "caption": "A sad animated story about a button that trades your memories for wealth.\n\nThe sign had two lines. I only read the first one.\n\nWhat would you have done?\n\nA deep moral story about the choice of money vs family.",
+  "hashtags": [
+   "sadstory",
+   "moneyvsfamily",
+   "3danimatedstories",
+   "animatedshortfilm",
+   "animation"
+  ],
+  "judge": 91,
+  "coverText": "$1,000 EACH PRESS",
+  "coverT": 0,
+  "dur": 46.53,
+  "style": "block_town",
+  "musicMood": "serious",
+  "song": null,
+  "scheduledAt": "2027-01-02T18:00:00.000Z",
+  "slotKey": "2027-01-02T13:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p006.jpg",
+  "publishedAt": null,
+  "why": "Judge: 91 of 100. Block Town, serious. The moods take turns; what people watch longest comes more often.",
+  "sig": "cbc69e6af611"
  },
  {
   "id": "paysoff1-20270102-1600-p007",
