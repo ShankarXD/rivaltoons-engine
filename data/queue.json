@@ -1991,6 +1991,53 @@
   "sig": "a7816d0b1183"
  },
  {
+  "id": "paysoff1-20270102-1900-p008",
+  "pageId": "paysoff1",
+  "storyId": "p008",
+  "title": "THE TALLEST IS THE MAYOR",
+  "film": {
+   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p008.mp4",
+   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p008.jpg"
+  },
+  "theme": "comedy",
+  "seed": 1,
+  "cast": {
+   "left": "block_town",
+   "right": "comedy"
+  },
+  "labels": [
+   "",
+   ""
+  ],
+  "hook": "In this town: the tallest is the mayor",
+  "caption": "A funny 3d animation about a town where the tallest person is the mayor.\n\nWe needed a new mayor. The tape measure decided.\n\nHow long would you last in this town?\n\nThis weird town cartoon is one of our strange animated stories.",
+  "hashtags": [
+   "3danimation",
+   "animatedstories",
+   "shortcomedy",
+   "funnyanimation",
+   "animation"
+  ],
+  "judge": 90,
+  "coverText": "OUR NEW MAYOR",
+  "coverT": 0,
+  "dur": 51.32,
+  "style": "block_town",
+  "musicMood": "comedy",
+  "song": null,
+  "scheduledAt": "2027-01-03T00:00:00.000Z",
+  "slotKey": "2027-01-02T19:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p008.jpg",
+  "publishedAt": null,
+  "why": "Judge: 90 of 100. Block Town, comedy. The moods take turns; what people watch longest comes more often.",
+  "sig": "8f07bd7971dc"
+ },
+ {
   "id": "paysoff1-20270102-2100-p003",
   "pageId": "paysoff1",
   "storyId": "p003",
