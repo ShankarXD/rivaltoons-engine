@@ -1,11 +1,13 @@
 {
- "lastPlanAt": "2027-01-01T20:56:02.855Z",
+ "lastPlanAt": "2027-01-02T03:24:51.410Z",
  "pages": {
   "paysoff1": {
-   "planned": 4,
-   "replaced": 4,
-   "combosLeft": 2,
-   "warnings": []
+   "planned": 3,
+   "replaced": 3,
+   "combosLeft": 0,
+   "warnings": [
+    "Few Block Town films are waiting. The film robot makes new ones on its own."
+   ]
   }
  }
 }

@@ -1803,38 +1803,39 @@
   "creationId": "17908484835394268"
  },
  {
-  "id": "paysoff1-20270102-1100-p008",
+  "id": "paysoff1-20270102-1100-p009",
   "pageId": "paysoff1",
-  "storyId": "p008",
-  "title": "THE TALLEST IS THE MAYOR",
+  "storyId": "p009",
+  "title": "IT IS ILLEGAL TO CRY",
   "film": {
-   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p008.mp4",
-   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p008.jpg"
+   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p009.mp4",
+   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p009.jpg"
   },
-  "theme": "comedy",
+  "theme": "serious",
   "seed": 1,
   "cast": {
    "left": "block_town",
-   "right": "comedy"
+   "right": "serious"
   },
   "labels": [
    "",
    ""
   ],
-  "hook": "In this town: the tallest is the mayor",
-  "caption": "We needed a new mayor. The tape measure decided.\n\nWhat would your first day here look like?",
+  "hook": "In this town: crying is against the law",
+  "caption": "They sent everyone who cried behind the wall, and I lived in fear of that sad animated story.\n\nThey sent everyone who cried behind the wall. I was scared of that wall my whole life.\n\nWhat would you have done?\n\nThis emotional animated short explores strange town rules through the eyes of someone who finally broke the law.",
   "hashtags": [
+   "sadstory",
+   "strangetown",
    "animation",
-   "3danimation",
-   "animatedstory",
-   "funnyanimation",
-   "comedy"
+   "shortfilm",
+   "drama"
   ],
-  "coverText": "OUR NEW MAYOR",
+  "judge": 91,
+  "coverText": "NEVER CRY",
   "coverT": 0,
-  "dur": 24.01,
+  "dur": 27.63,
   "style": "block_town",
-  "musicMood": "comedy",
+  "musicMood": "serious",
   "song": null,
   "scheduledAt": "2027-01-02T16:00:00.000Z",
   "slotKey": "2027-01-02T11:00",
@@ -1843,13 +1844,60 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p008.jpg",
+  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p009.jpg",
   "publishedAt": null,
-  "why": "Block Town, comedy. The moods take turns; what people watch longest comes more often.",
-  "sig": "eade0cb208b8"
+  "why": "Judge: 91 of 100. Block Town, serious. The moods take turns; what people watch longest comes more often.",
+  "sig": "6a03cdfa4d11"
  },
  {
-  "id": "paysoff1-20270102-1600-p003",
+  "id": "paysoff1-20270102-1600-p007",
+  "pageId": "paysoff1",
+  "storyId": "p007",
+  "title": "PLUS ONE",
+  "film": {
+   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p007.mp4",
+   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p007.jpg"
+  },
+  "theme": "motivation",
+  "seed": 1,
+  "cast": {
+   "left": "block_town",
+   "right": "motivation"
+  },
+  "labels": [
+   "",
+   ""
+  ],
+  "hook": "In this town: every kid gets one power",
+  "caption": "They got fire, ice and gold, but I chose to get better every day with the smallest power in the book.\n\nThey got fire, ice and gold. I got the smallest power in the book.\n\nWhat is your plus one today?\n\nThis motivational short story shows how a simple animated story time can teach you the real power of consistency.",
+  "hashtags": [
+   "motivation",
+   "growth",
+   "animation",
+   "storytime",
+   "inspiration"
+  ],
+  "judge": 90,
+  "coverText": "WORST POWER EVER",
+  "coverT": 0,
+  "dur": 22.97,
+  "style": "block_town",
+  "musicMood": "motivation",
+  "song": null,
+  "scheduledAt": "2027-01-02T21:00:00.000Z",
+  "slotKey": "2027-01-02T16:00",
+  "status": "planned",
+  "attempts": 0,
+  "error": null,
+  "permalink": null,
+  "mediaId": null,
+  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p007.jpg",
+  "publishedAt": null,
+  "why": "Judge: 90 of 100. Block Town, motivation. The moods take turns; what people watch longest comes more often.",
+  "sig": "a7816d0b1183"
+ },
+ {
+  "id": "paysoff1-20270102-2100-p003",
   "pageId": "paysoff1",
   "storyId": "p003",
   "title": "MY MOM IS ALWAYS AT 20",
@@ -1868,65 +1916,20 @@
    ""
   ],
   "hook": "In this town: everyone has a life bar",
-  "caption": "I thought my mom was just weak. Then I woke up at night.\n\nWould you still want to live in this town?",
+  "caption": "I thought my mom was just weak, but this sad animated story changed everything I knew about her.\n\nI thought my mom was just weak. Then I woke up at night.\n\nWho came to your mind first?\n\nThis emotional 3d animation is a touching short story about a mother sacrifice story that will leave you speechless.",
   "hashtags": [
-   "animation",
+   "mothersacrifice",
+   "familylove",
    "3danimation",
-   "animatedstory",
-   "emotionalstory",
-   "family"
+   "storytelling",
+   "emotional"
   ],
+  "judge": 94,
   "coverText": "WHY IS MOM ALWAYS LOW?",
   "coverT": 0,
   "dur": 30.97,
   "style": "block_town",
   "musicMood": "serious",
-  "song": null,
-  "scheduledAt": "2027-01-02T21:00:00.000Z",
-  "slotKey": "2027-01-02T16:00",
-  "status": "planned",
-  "attempts": 0,
-  "error": null,
-  "permalink": null,
-  "mediaId": null,
-  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p003.jpg",
-  "publishedAt": null,
-  "why": "Block Town, serious. The moods take turns; what people watch longest comes more often.",
-  "sig": "cb825bb05f60"
- },
- {
-  "id": "paysoff1-20270102-2100-p001",
-  "pageId": "paysoff1",
-  "storyId": "p001",
-  "title": "EVERYONE CAN SEE YOUR FAILS",
-  "film": {
-   "mp4": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p001.mp4",
-   "jpg": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p001.jpg"
-  },
-  "theme": "motivation",
-  "seed": 1,
-  "cast": {
-   "left": "block_town",
-   "right": "motivation"
-  },
-  "labels": [
-   "",
-   ""
-  ],
-  "hook": "In this town: everyone can see your fails",
-  "caption": "The highest number in town belonged to me. I was ashamed of it, until contest day.\n\nWhat would you start today if nobody laughed?",
-  "hashtags": [
-   "animation",
-   "3danimation",
-   "animatedstory",
-   "motivation",
-   "nevergiveup"
-  ],
-  "coverText": "1,204 FAILS",
-  "coverT": 0,
-  "dur": 26.93,
-  "style": "block_town",
-  "musicMood": "motivation",
   "song": null,
   "scheduledAt": "2027-01-03T02:00:00.000Z",
   "slotKey": "2027-01-02T21:00",
@@ -1935,9 +1938,9 @@
   "error": null,
   "permalink": null,
   "mediaId": null,
-  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p001.jpg",
+  "coverUrl": "https://github.com/ShankarXD/two-coffees/releases/download/blox/p003.jpg",
   "publishedAt": null,
-  "why": "Block Town, motivation. The moods take turns; what people watch longest comes more often.",
-  "sig": "a2ef97493c55"
+  "why": "Judge: 94 of 100. Block Town, serious. The moods take turns; what people watch longest comes more often.",
+  "sig": "774500aa1871"
  }
 ]
